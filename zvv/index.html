@@ -114,7 +114,7 @@ const DEFAULT_BM='stadia_light';
 function setBasemap(id){if(!BASEMAPS[id])id=DEFAULT_BM;pref.set('basemap',id);const b=BASEMAPS[id];if(baseLayer)map.removeLayer(baseLayer);
  baseLayer=L.tileLayer(b.url,{maxZoom:20,maxNativeZoom:b.max,attribution:b.attr}).addTo(map);document.getElementById('basemap').value=id;
  // Stadia liefert nur für freigegebene Domains: bei Fehlern ohne geladene Kachel auf swisstopo grau wechseln
- if(id.startsWith('stadia')){let err=0,ok=0;baseLayer.on('tileload',()=>ok++).on('tileerror',()=>{if(++err>=3&&!ok)setBasemap('swisstopo_grau')})}}
+ if(id.startsWith('stadia'))fetch(b.url.replace('{z}/{x}/{y}{r}','12/2143/1434'),{mode:'cors'}).then(r=>{if(!r.ok&&document.getElementById('basemap').value===id)setBasemap('swisstopo_grau')}).catch(()=>{})}
 const qs=new URLSearchParams(location.search);
 document.getElementById('basemap').innerHTML=Object.entries(BASEMAPS).map(([id,b])=>`<option value="${id}">${esc(b.name)}</option>`).join('');
 document.getElementById('basemap').onchange=e=>setBasemap(e.target.value);
