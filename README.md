@@ -39,4 +39,8 @@ Schaffhausen zu ZVV-Haltestellen. Reisetag 12.01.2027 (Fahrplan, ohne Echtzeit),
 
 Ergebnis: ZVV-Fälle gleich 106, andere Umsteigewege 31, andere Verbindung 28, INT später 30, INT früher 5
 (mittlere Abweichung der Ankunft +0,24 min); von ausserhalb gleich 41, später 4, früher 2 (+0,02 min).
+Umstiege, deren Zeit aus einer HRDF-Regel stammt (UMSTEIGZ Zugpaar, UMSTEIGL Linie/Kategorie, UMSTEIGV
+Verwaltung) oder als garantierter Anschluss gilt, sind markiert und zählen nicht als Ursache der Modellierung
+(HRDF Fahrplan 2027, Version vom 15.12.2026 20:44).
+
 Beschreibung der Modellierung: openTdataCH/ojp-sdk#415.
