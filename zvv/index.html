@@ -108,13 +108,16 @@ const BASEMAPS={
  swisstopo_grau:{name:'swisstopo Landeskarte grau',url:'https://wmts.geo.admin.ch/1.0.0/ch.swisstopo.pixelkarte-grau/default/current/3857/{z}/{x}/{y}.jpeg',attr:SWISSTOPO,max:18},
  swissimage:{name:'swisstopo Luftbild (SWISSIMAGE)',url:'https://wmts.geo.admin.ch/1.0.0/ch.swisstopo.swissimage/default/current/3857/{z}/{x}/{y}.jpeg',attr:SWISSTOPO,max:20}};
 let baseLayer=null;
-function setBasemap(id){if(!BASEMAPS[id])id='stadia_light';pref.set('basemap',id);const b=BASEMAPS[id];if(baseLayer)map.removeLayer(baseLayer);
+// Stadia-Kacheln sind nur lokal freigegeben: auf anderen Hosts (z. B. GitHub Pages) entfernen, Standard swisstopo grau
+const LOCAL=['localhost','127.0.0.1'].includes(location.hostname),DEFAULT_BM=LOCAL?'stadia_light':'swisstopo_grau';
+if(!LOCAL){delete BASEMAPS.stadia_light;delete BASEMAPS.stadia_dark;document.querySelectorAll('option[value^="stadia"]').forEach(o=>o.remove())}
+function setBasemap(id){if(!BASEMAPS[id])id=DEFAULT_BM;pref.set('basemap',id);const b=BASEMAPS[id];if(baseLayer)map.removeLayer(baseLayer);
  baseLayer=L.tileLayer(b.url,{maxZoom:20,maxNativeZoom:b.max,attribution:b.attr}).addTo(map);document.getElementById('basemap').value=id}
 const qs=new URLSearchParams(location.search);
 document.getElementById('basemap').innerHTML=Object.entries(BASEMAPS).map(([id,b])=>`<option value="${id}">${esc(b.name)}</option>`).join('');
 document.getElementById('basemap').onchange=e=>setBasemap(e.target.value);
 L.DomEvent.disableClickPropagation(document.querySelector('.bm'));
-setBasemap(qs.get('basemap')||pref.get('basemap','stadia_light'));
+setBasemap(qs.get('basemap')||pref.get('basemap',DEFAULT_BM));
 map.createPane('fp');map.getPane('fp').style.zIndex=420;map.createPane('trip');map.getPane('trip').style.zIndex=450;map.createPane('tripInt');map.getPane('tripInt').style.zIndex=460;
 const gCases=L.layerGroup().addTo(map),gFp=L.layerGroup().addTo(map),gSel=L.layerGroup().addTo(map);
 const legend=L.control({position:'bottomleft'});legend.onAdd=()=>{const d=L.DomUtil.create('div','legend');d.innerHTML=
