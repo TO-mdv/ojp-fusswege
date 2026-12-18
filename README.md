@@ -21,3 +21,22 @@ Gemessen am 11.11.2026 (TEST, Version 1.1.46) sowie am 19. und 20.11.2026 (PROD,
 Die Antwortzeiten sind ohne API-Gateway gemessen.
 
 Kartengrundlage: © swisstopo, © OpenStreetMap-Mitwirkende, OpenFreeMap / OpenMapTiles.
+
+## ZVV-Haltestellenmodellierung: INT gegen PROD (`zvv/`)
+
+**Ansehen:** Unterseite `zvv/` der GitHub Page.
+
+Vergleich von 250 OJP-2.0-TripRequests zwischen INT (mit ZVV-Haltestellenmodellierung: Bereiche,
+Steigzuordnung, Fusswege) und PROD (ohne). 200 Fahrten zwischen ZVV-Haltestellen mit Umstieg an einem
+Bahnhof, 50 Fahrten aus Bern, Basel SBB, Luzern, St. Gallen, Zug, Aarau, Olten, Baden, Chur und
+Schaffhausen zu ZVV-Haltestellen. Reisetag 12.01.2027 (Fahrplan, ohne Echtzeit), gemessen am
+18.12.2026 06:09 UTC. Datenstand INT 17.12.2026, PROD 15.12.2026.
+
+- `zvv/index.html`: Karte und Liste je Fall, Kategorien (gleich, andere Umsteigewege, andere Verbindung,
+  INT früher/später), Umsteigefusswege mit Abweichung. PROD gestrichelt als Referenz, INT durchgezogen.
+- `zvv/geo/`: Fahrten je Fall mit Linienverlauf (LegProjection) für die Karte.
+- `zvv/vergleich.csv`: Ergebnis je Fall.
+
+Ergebnis: ZVV-Fälle gleich 106, andere Umsteigewege 31, andere Verbindung 28, INT später 30, INT früher 5
+(mittlere Abweichung der Ankunft +0,24 min); von ausserhalb gleich 41, später 4, früher 2 (+0,02 min).
+Beschreibung der Modellierung: openTdataCH/ojp-sdk#415.

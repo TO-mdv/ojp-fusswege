@@ -1,0 +1,251 @@
+﻿Fall;Gruppe;Kategorie;Von;Nach;Abfahrt ab;Ankunft PROD;Ankunft INT;Delta Ankunft min;Dauer PROD;Dauer INT;Umstiege PROD;Umstiege INT;gleiche Fahrten;MessageIdentifier PROD;MessageIdentifier INT
+C002;zh;gleich;Jona, Geberit;Zürich, Bahnhof Stadelhofen;07:30;08:21;08:21;0.0;43.0;43.0;1;1;True;zvv-vgl-p-C002;zvv-vgl-i-C002
+C003;zh;gleich;Zürich, Bahnhof Leimbach;Zürich, Bahnhof Altstetten N;07:05;07:38;07:38;0.0;30.0;30.0;1;1;True;zvv-vgl-p-C003;zvv-vgl-i-C003
+C004;zh;gleich;Zürich, Brunau/Mutschellenstr.;Zürich, Bahnhof Stettbach;17:15;17:58;17:58;0.0;35.0;35.0;2;2;True;zvv-vgl-p-C004;zvv-vgl-i-C004
+C005;zh;gleich;Winterthur, Zinzikon;Adliswil, Sihlau;16:50;18:18;18:18;0.0;71.0;72.0;2;2;True;zvv-vgl-p-C005;zvv-vgl-i-C005
+C007;zh;gleich;Nänikon, Heuwinkelstrasse;Zürich, Bahnhof Leimbach;13:10;14:12;14:12;0.0;48.0;48.0;1;1;True;zvv-vgl-p-C007;zvv-vgl-i-C007
+C008;zh;gleich;Richterswil, Untere Schwanden;Zürich, Bahnhof Altstetten N;14:00;15:01;15:01;0.0;51.0;51.0;1;1;True;zvv-vgl-p-C008;zvv-vgl-i-C008
+C009;zh;gleich;Freienbach, Bahnhof SOB;Jona, Geberit;12:20;13:08;13:08;0.0;29.0;29.0;1;1;True;zvv-vgl-p-C009;zvv-vgl-i-C009
+C010;zh;gleich;Affoltern a.A., Bahnhof;Oberrieden, Hubstrasse;09:10;10:14;10:14;0.0;60.0;60.0;2;2;True;zvv-vgl-p-C010;zvv-vgl-i-C010
+C013;zh;gleich;Adliswil, Zopf;Zürich, Sihlcity;08:25;08:49;08:49;0.0;23.0;23.0;1;1;True;zvv-vgl-p-C013;zvv-vgl-i-C013
+C014;zh;gleich;Richterswil, Speerstrasse;Zürich, Bahnhof Enge;07:50;08:38;08:38;0.0;38.0;38.0;1;1;True;zvv-vgl-p-C014;zvv-vgl-i-C014
+C015;zh;gleich;Zürich, Bahnhof Affoltern;Affoltern a.A., Bahnhof;15:10;16:10;16:10;0.0;54.0;54.0;2;2;True;zvv-vgl-p-C015;zvv-vgl-i-C015
+C016;zh;gleich;Killwangen, Bahnhof;Winterthur, Post Seen;16:50;17:55;17:55;0.0;64.0;64.0;1;1;True;zvv-vgl-p-C016;zvv-vgl-i-C016
+C017;zh;andere Verbindung, gleiche Ankunft;Zürich, Brunau/Mutschellenstr.;Winterthur, Bahnhof Grüze;06:30;07:17;07:17;0.0;47.0;47.0;2;2;False;zvv-vgl-p-C017;zvv-vgl-i-C017
+C018;zh;gleich;Embrach, Hard;Schöfflisdorf-O'weningen, Bhf.;14:05;14:52;14:52;0.0;42.0;42.0;2;2;True;zvv-vgl-p-C018;zvv-vgl-i-C018
+C019;zh;gleich;Halbinsel Au;Zürich, Sihlcity Nord;08:40;09:24;09:24;0.0;43.0;43.0;1;1;True;zvv-vgl-p-C019;zvv-vgl-i-C019
+C020;zh;gleich;Adliswil, Zopf;Zürich, Binz;17:40;18:19;18:19;0.0;33.0;33.0;2;2;True;zvv-vgl-p-C020;zvv-vgl-i-C020
+C022;zh;gleiche Fahrten, andere Umsteigewege;Winterthur, Zinzikon;Zürich, Schiffbau;09:50;10:51;10:51;0.0;44.0;44.0;2;2;True;zvv-vgl-p-C022;zvv-vgl-i-C022
+C023;zh;gleich;Winterthur, Bahnhof Grüze;Richterswil, Speerstrasse;14:50;16:21;16:21;0.0;81.0;81.0;2;2;True;zvv-vgl-p-C023;zvv-vgl-i-C023
+C026;zh;INT später;Zürich, Binz;Freienbach, Bahnhof SOB;07:30;08:41;08:43;2.0;62.0;64.0;3;3;True;zvv-vgl-p-C026;zvv-vgl-i-C026
+C027;zh;gleich;Winterthur, Schulhaus Neuhegi;Samstagern, Frohberg;18:35;20:21;20:21;0.0;90.0;90.0;3;3;True;zvv-vgl-p-C027;zvv-vgl-i-C027
+C028;zh;gleich;Schöfflisdorf-O'weningen, Bhf.;Zürich, Bahnhof Affoltern;07:50;08:46;08:46;0.0;40.0;40.0;2;2;True;zvv-vgl-p-C028;zvv-vgl-i-C028
+C029;zh;INT später;Winterthur, Bhf Oberwinterthur;Zürich, Thujastrasse;08:55;10:01;10:08;7.0;50.0;57.0;3;3;False;zvv-vgl-p-C029;zvv-vgl-i-C029
+C030;zh;gleich;Zürich, Bahnhof Enge/Bederstr.;Glattbrugg, Post;17:05;17:42;17:42;0.0;28.0;28.0;1;1;True;zvv-vgl-p-C030;zvv-vgl-i-C030
+C032;zh;gleich;Regensdorf, Althard/Bahnhof;Adliswil, Sood;18:10;19:15;19:15;0.0;46.0;46.0;1;1;True;zvv-vgl-p-C032;zvv-vgl-i-C032
+C033;zh;INT später;Zürich, Bahnhof Wollishofen;Langnau am Albis, Zelg;18:20;19:00;19:01;1.0;27.0;29.0;1;1;True;zvv-vgl-p-C033;zvv-vgl-i-C033
+C036;zh;INT später;Zürich, Allmendstr./Bhf Manegg;Schöfflisdorf-O'weningen, Bhf.;13:15;14:22;14:23;1.0;63.0;66.0;1;1;True;zvv-vgl-p-C036;zvv-vgl-i-C036
+C037;zh;andere Verbindung, gleiche Ankunft;Zürich, Thujastrasse;Samstagern, Frohberg;17:00;18:00;18:00;0.0;54.0;51.0;2;3;False;zvv-vgl-p-C037;zvv-vgl-i-C037
+C038;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Bahnhof Wollishofen;Samstagern, Frohberg;18:50;19:45;19:45;0.0;49.0;49.0;2;2;True;zvv-vgl-p-C038;zvv-vgl-i-C038
+C039;zh;gleich;Adliswil, Zopf;Zürich, Parkplatz Feldermoos;10:40;11:58;11:58;0.0;52.0;52.0;2;2;True;zvv-vgl-p-C039;zvv-vgl-i-C039
+C040;zh;gleich;Winterthur, Schulhaus Neuhegi;Oberrieden, Hubstrasse;09:20;11:14;11:14;0.0;79.0;79.0;3;3;True;zvv-vgl-p-C040;zvv-vgl-i-C040
+C041;zh;gleiche Fahrten, andere Umsteigewege;Affoltern a.A., Bahnhof;Winterthur, Seen;11:05;12:22;12:22;0.0;73.0;73.0;2;2;True;zvv-vgl-p-C041;zvv-vgl-i-C041
+C042;zh;gleich;Richterswil, Speerstrasse;Zürich, Manesseplatz;13:55;14:47;14:47;0.0;47.0;47.0;2;2;True;zvv-vgl-p-C042;zvv-vgl-i-C042
+C043;zh;gleich;Kloten, Balsberg Hardacher;Killwangen, Bahnhof;18:30;19:22;19:22;0.0;47.0;47.0;2;2;True;zvv-vgl-p-C043;zvv-vgl-i-C043
+C044;zh;INT später;Langnau am Albis, Zelg;Zürich, Bahnhof Wipkingen;06:55;07:48;07:49;1.0;39.0;41.0;1;1;True;zvv-vgl-p-C044;zvv-vgl-i-C044
+C045;zh;INT später;Schöfflisdorf-O'weningen, Bhf.;Langnau am Albis, Gartendörfli;10:25;11:45;11:46;1.0;69.0;71.0;1;1;True;zvv-vgl-p-C045;zvv-vgl-i-C045
+C047;zh;gleich;Zürich, Bahnhof Stettbach;Zürich, Sihlstrasse;14:00;14:21;14:21;0.0;20.0;20.0;2;2;True;zvv-vgl-p-C047;zvv-vgl-i-C047
+C048;zh;gleiche Fahrten, andere Umsteigewege;Affoltern a.A., Bahnhof;Winterthur, Schulhaus Neuhegi;15:50;17:21;17:21;0.0;72.0;72.0;2;2;True;zvv-vgl-p-C048;zvv-vgl-i-C048
+C049;zh;gleich;Zürich, Saalsporthalle;Samstagern, Frohberg;11:20;12:21;12:21;0.0;48.0;48.0;2;2;True;zvv-vgl-p-C049;zvv-vgl-i-C049
+C050;zh;gleich;Zürich, Felsenrainstrasse;Waldegg, Birmensdorferstrasse;09:30;10:24;10:24;0.0;53.0;53.0;2;2;True;zvv-vgl-p-C050;zvv-vgl-i-C050
+C051;zh;gleich;Winterthur, Bahnhof Wülflingen;Zürich, Bahnhof Wiedikon;18:00;19:04;19:04;0.0;56.0;56.0;3;3;True;zvv-vgl-p-C051;zvv-vgl-i-C051
+C052;zh;gleich;Schöfflisdorf-O'weningen, Bhf.;Zürich, Thujastrasse;12:30;13:31;13:31;0.0;55.0;55.0;1;1;True;zvv-vgl-p-C052;zvv-vgl-i-C052
+C053;zh;gleich;Zürich, Sihlcity Nord;Adliswil, Zopf;14:50;15:23;15:23;0.0;25.0;25.0;1;1;True;zvv-vgl-p-C053;zvv-vgl-i-C053
+C054;zh;gleich;Glattbrugg, Bahnhof;Jona, Geberit;07:10;08:19;08:19;0.0;55.0;55.0;1;1;True;zvv-vgl-p-C054;zvv-vgl-i-C054
+C055;zh;gleiche Fahrten, andere Umsteigewege;Freienbach, Bahnhof SOB;Affoltern a.A., Bahnhof;14:00;15:25;15:25;0.0;76.0;76.0;3;3;True;zvv-vgl-p-C055;zvv-vgl-i-C055
+C056;zh;gleich;Zürich, Sihlpost / HB;Kloten, Balsberg Hardacher;15:00;15:34;15:34;0.0;29.0;29.0;1;1;True;zvv-vgl-p-C056;zvv-vgl-i-C056
+C057;zh;INT später;Winterthur, Zinzikon;Zürich, Thujastrasse;11:25;12:31;12:38;7.0;54.0;61.0;3;3;False;zvv-vgl-p-C057;zvv-vgl-i-C057
+C058;zh;INT später;Halbinsel Au;Langnau am Albis, Zelg;10:40;11:33;11:34;1.0;52.0;54.0;2;2;True;zvv-vgl-p-C058;zvv-vgl-i-C058
+C059;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Bahnhof Stettbach;Winterthur, Zinzikon;08:20;08:51;08:51;0.0;28.0;28.0;1;1;True;zvv-vgl-p-C059;zvv-vgl-i-C059
+C060;zh;gleich;Zürich, Bahnhof Selnau;Jona, Geberit;15:00;16:05;16:05;0.0;54.0;54.0;2;2;True;zvv-vgl-p-C060;zvv-vgl-i-C060
+C061;zh;gleiche Fahrten, andere Umsteigewege;Freienbach, Bahnhof SOB;Regensdorf, Althard/Bahnhof;09:20;10:51;10:51;0.0;72.0;72.0;2;2;True;zvv-vgl-p-C061;zvv-vgl-i-C061
+C062;zh;gleiche Fahrten, andere Umsteigewege;Winterthur, Bahnhof Wülflingen;Herrliberg (See);08:20;09:40;09:40;0.0;75.0;75.0;2;2;True;zvv-vgl-p-C062;zvv-vgl-i-C062
+C063;zh;gleiche Fahrten, andere Umsteigewege;Richterswil, Untere Schwanden;Winterthur, Bahnhof Wülflingen;13:35;15:42;15:42;0.0;92.0;92.0;3;3;True;zvv-vgl-p-C063;zvv-vgl-i-C063
+C064;zh;INT später;Zürich, Triemlispital;Freienbach, Bahnhof SOB;13:50;15:11;15:13;2.0;69.0;71.0;4;4;False;zvv-vgl-p-C064;zvv-vgl-i-C064
+C065;zh;INT später;Langnau am Albis, Zelg;Winterthur, Bahnhof Grüze;14:30;15:59;16:00;1.0;70.0;72.0;1;1;True;zvv-vgl-p-C065;zvv-vgl-i-C065
+C066;zh;gleich;Kloten, Balsberg Hardacher;Richterswil, Untere Schwanden;14:20;15:29;15:29;0.0;62.0;62.0;2;2;True;zvv-vgl-p-C066;zvv-vgl-i-C066
+C067;zh;gleich;Nänikon, Heuwinkelstrasse;Oberrieden, Hubstrasse;09:40;11:14;11:14;0.0;65.0;65.0;2;2;True;zvv-vgl-p-C067;zvv-vgl-i-C067
+C068;zh;gleich;Winterthur, Zinzikon;Zürich, Binz;14:35;15:30;15:30;0.0;53.0;53.0;2;2;True;zvv-vgl-p-C068;zvv-vgl-i-C068
+C069;zh;INT später;Adliswil, Sihlau;Winterthur, Zinzikon;06:55;08:13;08:14;1.0;72.0;73.0;2;2;True;zvv-vgl-p-C069;zvv-vgl-i-C069
+C070;zh;gleiche Fahrten, andere Umsteigewege;Affoltern a.A., Bahnhof;Winterthur, Bahnhof Grüze;13:05;14:17;14:17;0.0;68.0;68.0;1;1;True;zvv-vgl-p-C070;zvv-vgl-i-C070
+C071;zh;gleich;Freienbach, Bahnhof SOB;Zch, Bhf.Wollishofen/Staubstr.;11:40;12:43;12:43;0.0;60.0;62.0;3;3;True;zvv-vgl-p-C071;zvv-vgl-i-C071
+C072;zh;andere Verbindung, gleiche Ankunft;Schöfflisdorf-O'weningen, Bhf.;Waldegg, Birmensdorferstrasse;13:55;14:59;14:59;0.0;53.0;53.0;2;2;False;zvv-vgl-p-C072;zvv-vgl-i-C072
+C073;zh;gleich;Zürich, Bahnhof Affoltern;Embrach, Hard;13:55;14:48;14:48;0.0;47.0;47.0;3;3;True;zvv-vgl-p-C073;zvv-vgl-i-C073
+C074;zh;gleich;Embrach, Hard;Zürich, Bahnhof Wipkingen;09:55;10:59;10:59;0.0;49.0;49.0;2;2;True;zvv-vgl-p-C074;zvv-vgl-i-C074
+C075;zh;gleich;Zürich, Bahnhof Wollishofen;Zürich, Bahnhof Affoltern;17:30;18:17;18:17;0.0;36.0;36.0;1;1;True;zvv-vgl-p-C075;zvv-vgl-i-C075
+C076;zh;andere Verbindung, gleiche Ankunft;Zürich, Friesenberg;Winterthur, Schulhaus Neuhegi;16:40;17:44;17:44;0.0;64.0;64.0;3;4;False;zvv-vgl-p-C076;zvv-vgl-i-C076
+C077;zh;andere Verbindung, gleiche Ankunft;Halbinsel Au;Nänikon, Heuwinkelstrasse;10:35;12:02;12:02;0.0;74.0;74.0;1;1;False;zvv-vgl-p-C077;zvv-vgl-i-C077
+C078;zh;INT später;Zürich, Bahnhof Oerlikon;Freienbach, Bahnhof SOB;10:35;11:41;11:43;2.0;64.0;66.0;2;2;True;zvv-vgl-p-C078;zvv-vgl-i-C078
+C079;zh;gleich;Killwangen, Bahnhof;Zürich, Bahnhof Oerlikon Nord;07:35;08:12;08:12;0.0;36.0;36.0;1;1;True;zvv-vgl-p-C079;zvv-vgl-i-C079
+C080;zh;gleich;Halbinsel Au;Zürich, Bahnhof Altstetten N;18:45;19:57;19:57;0.0;65.0;67.0;2;2;True;zvv-vgl-p-C080;zvv-vgl-i-C080
+C081;zh;INT später;Zürich, Bahnhof Stadelhofen;Zürich, Bahnhof Altstetten;15:10;15:34;15:36;2.0;24.0;23.0;1;2;False;zvv-vgl-p-C081;zvv-vgl-i-C081
+C082;zh;gleich;Glattbrugg, Post;Zürich, Manegg;06:35;07:20;07:20;0.0;41.0;41.0;2;2;True;zvv-vgl-p-C082;zvv-vgl-i-C082
+C083;zh;INT früher;Samstagern, Frohberg;Winterthur, Seen;10:10;11:42;11:41;-1.0;90.0;89.0;3;3;False;zvv-vgl-p-C083;zvv-vgl-i-C083
+C085;zh;gleich;Zürich, Bahnhof Enge/Bederstr.;Adliswil, Sihlau;17:10;17:38;17:38;0.0;22.0;24.0;1;1;True;zvv-vgl-p-C085;zvv-vgl-i-C085
+C086;zh;INT später;Winterthur, Zinzikon;Langnau am Albis, Zelg;18:20;19:40;19:41;1.0;78.0;80.0;1;1;True;zvv-vgl-p-C086;zvv-vgl-i-C086
+C087;zh;gleich;Killwangen, Bahnhof;Zürich, Sihlcity Nord;10:40;11:31;11:31;0.0;40.0;40.0;2;2;True;zvv-vgl-p-C087;zvv-vgl-i-C087
+C088;zh;gleich;Samstagern, Frohberg;Zürich, Bahnhof Affoltern;07:45;09:07;09:07;0.0;71.0;71.0;2;2;True;zvv-vgl-p-C088;zvv-vgl-i-C088
+C089;zh;gleich;Zürich, Schweighof;Adliswil, Zopf;15:05;15:43;15:43;0.0;35.0;35.0;2;2;True;zvv-vgl-p-C089;zvv-vgl-i-C089
+C090;zh;gleich;Zürich, Bahnhof Oerlikon Nord;Adliswil, Sihlau;11:50;12:38;12:38;0.0;38.0;38.0;1;1;True;zvv-vgl-p-C090;zvv-vgl-i-C090
+C091;zh;gleich;Kloten, Balsberg Hardacher;Zürich, Schiffbau;07:25;07:54;07:54;0.0;26.0;26.0;2;2;True;zvv-vgl-p-C091;zvv-vgl-i-C091
+C092;zh;INT früher;Langnau am Albis, Zelg;Winterthur, Bahnhof Wülflingen;13:00;14:38;14:37;-1.0;89.0;89.0;2;2;False;zvv-vgl-p-C092;zvv-vgl-i-C092
+C093;zh;INT später;Glattbrugg, Post;Langnau am Albis, Zelg;10:25;11:20;11:21;1.0;48.0;50.0;2;2;True;zvv-vgl-p-C093;zvv-vgl-i-C093
+C095;zh;andere Verbindung, gleiche Ankunft;Zürich, Schweighof;Herrliberg (See);18:35;19:25;19:25;0.0;48.0;50.0;2;1;False;zvv-vgl-p-C095;zvv-vgl-i-C095
+C096;zh;gleich;Zürich, Bahnhof Tiefenbrunnen;Richterswil, Speerstrasse;15:50;16:45;16:45;0.0;55.0;55.0;2;2;True;zvv-vgl-p-C096;zvv-vgl-i-C096
+C097;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Friesenberg;Halbinsel Au;18:10;19:18;19:18;0.0;50.0;50.0;2;2;True;zvv-vgl-p-C097;zvv-vgl-i-C097
+C098;zh;gleich;Killwangen, Bahnhof;Zürich, Binz;09:05;09:49;09:49;0.0;43.0;43.0;2;2;True;zvv-vgl-p-C098;zvv-vgl-i-C098
+C099;zh;andere Verbindung, gleiche Ankunft;Winterthur, Zinzikon;Zürich, Bahnhofstrasse/HB;07:55;08:46;08:46;0.0;47.0;47.0;1;2;False;zvv-vgl-p-C099;zvv-vgl-i-C099
+C100;zh;gleich;Nänikon, Heuwinkelstrasse;Zürich, Manegg;17:45;18:40;18:40;0.0;46.0;46.0;1;1;True;zvv-vgl-p-C100;zvv-vgl-i-C100
+C101;zh;andere Verbindung, gleiche Ankunft;Zürich, Sihlcity;Winterthur, Zinzikon;10:00;11:14;11:14;0.0;64.0;66.0;2;2;False;zvv-vgl-p-C101;zvv-vgl-i-C101
+C102;zh;andere Verbindung, gleiche Ankunft;Winterthur, Bahnhof Grüze;Zürich, Bahnhof Leimbach;10:20;11:32;11:32;0.0;69.0;69.0;2;2;False;zvv-vgl-p-C102;zvv-vgl-i-C102
+C103;zh;andere Verbindung, gleiche Ankunft;Richterswil, Untere Schwanden;Zürich, Bahnhof Leimbach;17:15;18:23;18:23;0.0;54.0;54.0;3;3;False;zvv-vgl-p-C103;zvv-vgl-i-C103
+C104;zh;gleich;Winterthur, Seen;Zürich, Bahnhof Enge/Bederstr.;15:50;16:42;16:42;0.0;43.0;43.0;1;1;True;zvv-vgl-p-C104;zvv-vgl-i-C104
+C105;zh;INT später;Zürich, Bahnhof Oerlikon;Zürich, Allmendstr./Bhf Manegg;13:15;13:50;13:52;2.0;33.0;35.0;1;1;True;zvv-vgl-p-C105;zvv-vgl-i-C105
+C106;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Schweighof;Winterthur, Hegifeld;11:45;12:50;12:50;0.0;57.0;57.0;2;2;True;zvv-vgl-p-C106;zvv-vgl-i-C106
+C107;zh;andere Verbindung, gleiche Ankunft;Winterthur, Bahnhof Grüze;Nänikon, Heuwinkelstrasse;08:45;09:47;09:47;0.0;61.0;47.0;3;2;False;zvv-vgl-p-C107;zvv-vgl-i-C107
+C108;zh;gleich;Winterthur, Bahnhof Wülflingen;Zürich, Felsenrainstrasse;08:20;09:21;09:21;0.0;43.0;43.0;2;2;True;zvv-vgl-p-C108;zvv-vgl-i-C108
+C110;zh;gleich;Adliswil, Zopf;Freienbach, Bahnhof SOB;17:25;18:48;18:48;0.0;82.0;82.0;3;3;True;zvv-vgl-p-C110;zvv-vgl-i-C110
+C112;zh;gleich;Winterthur, Bahnhof Wülflingen;Adliswil, Sihlau;17:05;18:28;18:28;0.0;72.0;73.0;2;2;True;zvv-vgl-p-C112;zvv-vgl-i-C112
+C113;zh;andere Verbindung, gleiche Ankunft;Killwangen, Bahnhof;Herrliberg (See);10:20;11:25;11:25;0.0;64.0;64.0;1;1;False;zvv-vgl-p-C113;zvv-vgl-i-C113
+C114;zh;gleich;Richterswil, Untere Schwanden;Winterthur, Zinzikon;07:35;09:36;09:36;0.0;86.0;86.0;2;2;True;zvv-vgl-p-C114;zvv-vgl-i-C114
+C115;zh;gleich;Zürich, Triemlispital;Schöfflisdorf-O'weningen, Bhf.;08:05;09:22;09:22;0.0;52.0;52.0;2;2;True;zvv-vgl-p-C115;zvv-vgl-i-C115
+C116;zh;andere Verbindung, gleiche Ankunft;Winterthur, Seen;Jona, Geberit;12:55;14:05;14:05;0.0;66.0;66.0;4;2;False;zvv-vgl-p-C116;zvv-vgl-i-C116
+C117;zh;gleich;Zürich, Seebacherplatz;Adliswil, Sihlau;13:55;14:38;14:38;0.0;41.0;42.0;2;2;True;zvv-vgl-p-C117;zvv-vgl-i-C117
+C119;zh;INT später;Winterthur, Bahnhof Grüze;Langnau am Albis, Zelg;17:15;18:40;18:41;1.0;82.0;82.0;2;2;False;zvv-vgl-p-C119;zvv-vgl-i-C119
+C121;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Brunau/Mutschellenstr.;Halbinsel Au;18:35;19:41;19:41;0.0;63.0;63.0;2;2;True;zvv-vgl-p-C121;zvv-vgl-i-C121
+C122;zh;INT später;Adliswil, Sihlau;Zürich, Triemli;08:15;08:54;08:56;2.0;33.0;35.0;2;2;True;zvv-vgl-p-C122;zvv-vgl-i-C122
+C123;zh;gleich;Zürich, Friesenberg;Samstagern, Frohberg;10:55;12:07;12:07;0.0;62.0;62.0;2;2;True;zvv-vgl-p-C123;zvv-vgl-i-C123
+C125;zh;gleich;Affoltern a.A., Bahnhof;Zürich, Bahnhof Leimbach;14:20;15:32;15:32;0.0;48.0;48.0;1;1;True;zvv-vgl-p-C125;zvv-vgl-i-C125
+C127;zh;andere Verbindung, gleiche Ankunft;Richterswil, Untere Schwanden;Winterthur, Post Seen;06:40;08:37;08:37;0.0;98.0;87.0;3;3;False;zvv-vgl-p-C127;zvv-vgl-i-C127
+C128;zh;gleich;Embrach, Hard;Halbinsel Au;12:10;13:48;13:48;0.0;98.0;98.0;2;2;True;zvv-vgl-p-C128;zvv-vgl-i-C128
+C129;zh;gleich;Oberrieden, Hubstrasse;Zürich, Bahnhof Oerlikon Nord;15:35;16:22;16:22;0.0;37.0;37.0;1;1;True;zvv-vgl-p-C129;zvv-vgl-i-C129
+C130;zh;andere Verbindung, gleiche Ankunft;Embrach, Hard;Zürich, Thujastrasse;13:40;14:46;14:46;0.0;60.0;66.0;3;2;False;zvv-vgl-p-C130;zvv-vgl-i-C130
+C131;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Bahnhof Leimbach;Winterthur, Seen;07:20;08:39;08:39;0.0;71.0;71.0;2;2;True;zvv-vgl-p-C131;zvv-vgl-i-C131
+C132;zh;gleich;Killwangen, Bahnhof;Zürich, Bahnhof Enge/Bederstr.;07:05;07:45;07:45;0.0;39.0;39.0;1;1;True;zvv-vgl-p-C132;zvv-vgl-i-C132
+C133;zh;gleich;Oberrieden, Hubstrasse;Winterthur, Bahnhof Grüze;14:45;15:59;15:59;0.0;74.0;74.0;2;2;True;zvv-vgl-p-C133;zvv-vgl-i-C133
+C134;zh;gleich;Herrliberg (See);Zürich, Bahnhof Enge;09:20;10:11;10:11;0.0;40.0;40.0;1;1;True;zvv-vgl-p-C134;zvv-vgl-i-C134
+C135;zh;gleich;Zürich,Kalkbreite/Bhf.Wiedikon;Richterswil, Untere Schwanden;17:40;18:29;18:29;0.0;46.0;46.0;1;1;True;zvv-vgl-p-C135;zvv-vgl-i-C135
+C136;zh;gleich;Zürich, Bahnhof Wiedikon;Schöfflisdorf-O'weningen, Bhf.;09:15;10:22;10:22;0.0;45.0;45.0;1;1;True;zvv-vgl-p-C136;zvv-vgl-i-C136
+C137;zh;andere Verbindung, gleiche Ankunft;Freienbach, Bahnhof SOB;Zürich, Manegg;08:35;09:50;09:50;0.0;67.0;69.0;4;4;False;zvv-vgl-p-C137;zvv-vgl-i-C137
+C139;zh;gleiche Fahrten, andere Umsteigewege;Schöfflisdorf-O'weningen, Bhf.;Halbinsel Au;14:25;16:11;16:11;0.0;95.0;95.0;2;2;True;zvv-vgl-p-C139;zvv-vgl-i-C139
+C140;zh;gleich;Zürich, Schiffbau;Nänikon, Heuwinkelstrasse;10:55;11:34;11:34;0.0;30.0;30.0;2;2;True;zvv-vgl-p-C140;zvv-vgl-i-C140
+C142;zh;INT früher;Adliswil, Sood;Zürich, Friesenberg;11:55;12:28;12:26;-2.0;33.0;31.0;2;0;False;zvv-vgl-p-C142;zvv-vgl-i-C142
+C143;zh;INT später;Adliswil, Sihlau;Zürich, Felsenrainstrasse;06:40;07:20;07:21;1.0;39.0;40.0;2;2;True;zvv-vgl-p-C143;zvv-vgl-i-C143
+C144;zh;INT später;Adliswil, Sood;Winterthur, Schulhaus Neuhegi;09:50;11:09;11:10;1.0;74.0;75.0;2;2;True;zvv-vgl-p-C144;zvv-vgl-i-C144
+C145;zh;gleich;Affoltern a.A., Bahnhof;Regensdorf, Althard/Bahnhof;13:05;14:11;14:11;0.0;62.0;62.0;1;1;True;zvv-vgl-p-C145;zvv-vgl-i-C145
+C146;zh;gleiche Fahrten, andere Umsteigewege;Killwangen, Bahnhof;Affoltern a.A., Bahnhof;11:55;13:10;13:10;0.0;49.0;49.0;1;1;True;zvv-vgl-p-C146;zvv-vgl-i-C146
+C147;zh;gleiche Fahrten, andere Umsteigewege;Halbinsel Au;Zürich, Thujastrasse;09:30;10:26;10:26;0.0;45.0;45.0;2;2;True;zvv-vgl-p-C147;zvv-vgl-i-C147
+C148;zh;INT später;Kloten, Balsberg Hardacher;Zürich, Friesenberg;11:45;12:22;12:28;6.0;34.0;40.0;3;4;False;zvv-vgl-p-C148;zvv-vgl-i-C148
+C149;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Bahnhof Affoltern;Winterthur, Schulhaus Neuhegi;11:40;12:39;12:39;0.0;53.0;53.0;2;2;True;zvv-vgl-p-C149;zvv-vgl-i-C149
+C150;zh;INT später;Winterthur, Zinzikon;Zürich, Bahnhof Wipkingen;08:05;08:55;08:58;3.0;48.0;51.0;3;3;False;zvv-vgl-p-C150;zvv-vgl-i-C150
+C151;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Bahnhof Oerlikon;Winterthur, Bahnhof Grüze;13:35;14:17;14:17;0.0;38.0;38.0;1;1;True;zvv-vgl-p-C151;zvv-vgl-i-C151
+C152;zh;gleich;Samstagern, Frohberg;Winterthur, Hegifeld;18:00;19:34;19:34;0.0;82.0;82.0;2;2;True;zvv-vgl-p-C152;zvv-vgl-i-C152
+C153;zh;gleich;Zürich, Bahnhof Stettbach;Zürich, Binz;09:15;09:49;09:49;0.0;32.0;32.0;2;2;True;zvv-vgl-p-C153;zvv-vgl-i-C153
+C154;zh;INT später;Adliswil, Sihlau;Herrliberg (See);15:45;16:55;16:56;1.0;64.0;65.0;1;1;True;zvv-vgl-p-C154;zvv-vgl-i-C154
+C155;zh;gleiche Fahrten, andere Umsteigewege;Freienbach, Bahnhof SOB;Winterthur, Bahnhof Grüze;12:30;13:59;13:59;0.0;80.0;80.0;2;2;True;zvv-vgl-p-C155;zvv-vgl-i-C155
+C156;zh;andere Verbindung, gleiche Ankunft;Zürich, Bahnhof Hardbrücke;Halbinsel Au;18:45;19:48;19:48;0.0;51.0;52.0;3;2;False;zvv-vgl-p-C156;zvv-vgl-i-C156
+C157;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Bahnhof Altstetten;Winterthur, Bahnhof Grüze;10:40;11:34;11:34;0.0;52.0;52.0;3;3;True;zvv-vgl-p-C157;zvv-vgl-i-C157
+C159;zh;gleich;Schöfflisdorf-O'weningen, Bhf.;Zürich, Stauffacher;08:20;09:15;09:15;0.0;39.0;39.0;1;1;True;zvv-vgl-p-C159;zvv-vgl-i-C159
+C160;zh;gleich;Richterswil, Untere Schwanden;Zürich, Bahnhof Wipkingen;14:35;15:59;15:59;0.0;60.0;60.0;3;3;True;zvv-vgl-p-C160;zvv-vgl-i-C160
+C161;zh;gleich;Zürich, Bahnhof Affoltern;Adliswil, Sood;18:15;19:05;19:05;0.0;45.0;46.0;2;2;True;zvv-vgl-p-C161;zvv-vgl-i-C161
+C162;zh;gleiche Fahrten, andere Umsteigewege;Samstagern, Frohberg;Winterthur, Schulhaus Neuhegi;11:20;13:09;13:09;0.0;93.0;93.0;2;2;True;zvv-vgl-p-C162;zvv-vgl-i-C162
+C163;zh;gleich;Zürich, Thujastrasse;Killwangen, Bahnhof;10:15;11:06;11:06;0.0;48.0;48.0;1;1;True;zvv-vgl-p-C163;zvv-vgl-i-C163
+C164;zh;gleich;Zürich, Stauffacher;Regensdorf, Althard/Bahnhof;17:45;18:21;18:21;0.0;31.0;31.0;1;1;True;zvv-vgl-p-C164;zvv-vgl-i-C164
+C165;zh;gleich;Zürich, Bahnhof Oerlikon Nord;Jona, Geberit;16:15;17:19;17:19;0.0;52.0;52.0;1;1;True;zvv-vgl-p-C165;zvv-vgl-i-C165
+C166;zh;andere Verbindung, gleiche Ankunft;Winterthur, Bahnhof Wülflingen;Oberrieden, Hubstrasse;14:20;16:14;16:14;0.0;86.0;86.0;4;3;False;zvv-vgl-p-C166;zvv-vgl-i-C166
+C167;zh;andere Verbindung, gleiche Ankunft;Winterthur, Bahnhof Grüze;Jona, Geberit;17:45;19:05;19:05;0.0;65.0;65.0;4;2;False;zvv-vgl-p-C167;zvv-vgl-i-C167
+C168;zh;gleich;Zürich, Manesseplatz;Richterswil, Untere Schwanden;15:55;16:59;16:59;0.0;48.0;48.0;2;2;True;zvv-vgl-p-C168;zvv-vgl-i-C168
+C169;zh;gleiche Fahrten, andere Umsteigewege;Glattbrugg, Post;Zürich, Schweighof;07:55;08:30;08:30;0.0;34.0;34.0;2;2;True;zvv-vgl-p-C169;zvv-vgl-i-C169
+C170;zh;gleich;Zürich,Kalkbreite/Bhf.Wiedikon;Jona, Geberit;11:30;12:35;12:35;0.0;57.0;57.0;2;2;True;zvv-vgl-p-C170;zvv-vgl-i-C170
+C171;zh;INT früher;Schöfflisdorf-O'weningen, Bhf.;Winterthur, Seen;13:00;14:19;14:18;-1.0;73.0;72.0;3;3;False;zvv-vgl-p-C171;zvv-vgl-i-C171
+C172;zh;gleich;Jona, Geberit;Affoltern a.A., Bahnhof;07:20;08:40;08:40;0.0;79.0;79.0;1;1;True;zvv-vgl-p-C172;zvv-vgl-i-C172
+C173;zh;gleich;Zürich, Bahnhof Altstetten N;Oberrieden, Hubstrasse;14:25;15:14;15:14;0.0;42.0;42.0;2;2;True;zvv-vgl-p-C173;zvv-vgl-i-C173
+C174;zh;gleich;Waldegg, Birmensdorferstrasse;Winterthur, Bahnhof Wülflingen;14:20;15:42;15:42;0.0;66.0;66.0;2;2;True;zvv-vgl-p-C174;zvv-vgl-i-C174
+C175;zh;andere Verbindung, gleiche Ankunft;Winterthur, Schulhaus Neuhegi;Freienbach, Bahnhof SOB;15:40;17:18;17:18;0.0;88.0;88.0;3;3;False;zvv-vgl-p-C175;zvv-vgl-i-C175
+C178;zh;gleiche Fahrten, andere Umsteigewege;Winterthur, Hegifeld;Zürich, Bahnhof Altstetten;11:00;11:54;11:54;0.0;45.0;45.0;1;1;True;zvv-vgl-p-C178;zvv-vgl-i-C178
+C179;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Sihlcity Nord;Winterthur, Schulhaus Neuhegi;10:30;11:39;11:39;0.0;57.0;57.0;2;2;True;zvv-vgl-p-C179;zvv-vgl-i-C179
+C180;zh;INT später;Zürich, Stauffacher;Freienbach, Bahnhof SOB;07:35;08:41;08:43;2.0;56.0;58.0;3;3;True;zvv-vgl-p-C180;zvv-vgl-i-C180
+C182;zh;gleiche Fahrten, andere Umsteigewege;Embrach, Hard;Winterthur, Zinzikon;18:50;19:45;19:45;0.0;45.0;45.0;1;1;True;zvv-vgl-p-C182;zvv-vgl-i-C182
+C183;zh;INT später;Langnau am Albis, Gartendörfli;Winterthur, Zinzikon;15:35;16:59;17:00;1.0;75.0;77.0;3;3;True;zvv-vgl-p-C183;zvv-vgl-i-C183
+C184;zh;INT später;Zürich, Central;Langnau am Albis, Zelg;06:55;07:40;07:41;1.0;31.0;30.0;1;0;False;zvv-vgl-p-C184;zvv-vgl-i-C184
+C185;zh;INT später;Langnau am Albis, Gartendörfli;Winterthur, Schulhaus Neuhegi;16:30;18:06;18:07;1.0;82.0;84.0;2;2;False;zvv-vgl-p-C185;zvv-vgl-i-C185
+C186;zh;gleich;Nänikon, Heuwinkelstrasse;Winterthur, Post Seen;14:10;15:25;15:25;0.0;46.0;46.0;2;2;True;zvv-vgl-p-C186;zvv-vgl-i-C186
+C187;zh;andere Verbindung, gleiche Ankunft;Zürich, Manegg;Oberrieden, Hubstrasse;13:00;13:44;13:44;0.0;37.0;37.0;3;3;False;zvv-vgl-p-C187;zvv-vgl-i-C187
+C188;zh;gleich;Zürich, Parkplatz Feldermoos;Winterthur, Seen;07:30;09:01;09:01;0.0;68.0;68.0;1;1;True;zvv-vgl-p-C188;zvv-vgl-i-C188
+C189;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Bahnhof Wipkingen;Winterthur, Schulhaus Neuhegi;08:35;09:39;09:39;0.0;55.0;55.0;1;1;True;zvv-vgl-p-C189;zvv-vgl-i-C189
+C191;zh;gleich;Winterthur, Bahnhof Grüze;Zürich, Bahnhof Wollishofen;13:25;14:32;14:32;0.0;51.0;51.0;1;1;True;zvv-vgl-p-C191;zvv-vgl-i-C191
+C192;zh;andere Verbindung, gleiche Ankunft;Halbinsel Au;Zürich, Schiffbau;12:50;14:03;14:03;0.0;52.0;52.0;2;2;False;zvv-vgl-p-C192;zvv-vgl-i-C192
+C193;zh;gleich;Schöfflisdorf-O'weningen, Bhf.;Zürich, Manesseplatz;11:00;11:54;11:54;0.0;48.0;48.0;1;1;True;zvv-vgl-p-C193;zvv-vgl-i-C193
+C194;zh;gleich;Schöfflisdorf-O'weningen, Bhf.;Winterthur, Bahnhof Wülflingen;07:05;07:49;07:49;0.0;43.0;43.0;2;2;True;zvv-vgl-p-C194;zvv-vgl-i-C194
+C195;zh;gleich;Waldegg, Birmensdorferstrasse;Zürich, Sihlcity;13:00;13:24;13:24;0.0;24.0;24.0;1;1;True;zvv-vgl-p-C195;zvv-vgl-i-C195
+C196;zh;gleich;Jona, Geberit;Zürich, Bahnhof Stettbach;10:05;10:57;10:57;0.0;49.0;49.0;2;2;True;zvv-vgl-p-C196;zvv-vgl-i-C196
+C197;zh;INT später;Adliswil, Sood;Winterthur, Seen;17:00;18:01;18:02;1.0;56.0;57.0;1;1;True;zvv-vgl-p-C197;zvv-vgl-i-C197
+C198;zh;gleich;Adliswil, Zopf;Zürich, Bahnhof Altstetten N;06:35;07:27;07:27;0.0;41.0;41.0;2;2;True;zvv-vgl-p-C198;zvv-vgl-i-C198
+C199;zh;INT später;Zürich, Allmendstr./Bhf Manegg;Winterthur, Bahnhof Wülflingen;11:35;12:42;12:43;1.0;63.0;66.0;2;2;True;zvv-vgl-p-C199;zvv-vgl-i-C199
+C201;zh;INT früher;Adliswil, Sihlau;Zürich, Thujastrasse;17:10;17:34;17:32;-2.0;23.0;21.0;1;0;False;zvv-vgl-p-C201;zvv-vgl-i-C201
+C202;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Seebacherplatz;Zürich, Schweighof;15:50;16:23;16:23;0.0;31.0;31.0;3;3;True;zvv-vgl-p-C202;zvv-vgl-i-C202
+C203;zh;gleich;Zürich, Bahnhof Stadelhofen;Adliswil, Sihlau;18:45;19:18;19:18;0.0;31.0;33.0;1;1;True;zvv-vgl-p-C203;zvv-vgl-i-C203
+C204;zh;gleich;Winterthur, Schulhaus Neuhegi;Zürich, Sihlquai/HB;08:55;09:35;09:35;0.0;40.0;40.0;1;1;True;zvv-vgl-p-C204;zvv-vgl-i-C204
+C205;zh;gleich;Zürich, Thujastrasse;Schöfflisdorf-O'weningen, Bhf.;14:45;15:52;15:52;0.0;56.0;56.0;1;1;True;zvv-vgl-p-C205;zvv-vgl-i-C205
+C206;zh;gleich;Zürich, Bahnhof Affoltern;Winterthur, Seen;07:10;08:01;08:01;0.0;48.0;48.0;2;2;True;zvv-vgl-p-C206;zvv-vgl-i-C206
+C208;zh;gleich;Zürich, Felsenrainstrasse;Killwangen, Bahnhof;17:00;17:36;17:36;0.0;36.0;36.0;2;2;True;zvv-vgl-p-C208;zvv-vgl-i-C208
+C209;zh;andere Verbindung, gleiche Ankunft;Winterthur, Bahnhof Wülflingen;Jona, Geberit;14:45;16:05;16:05;0.0;79.0;79.0;4;3;False;zvv-vgl-p-C209;zvv-vgl-i-C209
+C210;zh;gleich;Glattbrugg, Bahnhof;Affoltern a.A., Bahnhof;10:00;11:10;11:10;0.0;46.0;46.0;1;1;True;zvv-vgl-p-C210;zvv-vgl-i-C210
+C211;zh;gleich;Zürich, Schweighof;Adliswil, Sihlau;15:00;15:38;15:38;0.0;30.0;31.0;1;1;True;zvv-vgl-p-C211;zvv-vgl-i-C211
+C212;zh;gleich;Zürich, Sihlcity Nord;Zürich, Bahnhof Affoltern;18:20;18:56;18:56;0.0;32.0;32.0;1;1;True;zvv-vgl-p-C212;zvv-vgl-i-C212
+C213;zh;gleich;Schöfflisdorf-O'weningen, Bhf.;Adliswil, Sihlau;09:55;11:18;11:18;0.0;72.0;73.0;1;1;True;zvv-vgl-p-C213;zvv-vgl-i-C213
+C214;zh;gleich;Winterthur, Bahnhof Wülflingen;Zürich, Bahnhof Leimbach;17:05;18:22;18:22;0.0;66.0;66.0;2;2;True;zvv-vgl-p-C214;zvv-vgl-i-C214
+C215;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Bahnhof Stadelhofen;Halbinsel Au;11:55;12:48;12:48;0.0;50.0;50.0;2;2;True;zvv-vgl-p-C215;zvv-vgl-i-C215
+C218;zh;gleich;Killwangen, Bahnhof;Zürich, Bahnhof Leimbach;16:20;17:12;17:12;0.0;51.0;51.0;1;1;True;zvv-vgl-p-C218;zvv-vgl-i-C218
+C219;zh;andere Verbindung, gleiche Ankunft;Glattbrugg, Post;Herrliberg (See);12:55;13:40;13:40;0.0;44.0;44.0;1;1;False;zvv-vgl-p-C219;zvv-vgl-i-C219
+C220;zh;andere Verbindung, gleiche Ankunft;Winterthur, Bahnhof Grüze;Kloten, Balsberg Hardacher;16:30;17:20;17:20;0.0;39.0;39.0;2;2;False;zvv-vgl-p-C220;zvv-vgl-i-C220
+C221;zh;andere Verbindung, gleiche Ankunft;Zürich, Manesseplatz;Samstagern, Frohberg;09:00;10:02;10:02;0.0;47.0;51.0;3;2;False;zvv-vgl-p-C221;zvv-vgl-i-C221
+C222;zh;andere Verbindung, gleiche Ankunft;Zürich,Kalkbreite/Bhf.Wiedikon;Zürich, Seebacherplatz;13:05;13:35;13:35;0.0;25.0;27.0;3;3;False;zvv-vgl-p-C222;zvv-vgl-i-C222
+C223;zh;gleiche Fahrten, andere Umsteigewege;Winterthur, Post Seen;Zürich, Bahnhof Wipkingen;15:15;16:11;16:11;0.0;55.0;55.0;3;3;True;zvv-vgl-p-C223;zvv-vgl-i-C223
+C224;zh;gleich;Kloten, Balsberg Hardacher;Zürich, Binz;17:25;18:00;18:00;0.0;35.0;35.0;2;2;True;zvv-vgl-p-C224;zvv-vgl-i-C224
+C227;zh;gleiche Fahrten, andere Umsteigewege;Winterthur, Post Seen;Embrach, Hard;07:35;08:29;08:29;0.0;50.0;50.0;1;1;True;zvv-vgl-p-C227;zvv-vgl-i-C227
+C228;zh;gleich;Zürich, Bahnhof Altstetten;Freienbach, Bahnhof SOB;07:55;08:48;08:48;0.0;52.0;52.0;1;1;True;zvv-vgl-p-C228;zvv-vgl-i-C228
+C229;zh;INT später;Langnau am Albis, Gartendörfli;Zürich, Bahnhof Affoltern;17:15;18:17;18:18;1.0;53.0;55.0;1;1;True;zvv-vgl-p-C229;zvv-vgl-i-C229
+C230;zh;gleich;Zürich, Seebacherplatz;Zürich, Bahnhofquai/HB;11:50;12:11;12:11;0.0;19.0;19.0;0;0;True;zvv-vgl-p-C230;zvv-vgl-i-C230
+C231;zh;andere Verbindung, gleiche Ankunft;Winterthur, Schulhaus Neuhegi;Schöfflisdorf-O'weningen, Bhf.;15:55;17:22;17:22;0.0;69.0;69.0;3;3;False;zvv-vgl-p-C231;zvv-vgl-i-C231
+C232;zh;gleich;Winterthur, Bahnhof Wülflingen;Winterthur, Schulhaus Neuhegi;18:10;18:50;18:50;0.0;34.0;34.0;0;0;True;zvv-vgl-p-C232;zvv-vgl-i-C232
+X01;extern;gleich;Bern;Zürich, Bahnhof Hardbrücke;11:15;12:42;12:42;0.0;71.0;71.0;1;1;True;zvv-vgl-p-X01;zvv-vgl-i-X01
+X02;extern;gleich;Bern;Zürich, Sihlstrasse;14:35;16:06;16:06;0.0;90.0;90.0;2;2;True;zvv-vgl-p-X02;zvv-vgl-i-X02
+X03;extern;gleich;Bern;Zürich, Bahnhof Altstetten;13:10;14:48;14:48;0.0;77.0;77.0;1;1;True;zvv-vgl-p-X03;zvv-vgl-i-X03
+X04;extern;gleich;Bern;Zürich, Central;17:00;18:07;18:07;0.0;65.0;65.0;1;1;True;zvv-vgl-p-X04;zvv-vgl-i-X04
+X05;extern;gleich;Bern;Zürich, Bahnhofplatz/HB;15:30;16:35;16:35;0.0;64.0;64.0;0;0;True;zvv-vgl-p-X05;zvv-vgl-i-X05
+X06;extern;gleich;Basel SBB;Zürich, Bahnhof Enge/Bederstr.;07:35;09:03;09:03;0.0;87.0;87.0;1;1;True;zvv-vgl-p-X06;zvv-vgl-i-X06
+X07;extern;gleich;Basel SBB;Zürich, Schiffbau;14:20;15:41;15:41;0.0;68.0;68.0;1;1;True;zvv-vgl-p-X07;zvv-vgl-i-X07
+X08;extern;gleich;Basel SBB;Oberrieden, Hubstrasse;06:35;08:44;08:44;0.0;97.0;97.0;2;2;True;zvv-vgl-p-X08;zvv-vgl-i-X08
+X09;extern;andere Verbindung, gleiche Ankunft;Basel SBB;Zürich, Friesenberg;10:55;12:22;12:22;0.0;75.0;75.0;2;2;False;zvv-vgl-p-X09;zvv-vgl-i-X09
+X10;extern;INT früher;Basel SBB;Winterthur, Bahnhof Grüze;12:20;14:17;14:12;-5.0;104.0;99.0;1;2;False;zvv-vgl-p-X10;zvv-vgl-i-X10
+X11;extern;gleich;Luzern;Zürich, Stauffacher;14:45;16:03;16:03;0.0;54.0;54.0;1;1;True;zvv-vgl-p-X11;zvv-vgl-i-X11
+X12;extern;gleich;Luzern;Zürich, Bahnhof Tiefenbrunnen;09:30;10:49;10:49;0.0;74.0;74.0;1;1;True;zvv-vgl-p-X12;zvv-vgl-i-X12
+X13;extern;gleich;Luzern;Winterthur, Hegifeld;11:00;12:34;12:34;0.0;85.0;85.0;1;1;True;zvv-vgl-p-X13;zvv-vgl-i-X13
+X14;extern;gleich;Luzern;Glattbrugg, Post;18:55;20:20;20:20;0.0;71.0;71.0;2;2;True;zvv-vgl-p-X14;zvv-vgl-i-X14
+X15;extern;gleich;Luzern;Zürich, Bahnhof Hardbrücke;11:25;12:42;12:42;0.0;67.0;67.0;1;1;True;zvv-vgl-p-X15;zvv-vgl-i-X15
+X16;extern;gleich;St. Gallen;Zürich, Bahnhof Oerlikon;16:25;17:33;17:33;0.0;65.0;65.0;1;1;True;zvv-vgl-p-X16;zvv-vgl-i-X16
+X17;extern;gleich;St. Gallen;Kloten, Balsberg Hardacher;10:20;11:28;11:28;0.0;60.0;60.0;1;1;True;zvv-vgl-p-X17;zvv-vgl-i-X17
+X18;extern;gleiche Fahrten, andere Umsteigewege;St. Gallen;Herrliberg (See);18:25;19:55;19:55;0.0;87.0;87.0;2;2;True;zvv-vgl-p-X18;zvv-vgl-i-X18
+X19;extern;gleich;St. Gallen;Zürich, Schiffbau;11:55;13:06;13:06;0.0;68.0;68.0;2;2;True;zvv-vgl-p-X19;zvv-vgl-i-X19
+X20;extern;gleich;St. Gallen;Zürich, Sihlpost / HB;09:45;11:07;11:07;0.0;69.0;69.0;0;0;True;zvv-vgl-p-X20;zvv-vgl-i-X20
+X21;extern;gleich;Zug;Adliswil, Zopf;12:45;14:03;14:03;0.0;59.0;59.0;2;2;True;zvv-vgl-p-X21;zvv-vgl-i-X21
+X22;extern;gleich;Zug;Zürich, Manegg;13:45;14:40;14:40;0.0;36.0;36.0;1;1;True;zvv-vgl-p-X22;zvv-vgl-i-X22
+X23;extern;gleich;Zug;Zürich, Stauffacher;14:30;15:06;15:06;0.0;35.0;35.0;1;1;True;zvv-vgl-p-X23;zvv-vgl-i-X23
+X24;extern;gleich;Zug;Zürich, Sihlquai/HB;09:45;10:32;10:32;0.0;34.0;34.0;0;0;True;zvv-vgl-p-X24;zvv-vgl-i-X24
+X25;extern;gleich;Zug;Zürich, Central Polybahn;14:55;15:37;15:37;0.0;39.0;39.0;1;1;True;zvv-vgl-p-X25;zvv-vgl-i-X25
+X26;extern;gleich;Aarau;Waldegg, Birmensdorferstrasse;12:20;13:25;13:25;0.0;54.0;54.0;1;1;True;zvv-vgl-p-X26;zvv-vgl-i-X26
+X27;extern;gleich;Aarau;Zürich, Sihlstrasse;15:45;16:37;16:37;0.0;44.0;44.0;2;2;True;zvv-vgl-p-X27;zvv-vgl-i-X27
+X28;extern;gleich;Aarau;Zürich, Bahnhof Oerlikon Nord;16:30;17:14;17:14;0.0;43.0;43.0;1;1;True;zvv-vgl-p-X28;zvv-vgl-i-X28
+X29;extern;INT später;Aarau;Zürich, Bahnhof Wipkingen;09:35;10:35;10:37;2.0;48.0;50.0;2;1;False;zvv-vgl-p-X29;zvv-vgl-i-X29
+X30;extern;INT früher;Aarau;Winterthur, Hegifeld;18:25;19:50;19:48;-2.0;79.0;77.0;1;1;False;zvv-vgl-p-X30;zvv-vgl-i-X30
+X31;extern;gleich;Olten;Zürich, Bhf. Wollishofen/Werft;16:25;17:33;17:33;0.0;63.0;63.0;1;1;True;zvv-vgl-p-X31;zvv-vgl-i-X31
+X32;extern;gleich;Olten;Zürich, Central Polybahn;15:15;16:09;16:09;0.0;49.0;49.0;1;1;True;zvv-vgl-p-X32;zvv-vgl-i-X32
+X33;extern;gleich;Olten;Winterthur, Schulhaus Neuhegi;17:50;19:22;19:22;0.0;83.0;83.0;1;1;True;zvv-vgl-p-X33;zvv-vgl-i-X33
+X34;extern;gleich;Olten;Zürich, Schweighof;07:05;08:15;08:15;0.0;55.0;55.0;1;1;True;zvv-vgl-p-X34;zvv-vgl-i-X34
+X35;extern;gleich;Olten;Zürich, Manegg;12:25;13:30;13:30;0.0;60.0;60.0;1;1;True;zvv-vgl-p-X35;zvv-vgl-i-X35
+X36;extern;gleich;Baden;Zürich, Bahnhof Leimbach;13:50;14:52;14:52;0.0;44.0;44.0;1;1;True;zvv-vgl-p-X36;zvv-vgl-i-X36
+X37;extern;gleich;Baden;Zürich, Bahnhof Stadelhofen;07:20;08:00;08:00;0.0;30.0;30.0;1;1;True;zvv-vgl-p-X37;zvv-vgl-i-X37
+X38;extern;gleich;Baden;Glattbrugg, Bahnhof;08:40;09:33;09:33;0.0;42.0;42.0;1;1;True;zvv-vgl-p-X38;zvv-vgl-i-X38
+X39;extern;gleiche Fahrten, andere Umsteigewege;Baden;Zürich, Bahnhof Wiedikon;16:30;17:04;17:04;0.0;34.0;34.0;2;2;True;zvv-vgl-p-X39;zvv-vgl-i-X39
+X40;extern;gleich;Baden;Zürich, Sihlquai/HB;12:05;12:31;12:31;0.0;23.0;23.0;0;0;True;zvv-vgl-p-X40;zvv-vgl-i-X40
+X41;extern;gleich;Chur;Winterthur, Bahnhof Grüze;16:05;17:59;17:59;0.0;111.0;111.0;1;1;True;zvv-vgl-p-X41;zvv-vgl-i-X41
+X42;extern;gleich;Chur;Zürich, Bahnhof Leimbach;10:05;11:52;11:52;0.0;104.0;104.0;1;1;True;zvv-vgl-p-X42;zvv-vgl-i-X42
+X43;extern;INT später;Chur;Zürich, Allmendstr./Bhf Manegg;06:50;08:50;08:52;2.0;102.0;108.0;1;1;True;zvv-vgl-p-X43;zvv-vgl-i-X43
+X44;extern;INT später;Chur;Zürich, Bahnhof Wipkingen;18:10;20:04;20:07;3.0;113.0;89.0;2;1;False;zvv-vgl-p-X44;zvv-vgl-i-X44
+X45;extern;gleich;Chur;Zürich, Bahnhof Tiefenbrunnen;07:20;09:08;09:08;0.0;90.0;90.0;1;1;True;zvv-vgl-p-X45;zvv-vgl-i-X45
+X46;extern;gleich;Schaffhausen;Freienbach, Bahnhof SOB;16:05;17:48;17:48;0.0;91.0;91.0;2;2;True;zvv-vgl-p-X46;zvv-vgl-i-X46
+X47;extern;gleich;Schaffhausen;Zürich, Sihlquai/HB;17:35;18:30;18:30;0.0;43.0;43.0;0;0;True;zvv-vgl-p-X47;zvv-vgl-i-X47
+X48;extern;INT später;Schaffhausen;Zürich, Bahnhof Wollishofen;09:35;10:46;10:47;1.0;59.0;60.0;1;1;False;zvv-vgl-p-X48;zvv-vgl-i-X48
+X49;extern;gleich;Schaffhausen;Zch, Bhf.Wollishofen/Staubstr.;13:30;14:43;14:43;0.0;56.0;56.0;1;1;True;zvv-vgl-p-X49;zvv-vgl-i-X49
+X50;extern;gleich;Schaffhausen;Zürich, Bahnhof Enge;15:05;16:12;16:12;0.0;55.0;55.0;2;2;True;zvv-vgl-p-X50;zvv-vgl-i-X50
