@@ -22,9 +22,9 @@ Die Antwortzeiten sind ohne API-Gateway gemessen.
 
 Kartengrundlage: © swisstopo, © OpenStreetMap-Mitwirkende, OpenFreeMap / OpenMapTiles.
 
-## ZVV-Haltestellenmodellierung: INT gegen PROD (`ojp-vergleich-v2/`, `zvv/`)
+## ZVV-Haltestellenmodellierung: INT gegen PROD (`zvv-v2/`, `zvv/`)
 
-**Ansehen:** Übersicht `ojp-vergleich-v2/` (Kennzahlen, Verteilung, vermutete Ursachen je Umstieg, Fallliste mit Prüfstatus und CSV-Export); Karte je Fall unter `zvv/`.
+**Ansehen:** Übersicht `zvv-v2/` (Kennzahlen, Verteilung, vermutete Ursachen je Umstieg, Fallliste mit Prüfstatus und CSV-Export); Karte je Fall unter `zvv/`.
 
 Vergleich von 250 OJP-2.0-TripRequests zwischen INT (mit ZVV-Haltestellenmodellierung: Bereiche,
 Steigzuordnung, Fusswege) und PROD (ohne). 200 Fahrten zwischen ZVV-Haltestellen mit Umstieg an einem
