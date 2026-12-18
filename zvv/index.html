@@ -38,8 +38,9 @@ input[type=search]:focus,select:focus{outline:2px solid var(--focus);outline-off
 .btn:hover{background:var(--panel-2)}
 .stagekey{display:inline-block;width:26px;height:0;border-top:3px solid var(--text);vertical-align:middle}
 .stagekey.int{border-top-style:dashed}
-.legend{background:var(--panel-t);color:var(--text);padding:8px 10px;border-radius:var(--radius);font-size:12px;line-height:1.7;box-shadow:var(--shadow);border:1px solid var(--line)}
-.legend i{display:inline-block;width:22px;height:0;border-top:3px solid;margin-right:6px;vertical-align:middle}
+.info{cursor:help;font-weight:400;color:var(--muted);font-size:.85em;margin-left:4px}
+.legend{background:var(--panel-t);color:var(--text);padding:4px 8px;border-radius:var(--radius);font-size:11px;line-height:1.5;cursor:help;box-shadow:var(--shadow);border:1px solid var(--line)}
+.legend i{display:inline-block;width:16px;height:0;border-top:3px solid;margin-right:6px;vertical-align:middle}
 .bm{position:absolute;top:10px;right:10px;z-index:1000;background:var(--panel-t);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:6px 8px;font-size:12px}
 .bm label{display:block;color:var(--muted);font-size:11px;margin-bottom:2px}.bm select{width:auto;min-width:230px;padding:3px 6px}
 .leaflet-tooltip.wl{background:#1c232c;color:#fff;border:0;font-weight:600;padding:1px 6px;font-size:11px;box-shadow:none;border-radius:4px}
@@ -70,12 +71,10 @@ body.resizing{cursor:col-resize;user-select:none}body.resizing #map{pointer-even
   <label class="chip"><input type="checkbox" id="lFp" checked>Umsteigefusswege mit Zeit</label>
   <label class="chip"><input type="checkbox" id="lFpSame">auch unveränderte</label>
  </div>
- <h2>Gruppe</h2><div class="chips" id="grps"></div>
  <h2>Kategorien (Fälle)</h2><div class="chips" id="cats"></div>
  <div id="selbox" style="display:none">
-  <h2>Ausgewählter Fall</h2>
+  <h2>Ausgewählter Fall <span class="info" title="Je eine Verbindung PROD und INT anklicken, um sie zu vergleichen; erneutes Klicken blendet sie aus.&#10;Referenz ist PROD, eingefärbt wird nur INT: grün = gleicher Abschnitt, schneller; rot = gleicher Abschnitt, langsamer; grau = Abschnitt weicht ab. Bei abweichender Fusswegzeit steht die Zeit von PROD dabei.&#10;Karte: PROD (Referenz) gestrichelt, INT durchgezogen. Fahrten folgen dem LegTrack, Fusswege der PathGuidance von EFA (IncludeLegProjection=true).">ⓘ</span></h2>
   <div id="detail"></div>
-  <div class="sub small" style="margin-top:6px">Je eine Verbindung PROD und INT anklicken, um sie zu vergleichen; erneutes Klicken blendet sie aus. Referenz ist PROD, eingefärbt wird nur INT: grün gleicher Abschnitt, schneller; rot gleicher Abschnitt, langsamer; grau Abschnitt weicht ab. Bei abweichender Fusswegzeit steht die Zeit von PROD dabei. <span class="stagekey int"></span> PROD (Referenz) gestrichelt, <span class="stagekey"></span> INT durchgezogen. Fahrten folgen dem LegTrack, Fusswege der PathGuidance von EFA (IncludeLegProjection=true); Fusswege grün: INT durchgezogen, PROD gestrichelt.</div>
   <div style="margin-top:6px"><button class="btn" id="bBest">beste PROD + INT</button></div>
   <div class="cols" style="margin-top:8px"><div class="col"><h3><span class="stagekey int"></span>PROD – Verbindungen</h3><div id="tripsI"></div></div><div class="col"><h3><span class="stagekey"></span>INT – Verbindungen</h3><div id="tripsT"></div></div></div>
   <div id="legbox"></div>
@@ -83,7 +82,7 @@ body.resizing{cursor:col-resize;user-select:none}body.resizing #map{pointer-even
  <h2>Fälle</h2>
  <input type="search" id="q" placeholder="Filter: Haltestelle oder Fall-Nr.">
  <table style="margin-top:6px"><thead><tr><th>Fall</th><th>Verbindung</th><th class="num">Δ Ank.</th><th class="num">Umst.</th></tr></thead><tbody id="cases"></tbody></table>
- <h2>Umsteigewege mit Abweichung</h2><div class="sub">Median der Fusswegminuten zwischen zwei Fahrten an derselben Umsteigerelation, über alle gelieferten Verbindungen. Zeile anklicken zum Zoomen.</div>
+ <h2>Umsteigewege mit Abweichung <span class="info" title="Median der Fusswegminuten zwischen zwei Fahrten an derselben Umsteigerelation, über alle gelieferten Verbindungen. Zeile anklicken zum Zoomen.">ⓘ</span></h2>
  <table style="margin-top:6px"><thead><tr><th>von → nach</th><th class="num">PROD</th><th class="num">INT</th><th class="num">Δ</th></tr></thead><tbody id="fp"></tbody></table>
 </aside>
 <script>
@@ -111,10 +110,11 @@ const BASEMAPS={
  swissimage:{name:'swisstopo Luftbild (SWISSIMAGE)',url:'https://wmts.geo.admin.ch/1.0.0/ch.swisstopo.swissimage/default/current/3857/{z}/{x}/{y}.jpeg',attr:SWISSTOPO,max:20}};
 let baseLayer=null;
 // Stadia-Kacheln sind nur lokal freigegeben: auf anderen Hosts (z. B. GitHub Pages) entfernen, Standard swisstopo grau
-const LOCAL=['localhost','127.0.0.1'].includes(location.hostname),DEFAULT_BM=LOCAL?'stadia_light':'swisstopo_grau';
-if(!LOCAL){delete BASEMAPS.stadia_light;delete BASEMAPS.stadia_dark;document.querySelectorAll('option[value^="stadia"]').forEach(o=>o.remove())}
+const DEFAULT_BM='stadia_light';
 function setBasemap(id){if(!BASEMAPS[id])id=DEFAULT_BM;pref.set('basemap',id);const b=BASEMAPS[id];if(baseLayer)map.removeLayer(baseLayer);
- baseLayer=L.tileLayer(b.url,{maxZoom:20,maxNativeZoom:b.max,attribution:b.attr}).addTo(map);document.getElementById('basemap').value=id}
+ baseLayer=L.tileLayer(b.url,{maxZoom:20,maxNativeZoom:b.max,attribution:b.attr}).addTo(map);document.getElementById('basemap').value=id;
+ // Stadia liefert nur für freigegebene Domains: bei Fehlern ohne geladene Kachel auf swisstopo grau wechseln
+ if(id.startsWith('stadia')){let err=0,ok=0;baseLayer.on('tileload',()=>ok++).on('tileerror',()=>{if(++err>=3&&!ok)setBasemap('swisstopo_grau')})}}
 const qs=new URLSearchParams(location.search);
 document.getElementById('basemap').innerHTML=Object.entries(BASEMAPS).map(([id,b])=>`<option value="${id}">${esc(b.name)}</option>`).join('');
 document.getElementById('basemap').onchange=e=>setBasemap(e.target.value);
@@ -122,24 +122,23 @@ L.DomEvent.disableClickPropagation(document.querySelector('.bm'));
 setBasemap(qs.get('basemap')||pref.get('basemap',DEFAULT_BM));
 map.createPane('fp');map.getPane('fp').style.zIndex=420;map.createPane('trip');map.getPane('trip').style.zIndex=450;map.createPane('tripInt');map.getPane('tripInt').style.zIndex=460;
 const gCases=L.layerGroup().addTo(map),gFp=L.layerGroup().addTo(map),gSel=L.layerGroup().addTo(map);
-const legend=L.control({position:'bottomleft'});legend.onAdd=()=>{const d=L.DomUtil.create('div','legend');d.innerHTML=
- '<b>Verbindung</b><br><i style="border-color:#1c232c"></i>INT &nbsp; <i style="border-color:#1c232c;border-top-style:dashed"></i>PROD (Referenz)<br>'+
- '<i style="border-color:#c60018"></i>Bahn <i style="border-color:#0f766e"></i>Tram <i style="border-color:#4f46e5"></i>Bus<br><i style="border-color:#16a34a"></i>Fussweg INT <i style="border-color:#16a34a;border-top-style:dashed"></i>Fussweg PROD<br>'+
- '<b>Umsteigefusswege</b> (Label PROD→INT min)<br><i style="border-color:#e34c57"></i>INT länger <i style="border-color:#16a34a"></i>INT kürzer';return d};legend.addTo(map);
+const legend=L.control({position:'bottomleft'});legend.onAdd=()=>{const d=L.DomUtil.create('div','legend');d.title='Verbindung: INT durchgezogen, PROD (Referenz) gestrichelt; Fussweg grün. Farbe der Fahrt nach Verkehrsmittel.';d.innerHTML=
+ '<i style="border-color:#1c232c"></i>INT <i style="border-color:#1c232c;border-top-style:dashed"></i>PROD &nbsp;<i style="border-color:#c60018"></i>Bahn <i style="border-color:#0f766e"></i>Tram <i style="border-color:#4f46e5"></i>Bus <i style="border-color:#16a34a"></i>Fussweg';return d};legend.addTo(map);
 const S=D.summary;
 document.getElementById('meta').innerHTML=`${S.cases} Fälle${S.excluded?` (${S.excluded} ausgeschlossen<span title="${esc(S.excluded_reason||'')}" style="cursor:help;border-bottom:1px dotted"> ⓘ</span>)`:''}, Reisetag ${esc(S.day)} (Fahrplan, ohne Echtzeit). PROD ${esc(S.int.host)} ${esc(S.int.run_utc.slice(0,16))} UTC · INT ${esc(S.test.host)} ${esc(S.test.run_utc.slice(0,16))} UTC.<br>Umsteigewege verglichen: ${S.transfer_walk_pairs_compared}, davon abweichend: ${S.transfer_walk_changed} (Mittel Δ ${fmt(S.transfer_walk_delta_mean)} min). Mittleres Δ Ankunft: ${fmt(S.arr_delta_mean)} min.`;
-const active=new Set(Object.keys(S.categories));
-document.getElementById('cats').innerHTML=Object.entries(S.categories).sort((a,b)=>b[1]-a[1]).map(([c,n])=>`<label class="chip"><input type="checkbox" data-c="${esc(c)}" checked><span class="sw" style="background:${col(c)}"></span>${esc(c)} <b>${n}</b></label>`).join('');
+const CATTIP={'gleich':'Beste Verbindung identisch: gleiche Fahrten, gleiche Umsteigewege, gleiche Ankunft.',
+ 'gleiche Fahrten, andere Umsteigewege':'Beste Verbindung nutzt dieselben Fahrten (Linie, Halte, Zeiten) und kommt gleich an; nur die Fusswegzeiten beim Umsteigen unterscheiden sich.',
+ 'andere Verbindung, gleiche Ankunft':'Gleiche Ankunftszeit, aber andere Fahrten: andere Linie, anderer Umsteigeort oder andere Abfahrt.',
+ 'INT später':'Beste Verbindung INT kommt später an als PROD.','INT früher':'Beste Verbindung INT kommt früher an als PROD.'};
+const active=new Set(Object.keys(S.categories).filter(c=>/später|früher/.test(c)));
+document.getElementById('cats').innerHTML=Object.entries(S.categories).sort((a,b)=>b[1]-a[1]).map(([c,n])=>`<label class="chip"${CATTIP[c]?` title="${esc(CATTIP[c])}"`:''}><input type="checkbox" data-c="${esc(c)}"${active.has(c)?' checked':''}><span class="sw" style="background:${col(c)}"></span>${esc(c)} <b>${n}</b></label>`).join('');
 document.querySelectorAll('#cats input').forEach(i=>i.onchange=()=>{i.checked?active.add(i.dataset.c):active.delete(i.dataset.c);drawCases()});
 ['lCases','lFp','lFpSame'].forEach(id=>document.getElementById(id).onchange=()=>{drawCases();drawFp()});
 document.getElementById('q').oninput=drawCases;
-const GN={zh:'Kanton Zürich',extern:'von grossen Zentren ausserhalb'},grp=new Set(Object.keys(S.by_group||{zh:1}));
-document.getElementById('grps').innerHTML=Object.entries(S.by_group||{}).map(([g,v])=>`<label class="chip" title="Mittleres Δ Ankunft ${fmt(v.arr_delta_mean)} min"><input type="checkbox" data-g="${esc(g)}" checked>${esc(GN[g]||g)} <b>${v.cases}</b></label>`).join('');
-document.querySelectorAll('#grps input').forEach(i=>i.onchange=()=>{i.checked?grp.add(i.dataset.g):grp.delete(i.dataset.g);drawCases()});
 let sel=null,geo=null,pick={i:null,t:null};
 
 function drawCases(){gCases.clearLayers();const tb=document.getElementById('cases');const q=document.getElementById('q').value.trim().toLowerCase();
- const rows=D.cases.filter(r=>active.has(r.category)&&grp.has(r.group||'zh')&&(!q||(r.id+' '+r.origin.name+' '+r.destination.name+' '+r.station_a+' '+r.station_b).toLowerCase().includes(q)))
+ const rows=D.cases.filter(r=>active.has(r.category)&&(!q||(r.id+' '+r.origin.name+' '+r.destination.name+' '+r.station_a+' '+r.station_b).toLowerCase().includes(q)))
   .sort((a,b)=>Math.abs(b.arr_delta??99)-Math.abs(a.arr_delta??99));
  if(document.getElementById('lCases').checked&&!sel)rows.forEach(r=>{const a=r.origin.p,b=r.destination.p;
   L.polyline([ll(a),ll(b)],{color:col(r.category),weight:r.category==='gleich'?1.5:3,opacity:r.category==='gleich'?.55:.85}).on('click',()=>select(r.id)).bindTooltip(`${esc(r.id)} · ${esc(r.category)} · Δ ${fmt(r.arr_delta)} min`).addTo(gCases)});
