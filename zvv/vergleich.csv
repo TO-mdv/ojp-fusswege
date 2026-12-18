@@ -249,3 +249,1253 @@ X47;extern;gleich;Schaffhausen;Zürich, Sihlquai/HB;17:35;18:30;18:30;0.0;43.0;4
 X48;extern;INT später;Schaffhausen;Zürich, Bahnhof Wollishofen;09:35;10:46;10:47;1.0;59.0;60.0;1;1;False;zvv-vgl-p-X48;zvv-vgl-i-X48
 X49;extern;gleich;Schaffhausen;Zch, Bhf.Wollishofen/Staubstr.;13:30;14:43;14:43;0.0;56.0;56.0;1;1;True;zvv-vgl-p-X49;zvv-vgl-i-X49
 X50;extern;gleich;Schaffhausen;Zürich, Bahnhof Enge;15:05;16:12;16:12;0.0;55.0;55.0;2;2;True;zvv-vgl-p-X50;zvv-vgl-i-X50
+Z001;zh;gleiche Fahrten, andere Umsteigewege;Winterthur, Zentrum Seen;Uitikon, Schlössli;18:45;20:02;20:02;0.0;68.0;68.0;3;3;True;zvv-vgl-p-Z001;zvv-vgl-i-Z001
+Z002;zh;gleich;Zürich, Rautihalde;Zürich, Rudolf-Brun-Brücke;07:10;07:43;07:43;0.0;32.0;32.0;2;2;True;zvv-vgl-p-Z002;zvv-vgl-i-Z002
+Z003;zh;gleich;Kilchberg ZH, Schlimbergstr.;Esslingen, Loogarten;16:25;17:43;17:43;0.0;62.0;62.0;4;4;True;zvv-vgl-p-Z003;zvv-vgl-i-Z003
+Z004;zh;andere Verbindung, gleiche Ankunft;Hombrechtikon, Holflüe;Jonen, Käppeli;14:45;16:50;16:50;0.0;104.0;104.0;4;4;False;zvv-vgl-p-Z004;zvv-vgl-i-Z004
+Z005;zh;gleiche Fahrten, andere Umsteigewege;Rüschlikon, Rebsteig;Rapperswil SG, EW;10:45;12:05;12:05;0.0;80.0;80.0;2;2;True;zvv-vgl-p-Z005;zvv-vgl-i-Z005
+Z006;zh;gleich;Freienbach, Chrummen;Kilchberg ZH, Auf Brunnen;09:10;10:17;10:17;0.0;45.0;45.0;2;2;True;zvv-vgl-p-Z006;zvv-vgl-i-Z006
+Z007;zh;gleich;Zürich, Scheuchzerstrasse;Langnau a.A.,Schwerzi-Wildpark;10:10;11:18;11:18;0.0;50.0;50.0;3;3;True;zvv-vgl-p-Z007;zvv-vgl-i-Z007
+Z008;zh;andere Verbindung, gleiche Ankunft;Zürich, Schönauring;Winterthur, St. Urban;12:05;13:05;13:05;0.0;55.0;55.0;4;2;False;zvv-vgl-p-Z008;zvv-vgl-i-Z008
+Z009;zh;gleich;Erlenbach ZH, Föhrenstrasse;Jona, Schachen;13:15;14:39;14:39;0.0;83.0;83.0;3;3;True;zvv-vgl-p-Z009;zvv-vgl-i-Z009
+Z010;zh;gleich;Maur (See);Zürich, Herdernstrasse;17:45;18:48;18:48;0.0;55.0;55.0;1;1;True;zvv-vgl-p-Z010;zvv-vgl-i-Z010
+Z011;zh;gleich;Nürensdorf, Zentrum;Wiesendangen, Hinterdorf;07:20;08:43;08:43;0.0;58.0;58.0;3;3;True;zvv-vgl-p-Z011;zvv-vgl-i-Z011
+Z012;zh;gleiche Fahrten, andere Umsteigewege;Dübendorf, Bahnhof Nord;Hombrechtikon, Hofacherstrasse;18:35;19:26;19:26;0.0;50.0;50.0;2;2;True;zvv-vgl-p-Z012;zvv-vgl-i-Z012
+Z013;zh;andere Verbindung, gleiche Ankunft;Rüschlikon, Säumerstrasse;Dinhard, Bahnhof/Welsikon;13:10;14:29;14:29;0.0;78.0;78.0;3;3;False;zvv-vgl-p-Z013;zvv-vgl-i-Z013
+Z014;zh;gleich;Dietlikon, Rebackerweg;Dübendorf, Lindenplatz;14:30;14:59;14:59;0.0;17.0;17.0;0;0;True;zvv-vgl-p-Z014;zvv-vgl-i-Z014
+Z015;zh;gleiche Fahrten, andere Umsteigewege;Wettswil a.A., Langächer;Winterthur, Unterdorf;09:25;11:09;11:09;0.0;83.0;83.0;3;3;True;zvv-vgl-p-Z015;zvv-vgl-i-Z015
+Z016;zh;andere Verbindung, gleiche Ankunft;Richterswil, Schwyzerstrasse;Greifensee (See);18:35;20:15;20:15;0.0;84.0;84.0;4;4;False;zvv-vgl-p-Z016;zvv-vgl-i-Z016
+Z017;zh;gleich;Wetzikon ZH, Ettenhausen;Küsnacht ZH, Hesligenstrasse;15:55;17:26;17:26;0.0;88.0;88.0;2;2;True;zvv-vgl-p-Z017;zvv-vgl-i-Z017
+Z018;zh;gleiche Fahrten, andere Umsteigewege;Schlatt b. D'hofen, Post;Wasterkingen,Ausserdorfstrasse;12:25;14:58;14:58;0.0;103.0;103.0;4;4;True;zvv-vgl-p-Z018;zvv-vgl-i-Z018
+Z019;zh;andere Verbindung, gleiche Ankunft;Gockhausen, Ursprungstrasse;Dietlikon, Rebackerweg;08:40;09:31;09:31;0.0;39.0;39.0;2;2;False;zvv-vgl-p-Z019;zvv-vgl-i-Z019
+Z020;zh;gleiche Fahrten, andere Umsteigewege;Winterthur, Kantonsschule;Zürich, Obere Hornhalde;12:00;13:15;13:15;0.0;71.0;71.0;3;3;True;zvv-vgl-p-Z020;zvv-vgl-i-Z020
+Z021;zh;gleich;Elgg, Schwimmbad;Zollikerberg, Hasenbart;08:00;10:14;10:14;0.0;81.0;81.0;4;4;True;zvv-vgl-p-Z021;zvv-vgl-i-Z021
+Z022;zh;gleich;Flaach, Wesenplatz;Rickenbach Sulz, Mottlistrasse;09:25;11:02;11:02;0.0;49.0;49.0;3;3;True;zvv-vgl-p-Z022;zvv-vgl-i-Z022
+Z023;zh;gleich;Zürich, Wieslergasse;Itaslen, Alte Landstrasse;18:40;06:54;06:54;0.0;96.0;96.0;3;3;True;zvv-vgl-p-Z023;zvv-vgl-i-Z023
+Z024;zh;gleiche Fahrten, andere Umsteigewege;Volketswil, Chrummacher;Küsnacht ZH, Zentrum;13:30;14:15;14:15;0.0;41.0;41.0;2;2;True;zvv-vgl-p-Z024;zvv-vgl-i-Z024
+Z025;zh;gleich;Elgg, Schwimmbad;Jonen, Käppeli;16:00;18:28;18:28;0.0;95.0;95.0;4;4;True;zvv-vgl-p-Z025;zvv-vgl-i-Z025
+Z026;zh;gleich;Zürich, Triemlispital;Russikon, Platte;16:20;17:41;17:41;0.0;60.0;60.0;2;2;True;zvv-vgl-p-Z026;zvv-vgl-i-Z026
+Z027;zh;gleich;Pfäffikon ZH, Ruetschbergstr.;Mettmenstetten, Rennweg;17:30;18:45;18:45;0.0;73.0;73.0;2;2;True;zvv-vgl-p-Z027;zvv-vgl-i-Z027
+Z028;zh;andere Verbindung, gleiche Ankunft;Winterthur, Tössfeld;Dietikon, Schönenwerd;07:20;08:18;08:18;0.0;58.0;55.0;3;2;False;zvv-vgl-p-Z028;zvv-vgl-i-Z028
+Z029;zh;gleich;Wallisellen, Glatt (Tram);Oberwil-Lieli, Bündtenmättli;11:40;12:49;12:49;0.0;55.0;55.0;2;2;True;zvv-vgl-p-Z029;zvv-vgl-i-Z029
+Z030;zh;andere Verbindung, gleiche Ankunft;Uerikon, Rietlirain;Hinwil, Girenbad;07:40;09:10;09:10;0.0;85.0;85.0;4;4;False;zvv-vgl-p-Z030;zvv-vgl-i-Z030
+Z031;zh;andere Verbindung, gleiche Ankunft;Breite b. N., Sternen;Zürich, Feusisbergli;08:00;09:18;09:18;0.0;62.0;62.0;3;3;False;zvv-vgl-p-Z031;zvv-vgl-i-Z031
+Z032;zh;andere Verbindung, gleiche Ankunft;Zürich, Albisrieden;Horgen, Bergwerk;07:25;08:24;08:24;0.0;53.0;53.0;3;3;False;zvv-vgl-p-Z032;zvv-vgl-i-Z032
+Z033;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Segantinistrasse;Stallikon, Gamlikon;08:05;09:14;09:14;0.0;49.0;49.0;2;2;True;zvv-vgl-p-Z033;zvv-vgl-i-Z033
+Z034;zh;gleich;Zürich, Bollingerweg;Adliswil, Krone;15:15;15:59;15:59;0.0;44.0;44.0;2;2;True;zvv-vgl-p-Z034;zvv-vgl-i-Z034
+Z035;zh;gleich;Arni AG, Stockacker;Villmergen, Feldblumenweg;10:50;11:53;11:53;0.0;57.0;57.0;2;2;True;zvv-vgl-p-Z035;zvv-vgl-i-Z035
+Z036;zh;gleich;Itschnach, Tägermoos;Hinwil, Langmatt;06:50;08:10;08:10;0.0;75.0;75.0;3;3;True;zvv-vgl-p-Z036;zvv-vgl-i-Z036
+Z037;zh;gleich;Erlenbach ZH (See);Maur (See);15:15;16:17;16:17;0.0;61.0;61.0;2;2;True;zvv-vgl-p-Z037;zvv-vgl-i-Z037
+Z038;zh;gleiche Fahrten, andere Umsteigewege;Wädenswil (See);Zürich, Dreiwiesen;07:40;08:32;08:32;0.0;48.0;48.0;2;2;True;zvv-vgl-p-Z038;zvv-vgl-i-Z038
+Z039;zh;gleich;Henggart, Bahnhof;Adliswil, Feldblumenstrasse;14:50;16:22;16:22;0.0;77.0;77.0;2;2;True;zvv-vgl-p-Z039;zvv-vgl-i-Z039
+Z040;zh;gleich;Glattfelden, Staltigstrasse;Rumlikon, Stuketen;16:30;18:07;18:07;0.0;93.0;93.0;3;3;True;zvv-vgl-p-Z040;zvv-vgl-i-Z040
+Z041;zh;gleich;Stein am Rhein, Bahnhof;Neerach, Post;08:10;09:49;09:49;0.0;95.0;95.0;2;2;True;zvv-vgl-p-Z041;zvv-vgl-i-Z041
+Z042;zh;gleich;Altendorf Seestatt;Bertschikon bei Attikon;11:20;13:09;13:09;0.0;107.0;107.0;2;2;True;zvv-vgl-p-Z042;zvv-vgl-i-Z042
+Z043;zh;andere Verbindung, gleiche Ankunft;Zollikon, Schützenstrasse;Nürensdorf, Zentrum;08:50;09:52;09:52;0.0;59.0;59.0;3;3;False;zvv-vgl-p-Z043;zvv-vgl-i-Z043
+Z044;zh;gleich;Bassersdorf, Löwen;Zürich, Fronwald;09:05;09:52;09:52;0.0;41.0;41.0;2;2;True;zvv-vgl-p-Z044;zvv-vgl-i-Z044
+Z045;zh;gleich;Wädenswil, Tiefenhofstrasse;Zürich, Schumacherweg;16:25;17:31;17:31;0.0;51.0;51.0;2;2;True;zvv-vgl-p-Z045;zvv-vgl-i-Z045
+Z046;zh;gleiche Fahrten, andere Umsteigewege;Elgg, Meisenplatz;Winterthur, Dättnau;10:05;11:19;11:19;0.0;54.0;54.0;2;2;True;zvv-vgl-p-Z046;zvv-vgl-i-Z046
+Z047;zh;gleich;Opfikon, Grossacker;Zürich, Sihlquai/HB;09:45;10:30;10:30;0.0;33.0;33.0;1;1;True;zvv-vgl-p-Z047;zvv-vgl-i-Z047
+Z048;zh;gleich;Männedorf, Büelen;Zürich, Aubrücke;08:30;09:40;09:40;0.0;56.0;56.0;2;2;True;zvv-vgl-p-Z048;zvv-vgl-i-Z048
+Z049;zh;gleiche Fahrten, andere Umsteigewege;Elgg, Städtli;Stäfa, Dorf;16:10;17:45;17:45;0.0;79.0;79.0;3;3;True;zvv-vgl-p-Z049;zvv-vgl-i-Z049
+Z050;zh;gleich;Zollikerberg, Station/Q treff;Zürich, Klosbach;11:05;11:27;11:27;0.0;20.0;20.0;1;1;True;zvv-vgl-p-Z050;zvv-vgl-i-Z050
+Z051;zh;gleich;Samstagern, Sagenbach;Wald ZH, Elbastrasse;12:30;14:24;14:24;0.0;59.0;59.0;3;3;True;zvv-vgl-p-Z051;zvv-vgl-i-Z051
+Z052;zh;gleiche Fahrten, andere Umsteigewege;Elsau, Bettli;Uerikon, Gsteig;18:05;20:21;20:21;0.0;90.0;90.0;3;3;True;zvv-vgl-p-Z052;zvv-vgl-i-Z052
+Z053;zh;INT früher;Bauma, Musterplatz;Zürich, Nürenbergstrasse;15:50;18:23;18:19;-4.0;88.0;84.0;3;4;False;zvv-vgl-p-Z053;zvv-vgl-i-Z053
+Z054;zh;andere Verbindung, gleiche Ankunft;Wettswil a.A., Heissächerstr.;Uhwiesen, Rebhof;14:50;17:10;17:10;0.0;116.0;116.0;3;3;False;zvv-vgl-p-Z054;zvv-vgl-i-Z054
+Z055;zh;andere Verbindung, gleiche Ankunft;Uster, Apothekerstrasse;Boppelsen, Dorf;15:00;16:40;16:40;0.0;75.0;75.0;3;3;False;zvv-vgl-p-Z055;zvv-vgl-i-Z055
+Z056;zh;gleich;Winterthur, Rudolf Diesel;Winterthur, Hedy Hahnloser;09:20;10:01;10:01;0.0;31.0;31.0;0;0;True;zvv-vgl-p-Z056;zvv-vgl-i-Z056
+Z057;zh;gleich;Winterthur, Bettenplatz;Winterthur, Bahnhof Grüze;09:50;10:19;10:19;0.0;23.0;23.0;1;1;True;zvv-vgl-p-Z057;zvv-vgl-i-Z057
+Z058;zh;gleich;Rümlang, Rümelbach;Mettmenstetten, Zentrum;14:00;15:21;15:21;0.0;81.0;81.0;3;3;True;zvv-vgl-p-Z058;zvv-vgl-i-Z058
+Z059;zh;gleich;Zwillikon, Gemeindeplatz;Kloten Balsberg, Bahnhof;14:30;16:02;16:02;0.0;63.0;63.0;3;3;True;zvv-vgl-p-Z059;zvv-vgl-i-Z059
+Z060;zh;gleich;Rümlang, Hörnlistrasse;Lindau, Rigacher;07:20;08:53;08:53;0.0;65.0;65.0;3;3;True;zvv-vgl-p-Z060;zvv-vgl-i-Z060
+Z061;zh;andere Verbindung, gleiche Ankunft;Regensdorf, Zentrum Ost;Kilchberg ZH, Schoorenstrasse;18:15;19:31;19:31;0.0;61.0;61.0;3;3;False;zvv-vgl-p-Z061;zvv-vgl-i-Z061
+Z062;zh;gleich;Wetzikon ZH, Schönau;Geroldswil, Dorfstrasse;15:05;16:04;16:04;0.0;59.0;59.0;3;3;True;zvv-vgl-p-Z062;zvv-vgl-i-Z062
+Z063;zh;gleich;Zürich, Beckenhof;Schlieren, Bahnhof;13:15;13:41;13:41;0.0;23.0;23.0;1;1;True;zvv-vgl-p-Z063;zvv-vgl-i-Z063
+Z064;zh;gleich;Wald ZH, Blattenbach;Guntalingen;14:35;18:20;18:20;0.0;168.0;168.0;3;3;True;zvv-vgl-p-Z064;zvv-vgl-i-Z064
+Z065;zh;gleich;Uster, Krone;Kempten, Talhof;18:20;18:58;18:58;0.0;35.0;35.0;2;2;True;zvv-vgl-p-Z065;zvv-vgl-i-Z065
+Z066;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Heubeeriweg;Wiesendangen, Bahnhof;11:55;13:24;13:24;0.0;79.0;79.0;3;3;True;zvv-vgl-p-Z066;zvv-vgl-i-Z066
+Z067;zh;gleich;Schlieren, Reitmen;Aristau, Birri;06:40;07:56;07:56;0.0;51.0;51.0;2;2;True;zvv-vgl-p-Z067;zvv-vgl-i-Z067
+Z068;zh;gleich;Thalwil (See);Pfäffikon SZ, Sonnenhof;13:35;14:48;14:48;0.0;37.0;37.0;1;1;True;zvv-vgl-p-Z068;zvv-vgl-i-Z068
+Z069;zh;andere Verbindung, gleiche Ankunft;Uster, Stadtpark;Stäfa, Kehlhof;10:40;12:14;12:14;0.0;63.0;63.0;3;3;False;zvv-vgl-p-Z069;zvv-vgl-i-Z069
+Z070;zh;gleich;Uster, Stadthaus;Eglisau, Oberseglingen;17:20;18:54;18:54;0.0;67.0;67.0;1;1;True;zvv-vgl-p-Z070;zvv-vgl-i-Z070
+Z071;zh;gleich;Zürich, Dorflinde;Zürich, Schmiede Wiedikon;12:50;13:15;13:15;0.0;24.0;24.0;2;2;True;zvv-vgl-p-Z071;zvv-vgl-i-Z071
+Z072;zh;gleich;Dietlikon, Dornenstrasse;Zürich, Bellevue;14:50;15:28;15:28;0.0;19.0;19.0;2;2;True;zvv-vgl-p-Z072;zvv-vgl-i-Z072
+Z073;zh;gleich;Winterthur, Blumenau;Wiesendangen, Hinterdorf;12:45;13:34;13:34;0.0;30.0;30.0;2;2;True;zvv-vgl-p-Z073;zvv-vgl-i-Z073
+Z074;zh;gleich;Ehrendingen, Tiefenwaag;Zürich, Aargauerstrasse;18:50;19:45;19:45;0.0;50.0;50.0;2;2;True;zvv-vgl-p-Z074;zvv-vgl-i-Z074
+Z075;zh;gleich;Wagen, St. Wendelin;Effretikon, Bahnhof;11:55;13:11;13:11;0.0;58.0;58.0;2;2;True;zvv-vgl-p-Z075;zvv-vgl-i-Z075
+Z076;zh;andere Verbindung, gleiche Ankunft;Regensdorf, Sportanl Wisacher;Uerikon, Töbeli;14:10;15:50;15:50;0.0;95.0;95.0;3;3;False;zvv-vgl-p-Z076;zvv-vgl-i-Z076
+Z077;zh;andere Verbindung, gleiche Ankunft;Dietlikon, Industriestrasse;Bassersdorf, Löwen;13:10;13:46;13:46;0.0;22.0;22.0;1;1;False;zvv-vgl-p-Z077;zvv-vgl-i-Z077
+Z078;zh;gleich;Zürich, Wildbachstrasse;Thalwil, Rudishaldenstrasse;09:10;10:01;10:01;0.0;40.0;40.0;4;4;True;zvv-vgl-p-Z078;zvv-vgl-i-Z078
+Z079;zh;andere Verbindung, gleiche Ankunft;Dübendorf, Neugut Süd;Jona, Wohnheim Balm;10:05;11:10;11:10;0.0;62.0;62.0;3;3;False;zvv-vgl-p-Z079;zvv-vgl-i-Z079
+Z080;zh;gleich;Küsnacht ZH (See);Zürich, Schlyfi;08:20;09:04;09:04;0.0;41.0;41.0;2;2;True;zvv-vgl-p-Z080;zvv-vgl-i-Z080
+Z081;zh;gleiche Fahrten, andere Umsteigewege;Jona, Bahnhof;Schaffhausen, Bahnhof Nord;12:55;14:41;14:41;0.0;102.0;102.0;3;3;True;zvv-vgl-p-Z081;zvv-vgl-i-Z081
+Z082;zh;andere Verbindung, gleiche Ankunft;Ottikon (Gossau), Brüschweid;Lufingen, Hintermarchlen;13:20;14:50;14:50;0.0;87.0;87.0;3;3;False;zvv-vgl-p-Z082;zvv-vgl-i-Z082
+Z083;zh;andere Verbindung, gleiche Ankunft;Dietikon, Wasserburg;Wolfhausen, Zentrum;16:15;17:28;17:28;0.0;70.0;70.0;3;3;False;zvv-vgl-p-Z083;zvv-vgl-i-Z083
+Z084;zh;gleich;Rüdlingen, Brückenwaage;Zürich, Im Ebnet;16:05;17:21;17:21;0.0;59.0;59.0;2;2;True;zvv-vgl-p-Z084;zvv-vgl-i-Z084
+Z085;zh;gleich;Wermatswil, Post;Zürich, Schönauring;09:30;10:24;10:24;0.0;50.0;50.0;2;2;True;zvv-vgl-p-Z085;zvv-vgl-i-Z085
+Z086;zh;gleich;Nänikon, Heuwinkelstrasse;Langnau-Gattikon, Bahnhof;15:55;17:11;17:11;0.0;62.0;62.0;1;1;True;zvv-vgl-p-Z086;zvv-vgl-i-Z086
+Z087;zh;gleich;Pfäffikon SZ, Huob;Hünikon (Neftenbach), Vontobel;10:05;11:58;11:58;0.0;113.0;113.0;3;3;True;zvv-vgl-p-Z087;zvv-vgl-i-Z087
+Z088;zh;andere Verbindung, gleiche Ankunft;Kloten, Wallisellenstrasse;Zürich, Strickhof;15:05;16:17;16:17;0.0;60.0;60.0;2;2;False;zvv-vgl-p-Z088;zvv-vgl-i-Z088
+Z089;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Bleulerstrasse;Rapperswil SG, Bildau;16:40;17:49;17:49;0.0;68.0;68.0;3;3;True;zvv-vgl-p-Z089;zvv-vgl-i-Z089
+Z090;zh;gleich;Wädenswil, Tiefenhofweiher;Spreitenbach, IKEA;18:35;19:55;19:55;0.0;68.0;68.0;3;3;True;zvv-vgl-p-Z090;zvv-vgl-i-Z090
+Z091;zh;andere Verbindung, gleiche Ankunft;Niederglatt ZH, Nöschikon;Zürich, Binz Center;14:45;15:51;15:51;0.0;61.0;61.0;3;3;False;zvv-vgl-p-Z091;zvv-vgl-i-Z091
+Z092;zh;INT früher;Bülach, Kaffeestrasse;Zürich, Im Klösterli;15:40;16:59;16:55;-4.0;75.0;70.0;3;3;True;zvv-vgl-p-Z092;zvv-vgl-i-Z092
+Z093;zh;andere Verbindung, gleiche Ankunft;Wermatswil, Ledi;Zürich, Riedhofstrasse;11:20;12:19;12:19;0.0;58.0;58.0;3;3;False;zvv-vgl-p-Z093;zvv-vgl-i-Z093
+Z094;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Albisgütli;Zürich, Schiffbau;11:35;12:01;12:01;0.0;24.0;24.0;1;1;True;zvv-vgl-p-Z094;zvv-vgl-i-Z094
+Z095;zh;gleich;Wädenswil, Gisenrüti;Waldegg, Birmensdorferstrasse;17:35;18:45;18:45;0.0;66.0;66.0;3;3;True;zvv-vgl-p-Z095;zvv-vgl-i-Z095
+Z096;zh;gleich;Zürich, Hardplatz;Blickensdorf, H. Waldmann-Str;09:15;10:07;10:07;0.0;46.0;46.0;3;3;True;zvv-vgl-p-Z096;zvv-vgl-i-Z096
+Z097;zh;gleich;Weiningen ZH, Lindenplatz;Küsnacht ZH, Ränkestrasse;16:45;17:56;17:56;0.0;69.0;69.0;2;2;True;zvv-vgl-p-Z097;zvv-vgl-i-Z097
+Z098;zh;gleich;Kloten, Lägernstrasse;Wettswil a.A., Heissächerstr.;15:35;16:44;16:44;0.0;68.0;68.0;3;3;True;zvv-vgl-p-Z098;zvv-vgl-i-Z098
+Z099;zh;gleich;Schlieren, Heimeliweg;Wollerau, Schwalbenboden;13:10;14:37;14:37;0.0;81.0;81.0;4;4;True;zvv-vgl-p-Z099;zvv-vgl-i-Z099
+Z100;zh;gleiche Fahrten, andere Umsteigewege;Sternenberg, Rossweid;Winterthur, Bettenplatz;12:10;14:08;14:08;0.0;76.0;76.0;2;2;True;zvv-vgl-p-Z100;zvv-vgl-i-Z100
+Z101;zh;gleich;Aristau, Althäusern;Zollikon, Allmend;18:10;19:53;19:53;0.0;80.0;80.0;3;3;True;zvv-vgl-p-Z101;zvv-vgl-i-Z101
+Z102;zh;gleich;Schlieren, Brunngasse;Dübendorf, Hoffnung;12:40;13:15;13:15;0.0;33.0;33.0;2;2;True;zvv-vgl-p-Z102;zvv-vgl-i-Z102
+Z103;zh;andere Verbindung, gleiche Ankunft;Winterthur, Eishalle;Pfäffikon SZ, Driesbüel;16:30;18:18;18:18;0.0;82.0;82.0;3;3;False;zvv-vgl-p-Z103;zvv-vgl-i-Z103
+Z104;zh;gleich;Kyburg, Billikon;Dietlikon, Dübendorferstrasse;11:20;12:21;12:21;0.0;32.0;32.0;2;2;True;zvv-vgl-p-Z104;zvv-vgl-i-Z104
+Z105;zh;gleich;Bachenbülach, Bramenländli;Schaffhausen, Bahnhof Nord;10:00;11:07;11:07;0.0;56.0;56.0;1;1;True;zvv-vgl-p-Z105;zvv-vgl-i-Z105
+Z106;zh;gleich;Opfikon, Zil;Lindau, Eschikon;18:10;18:53;18:53;0.0;42.0;42.0;3;3;True;zvv-vgl-p-Z106;zvv-vgl-i-Z106
+Z107;zh;gleich;Uetikon am See, Tramstrasse;Remetschwil, Dorf;06:30;08:06;08:06;0.0;95.0;95.0;3;3;True;zvv-vgl-p-Z107;zvv-vgl-i-Z107
+Z108;zh;gleiche Fahrten, andere Umsteigewege;Meilen, Grueb;Zürich, Zielweg;10:40;11:46;11:46;0.0;57.0;57.0;4;4;True;zvv-vgl-p-Z108;zvv-vgl-i-Z108
+Z109;zh;gleich;Küsnacht ZH, Bahnhof;Rapperswil SG, Greithstrasse;15:55;17:10;17:10;0.0;60.0;60.0;3;3;True;zvv-vgl-p-Z109;zvv-vgl-i-Z109
+Z110;zh;gleich;Dübendorf, Zwinggarten;Sternenberg, Rossweid;13:40;16:33;16:33;0.0;79.0;79.0;2;2;True;zvv-vgl-p-Z110;zvv-vgl-i-Z110
+Z111;zh;andere Verbindung, gleiche Ankunft;Müllheim-Wigoltingen, Bahnhof;Zürich, Berufswahlschule;17:00;18:42;18:42;0.0;86.0;86.0;3;3;False;zvv-vgl-p-Z111;zvv-vgl-i-Z111
+Z112;zh;gleiche Fahrten, andere Umsteigewege;Bülach, Stubenchlaus;Winterthur, Rosenberg;15:40;16:42;16:42;0.0;51.0;51.0;2;2;True;zvv-vgl-p-Z112;zvv-vgl-i-Z112
+Z113;zh;gleich;Bülach, Cholplatz;Wetzikon ZH, Robenhausen;10:35;11:57;11:57;0.0;73.0;73.0;3;3;True;zvv-vgl-p-Z113;zvv-vgl-i-Z113
+Z114;zh;andere Verbindung, gleiche Ankunft;Winterthur, Ohrbühl;Rafz, Bleiki;07:35;09:01;09:01;0.0;82.0;82.0;4;4;False;zvv-vgl-p-Z114;zvv-vgl-i-Z114
+Z115;zh;gleich;Zürich, Wildbachstrasse;Richterswil, Kerag;07:55;08:53;08:53;0.0;51.0;51.0;3;3;True;zvv-vgl-p-Z115;zvv-vgl-i-Z115
+Z116;zh;INT früher;Zürich, Bucheggplatz;Eglisau, Steinboden;14:10;15:54;15:40;-14.0;52.0;71.0;3;2;False;zvv-vgl-p-Z116;zvv-vgl-i-Z116
+Z117;zh;gleich;Laupen ZH, Schulhaus;Steinhausen (CH), Rigiweg;15:45;17:57;17:57;0.0;105.0;105.0;1;1;True;zvv-vgl-p-Z117;zvv-vgl-i-Z117
+Z118;zh;INT später;Winterthur, Gaswerk;Oberglatt ZH, Rietli;15:45;16:38;16:48;10.0;53.0;47.0;2;3;False;zvv-vgl-p-Z118;zvv-vgl-i-Z118
+Z119;zh;andere Verbindung, gleiche Ankunft;Schlieren, Wagonsfabrik;Rapperswil SG, Oberseeplatz;10:30;11:53;11:53;0.0;72.0;72.0;3;3;False;zvv-vgl-p-Z119;zvv-vgl-i-Z119
+Z120;zh;gleich;Hombrechtikon, Plattenhof;Sternenberg, Kirche;16:55;18:33;18:33;0.0;74.0;74.0;3;3;True;zvv-vgl-p-Z120;zvv-vgl-i-Z120
+Z121;zh;andere Verbindung, gleiche Ankunft;Rapperswil SG, Kreuzliplatz;Zürich, Loogarten;11:25;12:49;12:49;0.0;75.0;75.0;3;3;False;zvv-vgl-p-Z121;zvv-vgl-i-Z121
+Z122;zh;gleiche Fahrten, andere Umsteigewege;Widen, Dorf;Urdorf, Rainweg;08:55;10:05;10:05;0.0;43.0;43.0;3;3;True;zvv-vgl-p-Z122;zvv-vgl-i-Z122
+Z123;zh;gleich;Meilen, Grueb;Regensdorf, Feldblumenstrasse;17:05;18:40;18:40;0.0;81.0;81.0;2;2;True;zvv-vgl-p-Z123;zvv-vgl-i-Z123
+Z124;zh;gleich;Zürich, Freiestrasse;Bäch SZ, Badi;07:35;08:57;08:57;0.0;64.0;64.0;2;2;True;zvv-vgl-p-Z124;zvv-vgl-i-Z124
+Z125;zh;gleich;Wetzikon ZH, Ettenhausen;Uster, Zentralstrasse;15:40;16:27;16:27;0.0;44.0;44.0;2;2;True;zvv-vgl-p-Z125;zvv-vgl-i-Z125
+Z126;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Freiestrasse;Horgen, Käpfnach;12:40;13:38;13:38;0.0;45.0;45.0;3;3;True;zvv-vgl-p-Z126;zvv-vgl-i-Z126
+Z127;zh;gleich;Zürich, Flurstrasse;Regensdorf-Watt, Bahnhof;10:45;11:20;11:20;0.0;28.0;28.0;1;1;True;zvv-vgl-p-Z127;zvv-vgl-i-Z127
+Z128;zh;andere Verbindung, gleiche Ankunft;Winterthur, Turmstrasse;Fehraltorf, Zelgli;10:00;11:06;11:06;0.0;52.0;42.0;3;3;False;zvv-vgl-p-Z128;zvv-vgl-i-Z128
+Z129;zh;gleich;Zell ZH, Mühliwies;Ebmatingen, Dorf;12:35;14:00;14:00;0.0;74.0;73.0;3;3;True;zvv-vgl-p-Z129;zvv-vgl-i-Z129
+Z130;zh;gleiche Fahrten, andere Umsteigewege;Winterthur, Spital;Zürich, Kreuzplatz;09:05;09:45;09:45;0.0;35.0;35.0;2;2;True;zvv-vgl-p-Z130;zvv-vgl-i-Z130
+Z131;zh;gleich;Jona, Grünfeld;Zollikon, Schützenstrasse;11:35;12:53;12:53;0.0;76.0;76.0;3;3;True;zvv-vgl-p-Z131;zvv-vgl-i-Z131
+Z132;zh;andere Verbindung, gleiche Ankunft;Wangen, Oberdorf;Rapperswil SG, Kreuzliplatz;13:55;15:11;15:11;0.0;62.0;62.0;3;3;False;zvv-vgl-p-Z132;zvv-vgl-i-Z132
+Z133;zh;andere Verbindung, gleiche Ankunft;Bülach, Soliboden;Jona, Langrütistrasse;08:40;10:04;10:04;0.0;76.0;76.0;4;4;False;zvv-vgl-p-Z133;zvv-vgl-i-Z133
+Z134;zh;andere Verbindung, gleiche Ankunft;Wädenswil, Gisenrüti;Pfungen, Eskimo;08:30;10:22;10:22;0.0;103.0;103.0;4;4;False;zvv-vgl-p-Z134;zvv-vgl-i-Z134
+Z135;zh;gleich;Rüschlikon, Schlossstrasse;Oberengstringen, Lanzrain;12:55;13:52;13:52;0.0;55.0;55.0;3;3;True;zvv-vgl-p-Z135;zvv-vgl-i-Z135
+Z136;zh;gleich;Dürnten, Lättenmoos;Schönenberg ZH, Dorfhuus;10:25;11:53;11:53;0.0;84.0;84.0;2;2;True;zvv-vgl-p-Z136;zvv-vgl-i-Z136
+Z137;zh;gleich;Wädenswil, Baumgarten;Zürich, Tierspital;09:30;10:34;10:34;0.0;58.0;58.0;2;2;True;zvv-vgl-p-Z137;zvv-vgl-i-Z137
+Z138;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Gutstrasse;Pfäffikon ZH, Mettlenstrasse;08:50;10:09;10:09;0.0;61.0;61.0;3;3;True;zvv-vgl-p-Z138;zvv-vgl-i-Z138
+Z139;zh;gleiche Fahrten, andere Umsteigewege;Tann, Blatt;Zürich, Germaniastrasse;16:15;17:33;17:33;0.0;76.0;76.0;3;3;True;zvv-vgl-p-Z139;zvv-vgl-i-Z139
+Z140;zh;INT früher;Zollikon, Bahnübergang;Wallisellen, Bodenackerstrasse;10:00;10:46;10:45;-1.0;46.0;45.0;2;2;True;zvv-vgl-p-Z140;zvv-vgl-i-Z140
+Z141;zh;gleich;Wallisellen, Ifang;Dorf, Gemeindehaus;11:25;12:39;12:39;0.0;64.0;64.0;3;3;True;zvv-vgl-p-Z141;zvv-vgl-i-Z141
+Z142;zh;gleich;Obfelden, Bachstrasse;Zürich, Bahnhof Oerlikon Ost;13:50;14:52;14:52;0.0;57.0;57.0;1;1;True;zvv-vgl-p-Z142;zvv-vgl-i-Z142
+Z143;zh;gleich;Buchs ZH, Petermoos;Villmergen, Oberdorf;15:30;17:20;17:20;0.0;82.0;82.0;4;4;True;zvv-vgl-p-Z143;zvv-vgl-i-Z143
+Z144;zh;gleich;Pfäffikon SZ, Seedamm-Center;Effretikon, Bahnhof;16:40;18:09;18:09;0.0;71.0;71.0;2;2;True;zvv-vgl-p-Z144;zvv-vgl-i-Z144
+Z145;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Im Wingert;Winterthur, Schulhaus Wyden;07:00;08:13;08:13;0.0;67.0;67.0;3;3;True;zvv-vgl-p-Z145;zvv-vgl-i-Z145
+Z146;zh;gleich;Hochfelden, Martinsmühle;Bassersdorf, Dietlikonerstr.;10:00;11:12;11:12;0.0;58.0;58.0;3;3;True;zvv-vgl-p-Z146;zvv-vgl-i-Z146
+Z147;zh;gleich;Schwerzenbach ZH, Dorf;Zürich, Haldenbach;14:55;15:43;15:43;0.0;35.0;35.0;2;2;True;zvv-vgl-p-Z147;zvv-vgl-i-Z147
+Z148;zh;gleich;Buch am Irchel, Oberbuch;Watt, Schulhaus;15:45;17:11;17:11;0.0;75.0;75.0;4;4;True;zvv-vgl-p-Z148;zvv-vgl-i-Z148
+Z149;zh;gleich;Affoltern a.A., Bezirksspital;Wollerau, Schollenmatt;18:35;20:26;20:26;0.0;87.0;87.0;3;3;True;zvv-vgl-p-Z149;zvv-vgl-i-Z149
+Z150;zh;gleich;Wädenswil, Rötiboden;Stäfa, Lindenbänkli;08:05;09:04;09:04;0.0;50.0;50.0;0;0;True;zvv-vgl-p-Z150;zvv-vgl-i-Z150
+Z151;zh;gleich;Meilen, In der Au;Sternenberg, Sunnenbad;15:50;18:33;18:33;0.0;108.0;108.0;4;4;True;zvv-vgl-p-Z151;zvv-vgl-i-Z151
+Z152;zh;gleich;Zumikon, Dorfzentrum;Wolfhausen, Neugut;11:05;12:30;12:30;0.0;73.0;73.0;2;2;True;zvv-vgl-p-Z152;zvv-vgl-i-Z152
+Z153;zh;gleich;Rüschlikon, Belvoir;Obfelden, Gessnerstrasse;16:50;18:04;18:04;0.0;65.0;65.0;3;3;True;zvv-vgl-p-Z153;zvv-vgl-i-Z153
+Z154;zh;gleich;Zürich Bürkliplatz (See);Männedorf, Spital;07:50;08:38;08:38;0.0;35.0;33.0;2;2;True;zvv-vgl-p-Z154;zvv-vgl-i-Z154
+Z155;zh;gleiche Fahrten, andere Umsteigewege;Winterthur, Neubruch;Weisslingen, Dettenried;06:35;07:40;07:40;0.0;57.0;57.0;3;3;True;zvv-vgl-p-Z155;zvv-vgl-i-Z155
+Z156;zh;INT früher;Schmerikon (See);Wangen, Oberdorf;09:55;11:24;11:22;-2.0;74.0;72.0;4;3;False;zvv-vgl-p-Z156;zvv-vgl-i-Z156
+Z157;zh;andere Verbindung, gleiche Ankunft;Wetzikon ZH, Wildbach;Dietikon, Dörfli;18:10;19:40;19:40;0.0;63.0;63.0;3;3;False;zvv-vgl-p-Z157;zvv-vgl-i-Z157
+Z158;zh;gleich;Birchwil bei Nürensdorf;Watt, Brünigstrasse;14:00;15:27;15:27;0.0;59.0;59.0;3;3;True;zvv-vgl-p-Z158;zvv-vgl-i-Z158
+Z159;zh;INT später;Winterthur, Palmstrasse;Rümlang, Riedmattstrasse;09:00;10:05;10:19;14.0;56.0;55.0;2;3;False;zvv-vgl-p-Z159;zvv-vgl-i-Z159
+Z160;zh;gleich;Wald ZH, Rehazentrum;Meilen, Schulhaus Feld;08:10;10:35;10:35;0.0;91.0;91.0;4;4;True;zvv-vgl-p-Z160;zvv-vgl-i-Z160
+Z161;zh;gleiche Fahrten, andere Umsteigewege;Rapperswil SG, EW;Zürich, Rotbuchstrasse;12:55;14:06;14:06;0.0;57.0;57.0;3;3;True;zvv-vgl-p-Z161;zvv-vgl-i-Z161
+Z162;zh;INT früher;Zürich, Im Klösterli;Zürich, Trichtisal;07:05;08:43;07:58;-45.0;42.0;48.0;4;3;False;zvv-vgl-p-Z162;zvv-vgl-i-Z162
+Z163;zh;gleich;Küsnacht ZH, Schiedhaldensteig;Buchberg, Engel;12:00;13:27;13:27;0.0;81.0;81.0;2;2;True;zvv-vgl-p-Z163;zvv-vgl-i-Z163
+Z164;zh;gleich;Ringlikon, Gättern;Schlieren, Feldstrasse;06:50;07:16;07:16;0.0;26.0;26.0;1;1;True;zvv-vgl-p-Z164;zvv-vgl-i-Z164
+Z165;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Schaufelbergerstrasse;Wallisellen, Alterszentrum;17:25;17:59;17:59;0.0;34.0;34.0;4;4;True;zvv-vgl-p-Z165;zvv-vgl-i-Z165
+Z166;zh;INT früher;Wollerau, Oberblatt;Zell ZH, Mühliwies;11:45;13:34;13:33;-1.0;97.0;96.0;2;2;True;zvv-vgl-p-Z166;zvv-vgl-i-Z166
+Z167;zh;gleich;Hüntwangen, Dorf;Kempten, Emmetschloo;14:15;16:01;16:01;0.0;83.0;83.0;3;3;True;zvv-vgl-p-Z167;zvv-vgl-i-Z167
+Z168;zh;gleich;Waltalingen;Freienstein, Dorf;15:10;17:02;17:02;0.0;86.0;86.0;3;3;True;zvv-vgl-p-Z168;zvv-vgl-i-Z168
+Z169;zh;gleich;Freienbach, Oechsli;Zürich, Albisriederplatz;11:05;12:05;12:05;0.0;60.0;60.0;2;2;True;zvv-vgl-p-Z169;zvv-vgl-i-Z169
+Z170;zh;gleich;Au ZH, Grundstein;Wolfhausen, Hüebli;10:00;11:18;11:18;0.0;60.0;60.0;2;2;True;zvv-vgl-p-Z170;zvv-vgl-i-Z170
+Z171;zh;gleich;Wetzikon ZH, Spital;Rüti ZH, Pilgerhof;15:15;15:48;15:48;0.0;28.0;28.0;2;2;True;zvv-vgl-p-Z171;zvv-vgl-i-Z171
+Z172;zh;gleich;Regensdorf, Dreispitz;Tagelswangen, Dorf;09:50;11:29;11:29;0.0;72.0;72.0;3;3;True;zvv-vgl-p-Z172;zvv-vgl-i-Z172
+Z173;zh;gleich;Rothenthurm, Altmatt Bahnhof;Lufingen, Augwil;14:40;16:29;16:29;0.0;109.0;109.0;3;3;True;zvv-vgl-p-Z173;zvv-vgl-i-Z173
+Z174;zh;gleich;Wallisellen, Neugut;Dietikon, Stadthaus;18:30;19:20;19:20;0.0;44.0;44.0;2;2;True;zvv-vgl-p-Z174;zvv-vgl-i-Z174
+Z175;zh;gleich;Adlikon b. R., Pächterried;Berikon, Kesslernmatt;10:00;11:23;11:23;0.0;82.0;82.0;2;2;True;zvv-vgl-p-Z175;zvv-vgl-i-Z175
+Z176;zh;gleich;Baltenswil;Kyburg, Ettenhusen;13:05;14:10;14:10;0.0;36.0;36.0;2;2;True;zvv-vgl-p-Z176;zvv-vgl-i-Z176
+Z177;zh;gleich;Wallisellen, Frohheimstrasse;Zürich, Dunkelhölzli;08:40;09:42;09:42;0.0;49.0;49.0;2;2;True;zvv-vgl-p-Z177;zvv-vgl-i-Z177
+Z178;zh;andere Verbindung, gleiche Ankunft;Pfungen, Bahnhof;Uster, Seeweg;18:35;19:55;19:55;0.0;73.0;73.0;3;3;False;zvv-vgl-p-Z178;zvv-vgl-i-Z178
+Z179;zh;andere Verbindung, gleiche Ankunft;Mettmenstetten, Bahnhof;Herrliberg, Humrigen;16:10;17:30;17:30;0.0;74.0;74.0;2;2;False;zvv-vgl-p-Z179;zvv-vgl-i-Z179
+Z180;zh;gleich;Frauenfeld, Bahnhof;Langnau am Albis, Dorf;17:40;19:05;19:05;0.0;79.0;79.0;2;2;True;zvv-vgl-p-Z180;zvv-vgl-i-Z180
+Z181;zh;gleiche Fahrten, andere Umsteigewege;Mettmenstetten, Zentrum;Zürich, Neubühl;18:05;19:30;19:30;0.0;81.0;81.0;2;2;True;zvv-vgl-p-Z181;zvv-vgl-i-Z181
+Z182;zh;gleich;Volketswil, Milandia;Bülach, Untertor;17:45;18:56;18:56;0.0;65.0;65.0;3;3;True;zvv-vgl-p-Z182;zvv-vgl-i-Z182
+Z183;zh;gleich;Turbenthal, Fridtal;Niederweningen, Dorf;16:35;18:27;18:27;0.0;102.0;102.0;3;3;True;zvv-vgl-p-Z183;zvv-vgl-i-Z183
+Z184;zh;gleich;Waldegg, Post;Guntalingen;09:50;12:20;12:20;0.0;108.0;108.0;2;2;True;zvv-vgl-p-Z184;zvv-vgl-i-Z184
+Z185;zh;gleich;Zürich, Letzipark West;Wetzikon ZH, Friedhof;18:25;19:25;19:25;0.0;51.0;51.0;2;2;True;zvv-vgl-p-Z185;zvv-vgl-i-Z185
+Z186;zh;gleich;Pfäffikon SZ, Bahnhof;Rheinau, Psych. Uniklinik;14:05;16:10;16:10;0.0;113.0;113.0;2;2;True;zvv-vgl-p-Z186;zvv-vgl-i-Z186
+Z187;zh;gleiche Fahrten, andere Umsteigewege;Seuzach, Forrenbergstrasse;Zürich, Sihlpost / HB;16:50;17:51;17:51;0.0;53.0;53.0;2;2;True;zvv-vgl-p-Z187;zvv-vgl-i-Z187
+Z188;zh;INT früher;Winterthur, Depot;Zürich, Tulpenstrasse;09:15;10:17;10:10;-7.0;39.0;47.0;3;2;False;zvv-vgl-p-Z188;zvv-vgl-i-Z188
+Z189;zh;andere Verbindung, gleiche Ankunft;Herrliberg, Busenhardstrasse;Aesch ZH, Heligenmattstrasse;06:35;08:06;08:06;0.0;81.0;81.0;3;3;False;zvv-vgl-p-Z189;zvv-vgl-i-Z189
+Z190;zh;gleich;Schindellegi, Schwandweg;Aeugst a.A., Grossacher;08:20;10:39;10:39;0.0;98.0;98.0;5;5;True;zvv-vgl-p-Z190;zvv-vgl-i-Z190
+Z191;zh;gleich;Schlieren, Wagonsfabrik;Fällanden, Industrie;09:05;10:04;10:04;0.0;46.0;46.0;3;3;True;zvv-vgl-p-Z191;zvv-vgl-i-Z191
+Z192;zh;INT später;Zürich, Riedhofstrasse;Neftenbach, Wolfgässli;18:00;19:21;19:22;1.0;72.0;73.0;2;2;True;zvv-vgl-p-Z192;zvv-vgl-i-Z192
+Z193;zh;gleich;Zürich, Dreiwiesen;Illnau, Bahnhof;06:45;07:26;07:26;0.0;38.0;38.0;1;1;True;zvv-vgl-p-Z193;zvv-vgl-i-Z193
+Z194;zh;gleich;Adlikon bei Andelfingen;Neftenbach, Tössallmend;09:30;10:35;10:35;0.0;59.0;59.0;1;1;True;zvv-vgl-p-Z194;zvv-vgl-i-Z194
+Z195;zh;gleich;Bäretswil, Bussental;Bülach, Grampenweg;10:10;11:40;11:40;0.0;80.0;80.0;3;3;True;zvv-vgl-p-Z195;zvv-vgl-i-Z195
+Z196;zh;gleich;Zollikerberg, Hasenbart;Pfäffikon ZH, Humbel;15:55;17:45;17:45;0.0;79.0;79.0;3;3;True;zvv-vgl-p-Z196;zvv-vgl-i-Z196
+Z197;zh;gleich;Zollikon, Bahnübergang;Zürich, Escher-Wyss-Platz;14:35;15:09;15:09;0.0;24.0;24.0;2;2;True;zvv-vgl-p-Z197;zvv-vgl-i-Z197
+Z198;zh;gleich;Zürich, Toni-Areal;Volken, Post;15:45;17:08;17:08;0.0;68.0;68.0;2;2;True;zvv-vgl-p-Z198;zvv-vgl-i-Z198
+Z199;zh;gleich;Jona, Lenggisrain;Zürich, Schulhaus Buchlern;12:05;13:23;13:23;0.0;65.0;65.0;2;2;True;zvv-vgl-p-Z199;zvv-vgl-i-Z199
+Z200;zh;gleich;Jona, Spitzenwies;Pfäffikon SZ, Sonnenhof;17:30;18:18;18:18;0.0;37.0;37.0;2;2;True;zvv-vgl-p-Z200;zvv-vgl-i-Z200
+Z201;zh;gleich;Winterthur, Rudolf Diesel;Opfikon, Schwimmbad;08:50;09:39;09:39;0.0;42.0;42.0;2;2;True;zvv-vgl-p-Z201;zvv-vgl-i-Z201
+Z202;zh;gleiche Fahrten, andere Umsteigewege;Oberrieden, Bahnhof;Zürich, Quellenstrasse;13:15;13:59;13:59;0.0;30.0;30.0;2;2;True;zvv-vgl-p-Z202;zvv-vgl-i-Z202
+Z203;zh;gleich;Aesch ZH, Gemeindehaus;Ottenbach, Engelwiese;12:50;13:37;13:37;0.0;22.0;22.0;0;0;True;zvv-vgl-p-Z203;zvv-vgl-i-Z203
+Z204;zh;gleiche Fahrten, andere Umsteigewege;Oetwil am See, Felsengrund;Wädenswil, Friedhof;08:05;09:47;09:47;0.0;73.0;73.0;2;2;True;zvv-vgl-p-Z204;zvv-vgl-i-Z204
+Z205;zh;gleich;Sternenberg, Rossweid;Zürich, Talwiesenstrasse;11:00;14:26;14:26;0.0;94.0;94.0;3;3;True;zvv-vgl-p-Z205;zvv-vgl-i-Z205
+Z206;zh;gleich;Stäfa, Mies;Uster, Apothekerstrasse;10:45;11:46;11:46;0.0;59.0;59.0;3;3;True;zvv-vgl-p-Z206;zvv-vgl-i-Z206
+Z207;zh;gleich;Winkel, Seebüel;Maur, Aschbach;14:45;16:18;16:18;0.0;68.0;68.0;4;4;True;zvv-vgl-p-Z207;zvv-vgl-i-Z207
+Z208;zh;gleich;Adliswil, Moos;Richterswil, Obermatt;17:00;18:00;18:00;0.0;60.0;60.0;2;2;True;zvv-vgl-p-Z208;zvv-vgl-i-Z208
+Z209;zh;INT später;Merenschwand, Zentrum;Zürich, Friesenberg;17:00;18:19;18:22;3.0;62.0;65.0;3;2;False;zvv-vgl-p-Z209;zvv-vgl-i-Z209
+Z210;zh;gleich;Uster, Herracher;Zürich, Rehalp;14:25;15:16;15:16;0.0;41.0;41.0;2;2;True;zvv-vgl-p-Z210;zvv-vgl-i-Z210
+Z211;zh;andere Verbindung, gleiche Ankunft;Jona, Vogelau/Bahnhof;Dietikon, Wasserburg;13:45;15:10;15:10;0.0;72.0;72.0;2;2;False;zvv-vgl-p-Z211;zvv-vgl-i-Z211
+Z212;zh;gleich;Stäfa (See);Neuhausen, Zentrum;18:15;19:49;19:49;0.0;94.0;94.0;3;3;True;zvv-vgl-p-Z212;zvv-vgl-i-Z212
+Z213;zh;gleich;Zürich, Rosengartenstrasse;Oberlunkhofen, Waldegg;09:55;10:42;10:42;0.0;38.0;38.0;2;2;True;zvv-vgl-p-Z213;zvv-vgl-i-Z213
+Z214;zh;andere Verbindung, gleiche Ankunft;Jona, Buech Industrie;Fällanden, Neuhus;14:40;16:16;16:16;0.0;62.0;62.0;4;4;False;zvv-vgl-p-Z214;zvv-vgl-i-Z214
+Z215;zh;gleich;Wald ZH, Wabe;Uhwiesen, Rebhof;07:40;10:10;10:10;0.0;120.0;120.0;3;3;True;zvv-vgl-p-Z215;zvv-vgl-i-Z215
+Z216;zh;gleiche Fahrten, andere Umsteigewege;Adliswil, Rifertstrasse;Zürich, Hinterbergstrasse;13:55;15:09;15:09;0.0;50.0;50.0;3;3;True;zvv-vgl-p-Z216;zvv-vgl-i-Z216
+Z217;zh;gleich;Hüttlingen (CH), Hauptstrasse;Islisberg, Räbacher;15:40;17:24;17:24;0.0;102.0;102.0;2;2;True;zvv-vgl-p-Z217;zvv-vgl-i-Z217
+Z218;zh;andere Verbindung, gleiche Ankunft;Pfäffikon SZ, Wannenweid;Glattfelden, Stationsweg;16:35;18:43;18:43;0.0;100.0;100.0;3;3;False;zvv-vgl-p-Z218;zvv-vgl-i-Z218
+Z219;zh;gleich;Zürich, Am Suteracher;Guntalingen;14:25;16:20;16:20;0.0;87.0;87.0;2;2;True;zvv-vgl-p-Z219;zvv-vgl-i-Z219
+Z220;zh;gleich;Winterthur, Wülflingen;Turbenthal, Hutzikon;07:40;09:25;09:25;0.0;66.0;66.0;3;3;True;zvv-vgl-p-Z220;zvv-vgl-i-Z220
+Z221;zh;andere Verbindung, gleiche Ankunft;Rorbas, Aubrücke;Grüningen, Stedtli;17:45;19:15;19:15;0.0;86.0;86.0;3;3;False;zvv-vgl-p-Z221;zvv-vgl-i-Z221
+Z222;zh;gleich;Zürich, Landiwiese;Bad Zurzach, Bahnhof;08:30;09:56;09:56;0.0;76.0;76.0;3;3;True;zvv-vgl-p-Z222;zvv-vgl-i-Z222
+Z223;zh;INT später;Ottenbach, Engelwiese;Bremgarten AG, Meyerhof;16:40;17:30;17:45;15.0;39.0;54.0;2;3;False;zvv-vgl-p-Z223;zvv-vgl-i-Z223
+Z224;zh;gleich;Winterthur, Bhf Oberwinterthur;Wiesendangen, Attikerstrasse;07:35;08:12;08:12;0.0;13.0;13.0;0;0;True;zvv-vgl-p-Z224;zvv-vgl-i-Z224
+Z225;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Schanzackerstrasse;Wollerau, Ried;12:55;14:19;14:19;0.0;66.0;66.0;3;3;True;zvv-vgl-p-Z225;zvv-vgl-i-Z225
+Z226;zh;gleich;Wald ZH, Jonatal;Uerzlikon, Weid;17:55;20:43;20:43;0.0;157.0;157.0;3;3;True;zvv-vgl-p-Z226;zvv-vgl-i-Z226
+Z227;zh;gleich;Winterberg ZH, Kleinikon;Bertschikon bei Attikon;11:50;13:09;13:09;0.0;64.0;64.0;2;2;True;zvv-vgl-p-Z227;zvv-vgl-i-Z227
+Z228;zh;gleich;Zürich, Vulkanstrasse;Oberlunkhofen, Post;09:45;10:46;10:46;0.0;44.0;44.0;2;2;True;zvv-vgl-p-Z228;zvv-vgl-i-Z228
+Z229;zh;gleich;Regensdorf, Strassenverkehrs.;Sarmenstorf, Kirche;09:05;11:01;11:01;0.0;109.0;109.0;4;4;True;zvv-vgl-p-Z229;zvv-vgl-i-Z229
+Z230;zh;gleich;Russikon, Dorf;Baar, Bahnhof;13:50;15:40;15:40;0.0;89.0;89.0;3;3;True;zvv-vgl-p-Z230;zvv-vgl-i-Z230
+Z231;zh;gleich;Hüttikon;Thalwil, Schwandelstrasse;08:10;09:25;09:25;0.0;64.0;64.0;2;2;True;zvv-vgl-p-Z231;zvv-vgl-i-Z231
+Z232;zh;gleich;Embrach, Dreispitz;Zürich, Sihlstrasse;06:30;07:20;07:20;0.0;48.0;48.0;2;2;True;zvv-vgl-p-Z232;zvv-vgl-i-Z232
+Z233;zh;gleich;Zürich, Schwandenholz;Ottenbach, Rigiblick;15:30;16:57;16:57;0.0;83.0;83.0;3;3;True;zvv-vgl-p-Z233;zvv-vgl-i-Z233
+Z234;zh;andere Verbindung, gleiche Ankunft;Gibswil, Bahnhof;Zürich, Schulhaus Buchlern;15:55;17:17;17:17;0.0;78.0;78.0;3;3;False;zvv-vgl-p-Z234;zvv-vgl-i-Z234
+Z235;zh;gleich;Rüti ZH, Sportplatz;Horgen Oberdorf, Bahnhof;11:20;12:47;12:47;0.0;73.0;73.0;2;2;True;zvv-vgl-p-Z235;zvv-vgl-i-Z235
+Z236;zh;gleich;Zürich, Bahnhof Hardbrücke;Dietlikon, Aegert;16:00;16:37;16:37;0.0;31.0;31.0;2;2;True;zvv-vgl-p-Z236;zvv-vgl-i-Z236
+Z237;zh;gleich;Rorbas, Bruggi;Zürich, Dreispitz;12:25;14:01;14:01;0.0;56.0;56.0;3;3;True;zvv-vgl-p-Z237;zvv-vgl-i-Z237
+Z238;zh;gleich;Zwillikon, Lochhof;Bülach, Spital;09:00;10:41;10:41;0.0;100.0;100.0;3;3;True;zvv-vgl-p-Z238;zvv-vgl-i-Z238
+Z239;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Bad Allenmoos;Stallikon, Diebis;15:40;16:35;16:35;0.0;40.0;40.0;2;2;True;zvv-vgl-p-Z239;zvv-vgl-i-Z239
+Z240;zh;andere Verbindung, gleiche Ankunft;Erlenbach ZH, Rebstrasse;Urdorf, Urdorf-Nord;17:15;18:22;18:22;0.0;64.0;64.0;3;3;False;zvv-vgl-p-Z240;zvv-vgl-i-Z240
+Z241;zh;gleich;Kindhausen ZH, Bodenacher;Zürich Bellevue (See);06:50;07:27;07:27;0.0;28.0;28.0;1;1;True;zvv-vgl-p-Z241;zvv-vgl-i-Z241
+Z242;zh;gleich;Wasterkingen,Ausserdorfstrasse;Hilfikon, Sandbüel;08:55;10:58;10:58;0.0;120.0;120.0;4;4;True;zvv-vgl-p-Z242;zvv-vgl-i-Z242
+Z243;zh;gleich;Wollerau, Oberblatt;Oberrieden Dorf, Bahnhof;13:15;14:11;14:11;0.0;42.0;42.0;1;1;True;zvv-vgl-p-Z243;zvv-vgl-i-Z243
+Z244;zh;gleich;Uster, Neufuhr;Zürich, Am Börtli;12:45;13:54;13:54;0.0;65.0;65.0;3;3;True;zvv-vgl-p-Z244;zvv-vgl-i-Z244
+Z245;zh;andere Verbindung, gleiche Ankunft;Regensdorf, Feldblumenstrasse;Brütten, Zelgli;13:45;15:02;15:02;0.0;74.0;74.0;3;3;False;zvv-vgl-p-Z245;zvv-vgl-i-Z245
+Z246;zh;gleich;Esslingen, Bahnhof;Glattbrugg, Unterriet;07:20;08:23;08:23;0.0;56.0;56.0;2;2;True;zvv-vgl-p-Z246;zvv-vgl-i-Z246
+Z247;zh;gleich;Oberweningen, Im Hüebli;Mönchaltorf (See);08:55;10:21;10:21;0.0;84.0;84.0;1;1;True;zvv-vgl-p-Z247;zvv-vgl-i-Z247
+Z248;zh;gleiche Fahrten, andere Umsteigewege;Kloten, Chanzler;Dietlikon, Aegert;09:20;10:07;10:07;0.0;45.0;45.0;2;2;True;zvv-vgl-p-Z248;zvv-vgl-i-Z248
+Z249;zh;gleiche Fahrten, andere Umsteigewege;Uster, Sonnenberg;Männedorf, Asylstrasse;09:25;10:27;10:27;0.0;51.0;51.0;2;2;True;zvv-vgl-p-Z249;zvv-vgl-i-Z249
+Z250;zh;gleich;Islikon, Bahnhof;Bonstetten, Sunnenberg;07:15;08:57;08:57;0.0;86.0;86.0;3;3;True;zvv-vgl-p-Z250;zvv-vgl-i-Z250
+Z251;zh;gleich;Zürich, Kreuzstrasse;Hittnau, Oberdorf;18:40;19:39;19:39;0.0;47.0;47.0;3;3;True;zvv-vgl-p-Z251;zvv-vgl-i-Z251
+Z252;zh;gleich;Winkel, Wisental;Zürich, Sportweg;17:25;18:15;18:15;0.0;43.0;43.0;2;2;True;zvv-vgl-p-Z252;zvv-vgl-i-Z252
+Z253;zh;gleich;Uetikon am See, Tramstrasse;Sternenberg, Höchstock;15:30;18:30;18:30;0.0;105.0;105.0;3;3;True;zvv-vgl-p-Z253;zvv-vgl-i-Z253
+Z254;zh;gleich;Wettswil a.A., Strumbergächer;Gutenswil, Grossenacher;09:55;11:38;11:38;0.0;83.0;83.0;2;2;True;zvv-vgl-p-Z254;zvv-vgl-i-Z254
+Z255;zh;gleiche Fahrten, andere Umsteigewege;Bergdietikon, Bernold;Freienbach, Kirche;10:00;11:47;11:47;0.0;94.0;94.0;3;3;True;zvv-vgl-p-Z255;zvv-vgl-i-Z255
+Z256;zh;gleich;Rüdlingen, Gemeindehaus;Wettswil a.A., Schürli;15:15;17:07;17:07;0.0;108.0;108.0;3;3;True;zvv-vgl-p-Z256;zvv-vgl-i-Z256
+Z257;zh;gleich;Wettswil a.A., Bäumlisächer;Volketswil, Zentrum;15:50;17:10;17:10;0.0;61.0;61.0;2;2;True;zvv-vgl-p-Z257;zvv-vgl-i-Z257
+Z258;zh;gleiche Fahrten, andere Umsteigewege;Dübendorf, Innovationspark;Wallisellen, Spitzacker;09:45;10:39;10:39;0.0;27.0;27.0;1;1;True;zvv-vgl-p-Z258;zvv-vgl-i-Z258
+Z259;zh;gleich;Horgen, Bergwerk;Pfäffikon ZH, Güchweg;08:20;09:40;09:40;0.0;76.0;76.0;3;3;True;zvv-vgl-p-Z259;zvv-vgl-i-Z259
+Z260;zh;gleich;Tann, Nauen;Gattikon, Obstgarten;06:55;08:20;08:20;0.0;70.0;70.0;2;2;True;zvv-vgl-p-Z260;zvv-vgl-i-Z260
+Z261;zh;INT früher;Seuzach, Bahnhof;Wolfhausen, Bachstrasse;15:00;16:21;16:20;-1.0;77.0;74.0;4;3;False;zvv-vgl-p-Z261;zvv-vgl-i-Z261
+Z262;zh;gleich;Herrliberg-Feldmeilen,Bhf West;Zürich, Glattwiesen;17:50;18:32;18:32;0.0;41.0;41.0;2;2;True;zvv-vgl-p-Z262;zvv-vgl-i-Z262
+Z263;zh;andere Verbindung, gleiche Ankunft;Dietlikon, Lettenstrasse;Schlieren, Industrie Gaswerk;16:20;17:57;17:57;0.0;69.0;69.0;3;3;False;zvv-vgl-p-Z263;zvv-vgl-i-Z263
+Z264;zh;gleiche Fahrten, andere Umsteigewege;Adetswil, Sunneberg;Oberstammheim, Rietweg;15:35;18:14;18:14;0.0;130.0;130.0;4;4;True;zvv-vgl-p-Z264;zvv-vgl-i-Z264
+Z265;zh;gleich;Hombrechtikon, Post;Wilen bei Wollerau, Schlyffi;13:05;14:25;14:25;0.0;51.0;51.0;2;2;True;zvv-vgl-p-Z265;zvv-vgl-i-Z265
+Z266;zh;gleiche Fahrten, andere Umsteigewege;Benken ZH, Dorf;Zürich, Langmauerstrasse;07:40;08:54;08:54;0.0;65.0;65.0;3;3;True;zvv-vgl-p-Z266;zvv-vgl-i-Z266
+Z267;zh;gleich;Zürich, Sprecherstrasse;Meilen, Roren;12:10;13:11;13:11;0.0;38.0;38.0;3;3;True;zvv-vgl-p-Z267;zvv-vgl-i-Z267
+Z268;zh;andere Verbindung, gleiche Ankunft;Oberrohrdorf, Im Feld;Neftenbach, Herrgass;08:35;10:24;10:24;0.0;100.0;100.0;4;4;False;zvv-vgl-p-Z268;zvv-vgl-i-Z268
+Z269;zh;gleich;Uster, Spital;Feusisberg, Ried;18:10;19:25;19:25;0.0;60.0;60.0;2;2;True;zvv-vgl-p-Z269;zvv-vgl-i-Z269
+Z270;zh;gleich;Zürich, Römerhof;Bülach, Stubenchlaus;13:15;14:17;14:17;0.0;57.0;57.0;2;2;True;zvv-vgl-p-Z270;zvv-vgl-i-Z270
+Z271;zh;gleich;Dietlikon, Schwimmbad;Wetzikon ZH, Bachtelstrasse;14:50;15:53;15:53;0.0;50.0;50.0;2;2;True;zvv-vgl-p-Z271;zvv-vgl-i-Z271
+Z272;zh;gleich;Aeugst a.A., Dorf;Zürich, Hofstrasse;08:40;10:04;10:04;0.0;62.0;62.0;1;1;True;zvv-vgl-p-Z272;zvv-vgl-i-Z272
+Z273;zh;gleich;Tagelswangen, Oberwis;Zürich, Buchzelgstrasse;13:00;14:03;14:03;0.0;63.0;63.0;3;3;True;zvv-vgl-p-Z273;zvv-vgl-i-Z273
+Z274;zh;gleich;Glattfelden, Eichhölzli;Affoltern a.A., Moosbach;16:35;18:12;18:12;0.0;97.0;97.0;3;3;True;zvv-vgl-p-Z274;zvv-vgl-i-Z274
+Z275;zh;gleich;Dübendorf, Grüzenstrasse;Bergdietikon, Bergli;11:40;13:12;13:12;0.0;69.0;69.0;2;2;True;zvv-vgl-p-Z275;zvv-vgl-i-Z275
+Z276;zh;gleich;Steinerberg, St. Anna;Opfikon, Grossacker;15:50;17:31;17:31;0.0;98.0;98.0;3;3;True;zvv-vgl-p-Z276;zvv-vgl-i-Z276
+Z277;zh;gleich;Zwillikon, Fehrenbach;Steinhausen (CH), Bahnhof;11:50;12:21;12:21;0.0;21.0;21.0;1;1;True;zvv-vgl-p-Z277;zvv-vgl-i-Z277
+Z278;zh;gleich;Wädenswil, Töbelibach;Zürich Limmatquai;09:25;10:27;10:27;0.0;53.0;53.0;1;1;True;zvv-vgl-p-Z278;zvv-vgl-i-Z278
+Z279;zh;andere Verbindung, gleiche Ankunft;Zürich, Fröhlichstrasse;Zürich, Militär-/Langstrasse;16:20;16:48;16:48;0.0;23.0;27.0;2;1;False;zvv-vgl-p-Z279;zvv-vgl-i-Z279
+Z280;zh;gleich;Hochfelden, Grabenstrasse;Zürich, Würzgraben;16:15;17:18;17:18;0.0;63.0;63.0;3;3;True;zvv-vgl-p-Z280;zvv-vgl-i-Z280
+Z281;zh;gleich;Dussnang, Tannegg;Urdorf, Oberurdorf;08:35;10:48;10:48;0.0;108.0;108.0;3;3;True;zvv-vgl-p-Z281;zvv-vgl-i-Z281
+Z282;zh;andere Verbindung, gleiche Ankunft;Zell ZH, Hand;Wollerau, Bahnhof;15:45;18:50;18:50;0.0;140.0;140.0;4;4;False;zvv-vgl-p-Z282;zvv-vgl-i-Z282
+Z283;zh;gleich;Horgen, Heubach;Obfelden, Alte Post;18:40;20:03;20:03;0.0;55.0;55.0;3;3;True;zvv-vgl-p-Z283;zvv-vgl-i-Z283
+Z284;zh;gleich;Wettswil a.A., Chilenholzstr.;Obfelden, Gessnerstrasse;10:00;10:49;10:49;0.0;39.0;39.0;2;2;True;zvv-vgl-p-Z284;zvv-vgl-i-Z284
+Z285;zh;gleich;Benglen, Bodenacher;Wädenswil, Schwanen;17:40;19:06;19:06;0.0;74.0;74.0;3;3;True;zvv-vgl-p-Z285;zvv-vgl-i-Z285
+Z286;zh;andere Verbindung, gleiche Ankunft;Winterthur, Brücke;Kloten, Balsberg Hardacher;13:40;14:28;14:28;0.0;36.0;44.0;2;2;False;zvv-vgl-p-Z286;zvv-vgl-i-Z286
+Z287;zh;gleiche Fahrten, andere Umsteigewege;Adlikon bei Andelfingen;Glattfelden, Staltigstrasse;18:05;19:45;19:45;0.0;81.0;81.0;4;4;True;zvv-vgl-p-Z287;zvv-vgl-i-Z287
+Z288;zh;gleich;Sternenberg, Rossweid;Zürich, Wetlistrasse;13:20;15:13;15:13;0.0;81.0;81.0;3;3;True;zvv-vgl-p-Z288;zvv-vgl-i-Z288
+Z289;zh;gleich;Rümlang, Letten;Regensdorf, Querstrasse;08:20;08:56;08:56;0.0;36.0;36.0;2;2;True;zvv-vgl-p-Z289;zvv-vgl-i-Z289
+Z290;zh;gleich;Adliswil, Dietlimoos;Zürich, Elektrowatt;16:25;17:07;17:07;0.0;38.0;38.0;3;3;True;zvv-vgl-p-Z290;zvv-vgl-i-Z290
+Z291;zh;gleich;Zürich, SBB-Werkstätte;Ottenbach, Hinterdorf;10:00;10:56;10:56;0.0;53.0;53.0;2;2;True;zvv-vgl-p-Z291;zvv-vgl-i-Z291
+Z292;zh;gleiche Fahrten, andere Umsteigewege;Rüti ZH, Sportplatz;Frauenfeld, Bahnhof;11:45;13:14;13:14;0.0;82.0;82.0;4;4;True;zvv-vgl-p-Z292;zvv-vgl-i-Z292
+Z293;zh;gleiche Fahrten, andere Umsteigewege;Opfikon, Aublick;Mettschlatt;16:35;18:05;18:05;0.0;86.0;86.0;4;4;True;zvv-vgl-p-Z293;zvv-vgl-i-Z293
+Z294;zh;gleich;Embrach, Post;Bülach, Berglistrasse;11:50;12:36;12:36;0.0;25.0;25.0;2;2;True;zvv-vgl-p-Z294;zvv-vgl-i-Z294
+Z295;zh;gleich;Zürich, Englischviertelstrasse;Fahrweid, Limmatbrücke;16:00;16:53;16:53;0.0;39.0;39.0;2;2;True;zvv-vgl-p-Z295;zvv-vgl-i-Z295
+Z296;zh;andere Verbindung, gleiche Ankunft;Rüschlikon, Schlossstrasse;Regensdorf, Ostring;15:30;16:47;16:47;0.0;59.0;59.0;3;3;False;zvv-vgl-p-Z296;zvv-vgl-i-Z296
+Z297;zh;INT später;Rüschlikon, Weidstrasse;Küsnacht ZH Heslibach;09:05;10:13;10:38;25.0;57.0;68.0;2;3;False;zvv-vgl-p-Z297;zvv-vgl-i-Z297
+Z298;zh;gleich;Stallikon, Loomatt;Hausen a.A., Riedmatt;12:30;12:56;12:56;0.0;17.0;17.0;0;0;True;zvv-vgl-p-Z298;zvv-vgl-i-Z298
+Z299;zh;andere Verbindung, gleiche Ankunft;Winterthur, Oberes Büel;Oberhasli, Industrie;07:25;09:11;09:11;0.0;90.0;90.0;4;3;False;zvv-vgl-p-Z299;zvv-vgl-i-Z299
+Z300;zh;gleich;Hinwil, Hinwil Center Ost;Bülach, Soligänter;15:10;16:41;16:41;0.0;66.0;66.0;3;3;True;zvv-vgl-p-Z300;zvv-vgl-i-Z300
+Z301;zh;gleich;Zürich Landesmuseum (See);Marthalen, Bahnhof;18:55;20:02;20:02;0.0;62.0;62.0;1;1;True;zvv-vgl-p-Z301;zvv-vgl-i-Z301
+Z302;zh;gleich;Aesch bei Maur, Im Brünneli;Esslingen, Oberesslingen;17:55;18:33;18:33;0.0;29.0;29.0;2;2;True;zvv-vgl-p-Z302;zvv-vgl-i-Z302
+Z303;zh;gleich;Wädenswil, Büelen;Wiesendangen, Bahnhof;14:50;16:37;16:37;0.0;87.0;87.0;3;3;True;zvv-vgl-p-Z303;zvv-vgl-i-Z303
+Z304;zh;gleiche Fahrten, andere Umsteigewege;Uitikon, Roracher;Zürich, Spyristeig;14:15;15:22;15:22;0.0;46.0;46.0;4;4;True;zvv-vgl-p-Z304;zvv-vgl-i-Z304
+Z305;zh;gleich;Winterthur, Bahnhof Grüze;Uitikon, Wängi;08:55;09:54;09:54;0.0;54.0;54.0;1;1;True;zvv-vgl-p-Z305;zvv-vgl-i-Z305
+Z306;zh;gleich;Glattfelden, Eichhölzli;Rickenbach ZH, Dorf;16:40;18:34;18:34;0.0;89.0;89.0;4;4;True;zvv-vgl-p-Z306;zvv-vgl-i-Z306
+Z307;zh;gleich;Dübendorf, Branzenäsch;Dussnang, Kirche/Klinik;13:05;14:53;14:53;0.0;96.0;96.0;2;2;True;zvv-vgl-p-Z307;zvv-vgl-i-Z307
+Z308;zh;INT später;Uitikon Waldegg, Bahnhof;Winterthur, Freibad Wülflingen;17:20;18:42;18:45;3.0;77.0;80.0;2;2;False;zvv-vgl-p-Z308;zvv-vgl-i-Z308
+Z309;zh;gleiche Fahrten, andere Umsteigewege;Grüningen, Station;Winterthur, Finken-Rain;08:20;09:43;09:43;0.0;76.0;76.0;3;3;True;zvv-vgl-p-Z309;zvv-vgl-i-Z309
+Z310;zh;gleich;Winterthur, Zentrum Seen;Zürich, Bristenstrasse;12:30;13:25;13:25;0.0;53.0;53.0;3;3;True;zvv-vgl-p-Z310;zvv-vgl-i-Z310
+Z311;zh;gleich;Küsnacht ZH, Gartenstrasse;Zürich, Löwenplatz;14:40;15:36;15:36;0.0;37.0;37.0;2;2;True;zvv-vgl-p-Z311;zvv-vgl-i-Z311
+Z312;zh;gleich;Theilingen, Post;Wädenswil, Campus Reidbach;15:55;17:45;17:45;0.0;99.0;99.0;3;3;True;zvv-vgl-p-Z312;zvv-vgl-i-Z312
+Z313;zh;gleich;Arth-Goldau, Bahnhof;Hombrechtikon, Garstlig;16:45;18:20;18:20;0.0;68.0;68.0;2;2;True;zvv-vgl-p-Z313;zvv-vgl-i-Z313
+Z314;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Orionstrasse;Bassersdorf, Talgüetli;06:35;07:17;07:17;0.0;41.0;41.0;3;3;True;zvv-vgl-p-Z314;zvv-vgl-i-Z314
+Z315;zh;andere Verbindung, gleiche Ankunft;Uznach, Bahnhof;Dietikon, Weidstrasse;15:10;16:40;16:40;0.0;88.0;88.0;3;3;False;zvv-vgl-p-Z315;zvv-vgl-i-Z315
+Z316;zh;andere Verbindung, gleiche Ankunft;Rorbas, Hirschen;Birmensdorf ZH, Untere Risi;11:40;13:34;13:34;0.0;87.0;87.0;4;4;False;zvv-vgl-p-Z316;zvv-vgl-i-Z316
+Z317;zh;gleich;Zumikon, Dorfzentrum;Dällikon, Industrie;18:05;19:38;19:38;0.0;76.0;76.0;1;1;True;zvv-vgl-p-Z317;zvv-vgl-i-Z317
+Z318;zh;gleich;Fehraltorf, Bahnhof;Wetzikon ZH, Bahnhof;16:35;17:13;17:13;0.0;16.0;16.0;0;0;True;zvv-vgl-p-Z318;zvv-vgl-i-Z318
+Z319;zh;INT später;Küsnacht ZH Heslibach;Volken, Post;12:30;14:09;14:41;32.0;84.0;112.0;2;3;False;zvv-vgl-p-Z319;zvv-vgl-i-Z319
+Z320;zh;gleich;Winterthur, Rudolf Diesel;Bonstetten, Isenbach;08:05;09:19;09:19;0.0;71.0;71.0;3;3;True;zvv-vgl-p-Z320;zvv-vgl-i-Z320
+Z321;zh;INT früher;Hittnau, Hasel/Schönau;Winterthur, Hauptbahnhof;18:50;19:53;19:52;-1.0;46.0;45.0;1;1;True;zvv-vgl-p-Z321;zvv-vgl-i-Z321
+Z322;zh;gleich;Hagenbuch ZH, Egghof;Schönenberg ZH, Wolfbühl;08:55;11:30;11:30;0.0;130.0;130.0;3;3;True;zvv-vgl-p-Z322;zvv-vgl-i-Z322
+Z323;zh;gleich;Bassersdorf, Chlupfgasse;Pfäffikon ZH, Steinwiesstrasse;14:15;15:40;15:40;0.0;43.0;43.0;2;2;True;zvv-vgl-p-Z323;zvv-vgl-i-Z323
+Z324;zh;gleich;Zürich, Langgrütstrasse;Volketswil, Zimikon;13:30;14:22;14:22;0.0;46.0;46.0;3;3;True;zvv-vgl-p-Z324;zvv-vgl-i-Z324
+Z325;zh;gleiche Fahrten, andere Umsteigewege;Rheinau, Schulplatz;Wetzikon ZH, Friedhof;17:55;19:55;19:55;0.0;95.0;95.0;4;4;True;zvv-vgl-p-Z325;zvv-vgl-i-Z325
+Z326;zh;gleich;Ottikon (Gossau), Strick;Wetzikon ZH, Bachtelstrasse;16:10;16:53;16:53;0.0;20.0;20.0;1;1;True;zvv-vgl-p-Z326;zvv-vgl-i-Z326
+Z327;zh;gleich;Wädenswil, Chotten;Dietikon, Schäflibach;15:15;16:59;16:59;0.0;77.0;77.0;3;3;True;zvv-vgl-p-Z327;zvv-vgl-i-Z327
+Z328;zh;gleich;Herrliberg, Rietli;Bäch SZ, Schulhaus;08:50;10:26;10:26;0.0;74.0;74.0;4;4;True;zvv-vgl-p-Z328;zvv-vgl-i-Z328
+Z329;zh;gleiche Fahrten, andere Umsteigewege;Wiesendangen, Ländli;Winterthur, Gaswerk;18:50;19:47;19:47;0.0;32.0;32.0;1;1;True;zvv-vgl-p-Z329;zvv-vgl-i-Z329
+Z330;zh;gleich;Rheinau, Psych. Uniklinik;Eglisau, Steinboden;17:10;18:54;18:54;0.0;92.0;92.0;3;3;True;zvv-vgl-p-Z330;zvv-vgl-i-Z330
+Z331;zh;andere Verbindung, gleiche Ankunft;Wohlen AG, Haldenschulen;Erlenbach ZH, Im Streuli;07:40;09:45;09:45;0.0;116.0;116.0;4;4;False;zvv-vgl-p-Z331;zvv-vgl-i-Z331
+Z332;zh;gleich;Rümlang, Zürichweg;Zürich, Bahnhofquai/HB;16:10;17:00;17:00;0.0;35.0;35.0;1;1;True;zvv-vgl-p-Z332;zvv-vgl-i-Z332
+Z333;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Dreiwiesen;Thalwil, Aubrigstrasse;13:10;13:52;13:52;0.0;42.0;42.0;3;3;True;zvv-vgl-p-Z333;zvv-vgl-i-Z333
+Z334;zh;gleich;Kemptthal, Bahnhof;Bubikon, Ritterhaus;11:50;13:05;13:05;0.0;57.0;57.0;3;3;True;zvv-vgl-p-Z334;zvv-vgl-i-Z334
+Z335;zh;gleiche Fahrten, andere Umsteigewege;Winterthur, Friedliweg;Hittnau, Isikon;11:05;12:30;12:30;0.0;68.0;68.0;3;3;True;zvv-vgl-p-Z335;zvv-vgl-i-Z335
+Z336;zh;gleich;Pfäffikon SZ, Zentrum;Horgen, untere Mühle;17:00;18:06;18:06;0.0;45.0;45.0;2;2;True;zvv-vgl-p-Z336;zvv-vgl-i-Z336
+Z337;zh;gleiche Fahrten, andere Umsteigewege;Bülach, Berufswahlschule;Windlach, Raat;12:40;13:36;13:36;0.0;50.0;50.0;2;2;True;zvv-vgl-p-Z337;zvv-vgl-i-Z337
+Z338;zh;gleich;Wädenswil, Reidbach;Dübendorf, Hochbord Süd;11:05;12:17;12:17;0.0;58.0;58.0;3;3;True;zvv-vgl-p-Z338;zvv-vgl-i-Z338
+Z339;zh;gleich;Feuerthalen, Lindenbuck;Kindhausen AG;12:20;14:17;14:17;0.0;106.0;106.0;2;2;True;zvv-vgl-p-Z339;zvv-vgl-i-Z339
+Z340;zh;andere Verbindung, gleiche Ankunft;Oberengstringen, Lanzrain;Fehraltorf, Undermüli;16:35;17:40;17:40;0.0;65.0;65.0;3;3;False;zvv-vgl-p-Z340;zvv-vgl-i-Z340
+Z341;zh;gleich;Wetzikon ZH, Friedhof;Zürich, Friedhof Uetliberg;07:30;09:03;09:03;0.0;60.0;60.0;4;4;True;zvv-vgl-p-Z341;zvv-vgl-i-Z341
+Z342;zh;andere Verbindung, gleiche Ankunft;Waldegg, Birmensdorferstrasse;Zürich, Thujastrasse;10:35;11:09;11:09;0.0;33.0;33.0;2;2;False;zvv-vgl-p-Z342;zvv-vgl-i-Z342
+Z343;zh;gleich;Rüti ZH, Gruebenplatz;Grafstal, Thalegg;18:00;19:33;19:33;0.0;74.0;74.0;3;3;True;zvv-vgl-p-Z343;zvv-vgl-i-Z343
+Z344;zh;andere Verbindung, gleiche Ankunft;Thalwil, Trotte;Fehraltorf, Undermüli;06:40;08:10;08:10;0.0;72.0;72.0;3;3;False;zvv-vgl-p-Z344;zvv-vgl-i-Z344
+Z345;zh;INT später;Niederglatt ZH, Zentrum;Waldegg, Post;07:50;08:46;08:49;3.0;49.0;52.0;2;2;False;zvv-vgl-p-Z345;zvv-vgl-i-Z345
+Z346;zh;gleich;Spreitenbach, Kreuzäcker;Effretikon, Lindenwiese;09:40;10:47;10:47;0.0;59.0;59.0;2;2;True;zvv-vgl-p-Z346;zvv-vgl-i-Z346
+Z347;zh;INT früher;Zürich, Hungerbergstrasse;Oberschlatt TG, Dorf;07:55;09:36;09:17;-19.0;86.0;79.0;4;5;False;zvv-vgl-p-Z347;zvv-vgl-i-Z347
+Z348;zh;gleiche Fahrten, andere Umsteigewege;Wila, Espistrasse;Zürich, Werdhölzli;16:25;17:50;17:50;0.0;84.0;84.0;2;2;True;zvv-vgl-p-Z348;zvv-vgl-i-Z348
+Z349;zh;INT später;Zürich, Zürichbergstrasse;Zürich, Im Wingert;11:45;12:14;12:21;7.0;25.0;32.0;3;2;False;zvv-vgl-p-Z349;zvv-vgl-i-Z349
+Z350;zh;gleich;Horgen Oberdorf, Bahnhof;Bisikon, Dorf;13:10;14:21;14:21;0.0;69.0;69.0;1;1;True;zvv-vgl-p-Z350;zvv-vgl-i-Z350
+Z351;zh;gleich;Wetzikon ZH, Bahnhof Süd;Bauma, Schindlet;15:30;16:28;16:28;0.0;42.0;42.0;1;1;True;zvv-vgl-p-Z351;zvv-vgl-i-Z351
+Z352;zh;INT früher;Affoltern a.A., Moosbach;Herrliberg, Gartenstrasse;17:15;18:54;18:39;-15.0;74.0;80.0;3;4;False;zvv-vgl-p-Z352;zvv-vgl-i-Z352
+Z353;zh;gleich;Glattfelden, Bahnhof;Birmensdorf ZH, Landikon Dorf;12:40;14:03;14:03;0.0;72.0;72.0;2;2;True;zvv-vgl-p-Z353;zvv-vgl-i-Z353
+Z354;zh;gleich;Dägerlen, Berg;Niederhasli, Hofstetterstrasse;15:40;17:09;17:09;0.0;64.0;64.0;3;3;True;zvv-vgl-p-Z354;zvv-vgl-i-Z354
+Z355;zh;gleich;Wilen bei Wollerau, Obereulen;Wallisellen, Haldenstrasse;10:35;12:30;12:30;0.0;90.0;90.0;2;2;True;zvv-vgl-p-Z355;zvv-vgl-i-Z355
+Z356;zh;gleich;Wädenswil, Töbelibach;Pfäffikon ZH, Wallikon;14:20;15:45;15:45;0.0;85.0;85.0;2;2;True;zvv-vgl-p-Z356;zvv-vgl-i-Z356
+Z357;zh;andere Verbindung, gleiche Ankunft;Wildensbuch, Dorf;Wollerau, Bahnhof;13:35;16:20;16:20;0.0;121.0;121.0;4;4;False;zvv-vgl-p-Z357;zvv-vgl-i-Z357
+Z358;zh;INT später;Wädenswil, Meierhof-Rain;Opfikon, Austrasse;10:10;11:20;11:22;2.0;63.0;65.0;4;3;False;zvv-vgl-p-Z358;zvv-vgl-i-Z358
+Z359;zh;andere Verbindung, gleiche Ankunft;Zürich, ETH Hönggerberg;Zürich, Marbachweg;08:35;09:34;09:34;0.0;43.0;44.0;5;3;False;zvv-vgl-p-Z359;zvv-vgl-i-Z359
+Z360;zh;gleich;Oberrohrdorf, Brüggliacher;Humlikon, Dorfplatz;18:50;21:03;21:03;0.0;107.0;107.0;2;2;True;zvv-vgl-p-Z360;zvv-vgl-i-Z360
+Z361;zh;gleich;Oetwil an der Limmat, Gässliacker;Grüningen, Station;09:05;10:31;10:31;0.0;75.0;75.0;3;3;True;zvv-vgl-p-Z361;zvv-vgl-i-Z361
+Z362;zh;gleich;Wettswil a.A., Bäumlisächer;Winterberg ZH, Wältiwis;11:05;12:27;12:27;0.0;68.0;68.0;3;3;True;zvv-vgl-p-Z362;zvv-vgl-i-Z362
+Z363;zh;andere Verbindung, gleiche Ankunft;Rekingen, Bahnhof;Samstagern, Bahnhof;10:10;12:20;12:20;0.0;115.0;115.0;3;3;False;zvv-vgl-p-Z363;zvv-vgl-i-Z363
+Z364;zh;andere Verbindung, gleiche Ankunft;Zürich, Orionstrasse;Ehrikon;13:00;14:19;14:19;0.0;62.0;62.0;3;3;False;zvv-vgl-p-Z364;zvv-vgl-i-Z364
+Z365;zh;gleich;Zürich, Kinderspital;Kilchberg ZH, Gemeindehaus;17:15;18:04;18:04;0.0;42.0;42.0;4;4;True;zvv-vgl-p-Z365;zvv-vgl-i-Z365
+Z366;zh;gleich;Zürich, Zehntenhausplatz;Uster, Krone;17:15;18:04;18:04;0.0;47.0;47.0;2;2;True;zvv-vgl-p-Z366;zvv-vgl-i-Z366
+Z367;zh;gleiche Fahrten, andere Umsteigewege;Urdorf, Oberurdorf;Binz bei Maur, Bautacher;10:55;12:21;12:21;0.0;72.0;72.0;3;3;True;zvv-vgl-p-Z367;zvv-vgl-i-Z367
+Z368;zh;andere Verbindung, gleiche Ankunft;Seuzach, Alterszentrum;Gutenswil, Unterdorf;06:55;08:28;08:28;0.0;55.0;55.0;3;3;False;zvv-vgl-p-Z368;zvv-vgl-i-Z368
+Z369;zh;gleich;Wettswil a.A., Strumbergächer;Dietikon, Wasserburg;08:15;09:10;09:10;0.0;55.0;55.0;3;3;True;zvv-vgl-p-Z369;zvv-vgl-i-Z369
+Z370;zh;gleich;Kilchberg ZH, Schooren;Pfäffikon ZH, Sulzberg;16:35;17:40;17:40;0.0;65.0;65.0;3;3;True;zvv-vgl-p-Z370;zvv-vgl-i-Z370
+Z371;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Brunnenhof;Dübendorf, Sunnhalde;11:30;12:12;12:12;0.0;33.0;33.0;3;3;True;zvv-vgl-p-Z371;zvv-vgl-i-Z371
+Z372;zh;gleich;Wila, Geissackerstrasse;Dürnten, Lättenmoos;13:00;13:57;13:57;0.0;57.0;57.0;3;3;True;zvv-vgl-p-Z372;zvv-vgl-i-Z372
+Z373;zh;gleiche Fahrten, andere Umsteigewege;Zweidlen, Riverside;Nürensdorf, Zentrum;16:00;18:12;18:12;0.0;74.0;74.0;3;3;True;zvv-vgl-p-Z373;zvv-vgl-i-Z373
+Z374;zh;gleich;Glanzenberg, Bahnhof;Horgen, Waldhof;06:50;08:28;08:28;0.0;74.0;74.0;2;2;True;zvv-vgl-p-Z374;zvv-vgl-i-Z374
+Z375;zh;gleich;Hirzel, Spitzen;Gattikon, Gattikerhöhe;18:30;19:18;19:18;0.0;45.0;45.0;2;2;True;zvv-vgl-p-Z375;zvv-vgl-i-Z375
+Z376;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Orionstrasse;Gutenswil, Unterdorf;16:05;16:48;16:48;0.0;39.0;39.0;3;3;True;zvv-vgl-p-Z376;zvv-vgl-i-Z376
+Z377;zh;gleich;Winkel, Oberrüti;Illnau, Wingert;12:45;13:52;13:52;0.0;56.0;56.0;2;2;True;zvv-vgl-p-Z377;zvv-vgl-i-Z377
+Z378;zh;gleich;Opfikon, Bahnhof;Birchwil bei Nürensdorf;17:55;18:29;18:29;0.0;32.0;32.0;1;1;True;zvv-vgl-p-Z378;zvv-vgl-i-Z378
+Z379;zh;andere Verbindung, gleiche Ankunft;Baar, Bahnhof;Zürich, Kinkelstrasse;15:15;16:16;16:16;0.0;57.0;57.0;3;3;False;zvv-vgl-p-Z379;zvv-vgl-i-Z379
+Z380;zh;gleich;Zürich, Seilbahn Rigiblick;Wolfhausen, Hüebli;10:30;11:32;11:32;0.0;56.0;56.0;2;2;True;zvv-vgl-p-Z380;zvv-vgl-i-Z380
+Z381;zh;gleiche Fahrten, andere Umsteigewege;Bassersdorf, Bächli;Elsau, Dorf;13:20;14:31;14:31;0.0;59.0;59.0;3;3;True;zvv-vgl-p-Z381;zvv-vgl-i-Z381
+Z382;zh;gleich;Bergdietikon, Bernold;Höri, Oberhöri;09:20;11:10;11:10;0.0;87.0;87.0;3;3;True;zvv-vgl-p-Z382;zvv-vgl-i-Z382
+Z383;zh;gleich;Spreitenbach, Shoppi Tivoli;Oberwil-Lieli, Englisächer;17:40;18:26;18:26;0.0;40.0;40.0;2;2;True;zvv-vgl-p-Z383;zvv-vgl-i-Z383
+Z384;zh;gleich;Wollerau, Felsenrain;Winterthur, Hohlandweg;15:15;17:01;17:01;0.0;96.0;96.0;3;3;True;zvv-vgl-p-Z384;zvv-vgl-i-Z384
+Z385;zh;gleiche Fahrten, andere Umsteigewege;Uitikon, Dorf;Zollikon, Allmend;07:25;08:23;08:23;0.0;58.0;58.0;3;3;True;zvv-vgl-p-Z385;zvv-vgl-i-Z385
+Z386;zh;andere Verbindung, gleiche Ankunft;Dübendorf, Unterdorf;Fahrweid, Au;14:25;15:24;15:24;0.0;53.0;53.0;3;3;False;zvv-vgl-p-Z386;zvv-vgl-i-Z386
+Z387;zh;andere Verbindung, gleiche Ankunft;Dübendorf, Hoffnung;Stallikon, Aegerten;15:10;16:13;16:13;0.0;54.0;54.0;3;3;False;zvv-vgl-p-Z387;zvv-vgl-i-Z387
+Z388;zh;gleich;Rüschlikon, Moosstrasse;Rapperswil SG, Sportanl. Lido;13:45;15:03;15:03;0.0;54.0;54.0;2;2;True;zvv-vgl-p-Z388;zvv-vgl-i-Z388
+Z389;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Schiffbau;Dübendorf, Breitibach;16:30;16:57;16:57;0.0;27.0;27.0;2;2;True;zvv-vgl-p-Z389;zvv-vgl-i-Z389
+Z390;zh;gleich;Wädenswil, Bahnhof;Uetikon am See, Talstrasse;18:30;19:39;19:39;0.0;39.0;39.0;2;2;True;zvv-vgl-p-Z390;zvv-vgl-i-Z390
+Z391;zh;gleich;Wagen, Alte Post;Dübendorf, Stadthaus;07:10;08:27;08:27;0.0;75.0;75.0;3;3;True;zvv-vgl-p-Z391;zvv-vgl-i-Z391
+Z392;zh;gleich;Zürich, Bad Allenmoos;Sarmenstorf, Altersheim;18:05;19:31;19:31;0.0;72.0;72.0;2;2;True;zvv-vgl-p-Z392;zvv-vgl-i-Z392
+Z393;zh;gleich;Eglisau, Städtli;Oberlunkhofen, Oberdorf;10:20;12:13;12:13;0.0;95.0;95.0;3;3;True;zvv-vgl-p-Z393;zvv-vgl-i-Z393
+Z394;zh;gleiche Fahrten, andere Umsteigewege;Thalwil, Alterszentrum;Fällanden, Industrie;07:55;09:02;09:02;0.0;58.0;58.0;3;3;True;zvv-vgl-p-Z394;zvv-vgl-i-Z394
+Z395;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Bristenstrasse;Zürich, Nürenbergstrasse;08:05;08:24;08:24;0.0;19.0;19.0;2;2;True;zvv-vgl-p-Z395;zvv-vgl-i-Z395
+Z396;zh;gleich;Dietikon, Heimstrasse;Niederglatt ZH, Seeblerstrasse;13:15;14:18;14:18;0.0;50.0;50.0;3;3;True;zvv-vgl-p-Z396;zvv-vgl-i-Z396
+Z397;zh;gleich;Zürich, Waffenplatz-/Bederstr.;Glattfelden, Bahnhof;13:15;14:08;14:08;0.0;53.0;53.0;1;1;True;zvv-vgl-p-Z397;zvv-vgl-i-Z397
+Z398;zh;gleich;Ebmatingen, Leeacherstrasse;Wetzikon ZH, Haldenstrasse;18:15;19:26;19:26;0.0;58.0;58.0;2;2;True;zvv-vgl-p-Z398;zvv-vgl-i-Z398
+Z399;zh;gleich;Zürich, Berufswahlschule;Schönenberg ZH, Zweierhof;18:00;19:24;19:24;0.0;72.0;72.0;3;3;True;zvv-vgl-p-Z399;zvv-vgl-i-Z399
+Z400;zh;andere Verbindung, gleiche Ankunft;Zürich, Sihlstrasse;Urdorf, Oberurdorf;18:55;19:38;19:38;0.0;38.0;38.0;2;2;False;zvv-vgl-p-Z400;zvv-vgl-i-Z400
+Z401;zh;gleich;Embrach, Dreispitz;Illnau, Dorfplatz;11:15;12:29;12:29;0.0;57.0;57.0;2;2;True;zvv-vgl-p-Z401;zvv-vgl-i-Z401
+Z402;zh;andere Verbindung, gleiche Ankunft;Oberwil bei Nürensdorf;Wildensbuch, Dorf;10:25;11:34;11:34;0.0;63.0;63.0;3;2;False;zvv-vgl-p-Z402;zvv-vgl-i-Z402
+Z403;zh;gleiche Fahrten, andere Umsteigewege;Wilen bei Wollerau, Schlyffi;Winterthur, Schöntal;10:25;12:01;12:01;0.0;92.0;92.0;2;2;True;zvv-vgl-p-Z403;zvv-vgl-i-Z403
+Z404;zh;andere Verbindung, gleiche Ankunft;Otelfingen, Landstrasse;Mönchaltorf (See);17:35;19:21;19:21;0.0;85.0;85.0;2;2;False;zvv-vgl-p-Z404;zvv-vgl-i-Z404
+Z405;zh;andere Verbindung, gleiche Ankunft;Bubikon, Bahnhof;Wohlen AG, Bünzstrasse;06:35;08:34;08:34;0.0;102.0;102.0;2;2;False;zvv-vgl-p-Z405;zvv-vgl-i-Z405
+Z406;zh;gleich;Zürich, Drusbergstrasse;Teufen ZH, Oberteufen;10:45;12:26;12:26;0.0;75.0;75.0;3;3;True;zvv-vgl-p-Z406;zvv-vgl-i-Z406
+Z407;zh;andere Verbindung, gleiche Ankunft;Bülach, Cholplatz;Hausen a.A., Türlersee;09:25;11:22;11:22;0.0;77.0;97.0;3;3;False;zvv-vgl-p-Z407;zvv-vgl-i-Z407
+Z408;zh;andere Verbindung, gleiche Ankunft;Uster, Linde;Oberembrach, Dorf;11:00;12:37;12:37;0.0;75.0;75.0;3;3;False;zvv-vgl-p-Z408;zvv-vgl-i-Z408
+Z409;zh;gleich;Jona, Schönau;Wohlen AG, Haldenschulen;11:15;13:21;13:21;0.0;121.0;121.0;4;4;True;zvv-vgl-p-Z409;zvv-vgl-i-Z409
+Z410;zh;gleich;Zürich Flughafen, OPC;Dietlikon, Hofwiesen;09:20;10:12;10:12;0.0;36.0;36.0;3;3;True;zvv-vgl-p-Z410;zvv-vgl-i-Z410
+Z411;zh;gleich;Rüti ZH, Jonamarkt;Zürich, Militär-/Langstrasse;08:40;09:32;09:32;0.0;52.0;52.0;2;2;True;zvv-vgl-p-Z411;zvv-vgl-i-Z411
+Z412;zh;andere Verbindung, gleiche Ankunft;Zürich Wollishofen (See);Wald ZH, Pflegezentrum;16:05;17:34;17:34;0.0;83.0;80.0;4;4;False;zvv-vgl-p-Z412;zvv-vgl-i-Z412
+Z413;zh;andere Verbindung, gleiche Ankunft;Zürich, Röslistrasse;Schlieren, Spital Limmattal;07:05;07:48;07:48;0.0;36.0;36.0;3;3;False;zvv-vgl-p-Z413;zvv-vgl-i-Z413
+Z414;zh;gleich;Rapperswil SG, Oberseeplatz;Urdorf, Urdorf-Nord;17:05;18:32;18:32;0.0;76.0;76.0;3;3;True;zvv-vgl-p-Z414;zvv-vgl-i-Z414
+Z415;zh;gleich;Zürich, Langmauerstrasse;Flaach, Ziegelhütte;08:25;09:36;09:36;0.0;68.0;68.0;2;2;True;zvv-vgl-p-Z415;zvv-vgl-i-Z415
+Z416;zh;gleiche Fahrten, andere Umsteigewege;Schlatt b. D'hofen, Post;Russikon, Wilhof;07:00;08:41;08:41;0.0;86.0;86.0;4;4;True;zvv-vgl-p-Z416;zvv-vgl-i-Z416
+Z417;zh;gleiche Fahrten, andere Umsteigewege;Neftenbach, Alte Post;Uster, Jungholz;14:35;16:08;16:08;0.0;70.0;70.0;3;3;True;zvv-vgl-p-Z417;zvv-vgl-i-Z417
+Z418;zh;gleiche Fahrten, andere Umsteigewege;Uster, Krämeracker;Pfäffikon ZH, Wallikon;12:00;12:44;12:44;0.0;37.0;37.0;2;2;True;zvv-vgl-p-Z418;zvv-vgl-i-Z418
+Z419;zh;andere Verbindung, gleiche Ankunft;Lachen SZ (See);Winterthur, Depot;13:15;15:03;15:03;0.0;87.0;87.0;2;2;False;zvv-vgl-p-Z419;zvv-vgl-i-Z419
+Z420;zh;gleich;Oberhasli, Industrie;Zürich Flughafen, Rega;16:55;17:50;17:50;0.0;48.0;48.0;3;3;True;zvv-vgl-p-Z420;zvv-vgl-i-Z420
+Z421;zh;gleich;Ringlikon, Dorf;Pfungen, Wani;14:15;15:51;15:51;0.0;78.0;78.0;4;4;True;zvv-vgl-p-Z421;zvv-vgl-i-Z421
+Z422;zh;INT später;Au ZH, Appital;Rüti ZH, Bandwies;15:50;16:47;16:48;1.0;55.0;56.0;2;1;False;zvv-vgl-p-Z422;zvv-vgl-i-Z422
+Z423;zh;andere Verbindung, gleiche Ankunft;Uster, Brandschenke;Regensdorf, Gemeindehaus;14:45;15:54;15:54;0.0;60.0;60.0;3;3;False;zvv-vgl-p-Z423;zvv-vgl-i-Z423
+Z424;zh;gleich;Erlenbach ZH, Allmend;Berikon, Kesslernmatt;14:00;15:53;15:53;0.0;104.0;104.0;4;4;True;zvv-vgl-p-Z424;zvv-vgl-i-Z424
+Z425;zh;gleich;Dübendorf, Flugplatz;Dielsdorf, Altmoos;18:20;19:12;19:12;0.0;44.0;44.0;3;3;True;zvv-vgl-p-Z425;zvv-vgl-i-Z425
+Z426;zh;gleiche Fahrten, andere Umsteigewege;Islikon, Bahnhof;Hinwil, Friedhof;10:20;12:04;12:04;0.0;94.0;94.0;3;3;True;zvv-vgl-p-Z426;zvv-vgl-i-Z426
+Z427;zh;gleich;Turbenthal, Oberhofen;Dietikon, Moosmatt;18:10;19:41;19:41;0.0;88.0;88.0;3;3;True;zvv-vgl-p-Z427;zvv-vgl-i-Z427
+Z428;zh;andere Verbindung, gleiche Ankunft;Wald ZH, Ober-Feld;Zürich, Vogelsangstrasse;16:30;17:54;17:54;0.0;81.0;81.0;5;4;False;zvv-vgl-p-Z428;zvv-vgl-i-Z428
+Z429;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Singlistrasse;Steinmaur, Bahnhof;17:00;17:47;17:47;0.0;44.0;44.0;3;3;True;zvv-vgl-p-Z429;zvv-vgl-i-Z429
+Z430;zh;gleiche Fahrten, andere Umsteigewege;Ebmatingen, Leeacherstrasse;Winterthur, Stadthaus;16:20;17:16;17:16;0.0;48.0;48.0;3;3;True;zvv-vgl-p-Z430;zvv-vgl-i-Z430
+Z431;zh;gleich;Zürich, Neumarkt;Baar, Waldmannhalle;12:55;13:54;13:54;0.0;57.0;57.0;2;2;True;zvv-vgl-p-Z431;zvv-vgl-i-Z431
+Z432;zh;gleich;Rüti ZH, Löwen;Kloten, Balsberg Hardacher;07:35;08:43;08:43;0.0;62.0;62.0;3;3;True;zvv-vgl-p-Z432;zvv-vgl-i-Z432
+Z433;zh;gleich;Adliswil, Tiefacker;Zürich, Riedbach;07:25;08:07;08:07;0.0;40.0;40.0;2;2;True;zvv-vgl-p-Z433;zvv-vgl-i-Z433
+Z434;zh;gleich;Dübendorf, Lindenbühl;Volketswil, Zimikon;07:00;07:37;07:37;0.0;29.0;29.0;2;2;True;zvv-vgl-p-Z434;zvv-vgl-i-Z434
+Z435;zh;gleich;Bassersdorf, Bahnhof;Zürich, Laubiweg;10:15;10:44;10:44;0.0;27.0;27.0;1;1;True;zvv-vgl-p-Z435;zvv-vgl-i-Z435
+Z436;zh;andere Verbindung, gleiche Ankunft;Erlenbach ZH, Rankstrasse;Zufikon, Heinrüti;07:45;09:03;09:03;0.0;74.0;74.0;3;3;False;zvv-vgl-p-Z436;zvv-vgl-i-Z436
+Z437;zh;gleich;Zürich, Laubiweg;Dietikon, Staffelackerstrasse;10:50;11:33;11:33;0.0;39.0;39.0;3;3;True;zvv-vgl-p-Z437;zvv-vgl-i-Z437
+Z438;zh;gleich;Niederweningen, Bahnhof;Rapperswil SG, Sportanl. Lido;16:20;17:53;17:53;0.0;81.0;81.0;1;1;True;zvv-vgl-p-Z438;zvv-vgl-i-Z438
+Z439;zh;gleich;Horgen, Glärnischhof;Zürich, Hölderlinsteig;17:45;18:47;18:47;0.0;58.0;58.0;3;3;True;zvv-vgl-p-Z439;zvv-vgl-i-Z439
+Z440;zh;gleich;Dübendorf, Schossacher;Horgen, Scheller;17:45;19:03;19:03;0.0;68.0;68.0;2;2;True;zvv-vgl-p-Z440;zvv-vgl-i-Z440
+Z441;zh;andere Verbindung, gleiche Ankunft;Embrach, Post;Zürich, Hofstrasse;08:55;09:57;09:57;0.0;54.0;54.0;2;2;False;zvv-vgl-p-Z441;zvv-vgl-i-Z441
+Z442;zh;gleich;Unterengstringen, Sennenbüel;Zürich, Central Polybahn;06:50;07:26;07:26;0.0;33.0;33.0;2;2;True;zvv-vgl-p-Z442;zvv-vgl-i-Z442
+Z443;zh;gleiche Fahrten, andere Umsteigewege;Glattpark, Chavez-Allee;Stäfa, Lindenbänkli;13:00;14:19;14:19;0.0;62.0;62.0;2;2;True;zvv-vgl-p-Z443;zvv-vgl-i-Z443
+Z444;zh;gleich;Horgen, Schnegg;Rickenbach-Attikon, Bahnhof;16:05;17:27;17:27;0.0;82.0;82.0;3;3;True;zvv-vgl-p-Z444;zvv-vgl-i-Z444
+Z445;zh;gleich;Pfäffikon SZ, Seedamm-Center;Zürich, Saatlenstrasse;12:05;13:08;13:08;0.0;60.0;60.0;3;3;True;zvv-vgl-p-Z445;zvv-vgl-i-Z445
+Z446;zh;gleich;Lufingen, Dorf;Oberrohrdorf, Brüggliacher;07:40;09:10;09:10;0.0;73.0;73.0;3;3;True;zvv-vgl-p-Z446;zvv-vgl-i-Z446
+Z447;zh;gleich;Urdorf, Feldegg;Elgg, Torweiher;16:40;18:09;18:09;0.0;79.0;79.0;3;3;True;zvv-vgl-p-Z447;zvv-vgl-i-Z447
+Z448;zh;gleich;Wädenswil, Tiefenhof;Uster, Weidli;16:15;17:52;17:52;0.0;66.0;66.0;3;3;True;zvv-vgl-p-Z448;zvv-vgl-i-Z448
+Z449;zh;gleich;Kloten, Hohrainli;Horgen, Altes Gemeindehaus;08:20;09:22;09:22;0.0;58.0;58.0;2;2;True;zvv-vgl-p-Z449;zvv-vgl-i-Z449
+Z450;zh;gleiche Fahrten, andere Umsteigewege;Bellikon, Rehaklinik;Oberwil-Lieli, Lieli Dorf;17:15;17:40;17:40;0.0;22.0;22.0;1;1;True;zvv-vgl-p-Z450;zvv-vgl-i-Z450
+Z451;zh;gleich;Dietikon, Rapidplatz;Winterberg ZH, Dorf;18:55;19:56;19:56;0.0;58.0;58.0;2;2;True;zvv-vgl-p-Z451;zvv-vgl-i-Z451
+Z452;zh;INT später;Lufingen, Unterdorf;Uster (See);13:25;14:57;14:58;1.0;76.0;77.0;3;3;False;zvv-vgl-p-Z452;zvv-vgl-i-Z452
+Z453;zh;andere Verbindung, gleiche Ankunft;Dällikon, Seitenacker;Uster, Krämeracker;15:05;16:35;16:35;0.0;67.0;67.0;3;3;False;zvv-vgl-p-Z453;zvv-vgl-i-Z453
+Z454;zh;gleich;Goldingen, Löffel;Jona, Buech Industrie;18:50;20:11;20:11;0.0;62.0;62.0;2;2;True;zvv-vgl-p-Z454;zvv-vgl-i-Z454
+Z455;zh;gleich;Rüti ZH, Würzhalde;Humlikon, Dorfplatz;08:10;10:03;10:03;0.0;84.0;84.0;4;4;True;zvv-vgl-p-Z455;zvv-vgl-i-Z455
+Z456;zh;gleiche Fahrten, andere Umsteigewege;Elsau, Dorf;Zürich, Friedhof Sihlfeld;15:50;16:56;16:56;0.0;60.0;60.0;2;2;True;zvv-vgl-p-Z456;zvv-vgl-i-Z456
+Z457;zh;gleich;Rorbas, Dorfplatz;Schöfflisdorf, Gemeindehaus;07:20;08:26;08:26;0.0;51.0;51.0;3;3;True;zvv-vgl-p-Z457;zvv-vgl-i-Z457
+Z458;zh;gleiche Fahrten, andere Umsteigewege;Wollerau, Weingarten/Bellevue;Schönenberg ZH, Dorfhuus;14:30;15:25;15:25;0.0;50.0;50.0;2;2;True;zvv-vgl-p-Z458;zvv-vgl-i-Z458
+Z459;zh;gleich;Hilfikon, Sandbüel;Zürich, Altenhofstrasse;15:40;17:11;17:11;0.0;70.0;70.0;4;4;True;zvv-vgl-p-Z459;zvv-vgl-i-Z459
+Z460;zh;gleich;Zürich, Titlisstrasse;Regensberg, Dorf;18:45;19:58;19:58;0.0;64.0;64.0;2;2;True;zvv-vgl-p-Z460;zvv-vgl-i-Z460
+Z461;zh;gleich;Wald ZH, Dieterswil;Zürich, Maienweg;14:00;16:03;16:03;0.0;95.0;95.0;4;4;True;zvv-vgl-p-Z461;zvv-vgl-i-Z461
+Z462;zh;gleich;Uster, Niederuster;Schwerzenbach ZH, Dorf;07:10;07:53;07:53;0.0;30.0;30.0;2;2;True;zvv-vgl-p-Z462;zvv-vgl-i-Z462
+Z463;zh;gleich;Mettmenstetten, Zentrum;Zürich, Bahnhof Selnau;16:35;17:30;17:30;0.0;51.0;51.0;2;2;True;zvv-vgl-p-Z463;zvv-vgl-i-Z463
+Z464;zh;gleich;Au ZH, Naglikonerweg;Zürich, Frymannstrasse;17:40;18:32;18:32;0.0;46.0;46.0;2;2;True;zvv-vgl-p-Z464;zvv-vgl-i-Z464
+Z465;zh;gleich;Wohlen AG, Bünzstrasse;Winterthur, Gotzenwil;09:05;11:08;11:08;0.0;94.0;94.0;4;4;True;zvv-vgl-p-Z465;zvv-vgl-i-Z465
+Z466;zh;gleich;Oberwil-Lieli, Dreispitz;Feuerthalen, Lindenbuck;17:30;19:31;19:31;0.0;103.0;103.0;4;4;True;zvv-vgl-p-Z466;zvv-vgl-i-Z466
+Z467;zh;andere Verbindung, gleiche Ankunft;Maur, Platten;Dübendorf, Sunnhalde;18:05;19:04;19:04;0.0;37.0;37.0;3;3;False;zvv-vgl-p-Z467;zvv-vgl-i-Z467
+Z468;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Rehalp;Winterthur, Obertor;08:25;09:18;09:18;0.0;45.0;45.0;2;2;True;zvv-vgl-p-Z468;zvv-vgl-i-Z468
+Z469;zh;gleich;Buchs-Dällikon, Bahnhof;Gattikon, Gattikerhöhe;07:55;09:09;09:09;0.0;63.0;63.0;2;2;True;zvv-vgl-p-Z469;zvv-vgl-i-Z469
+Z470;zh;gleich;Esslingen, Loogarten;Wohlen AG, Migros;06:55;08:47;08:47;0.0;94.0;94.0;4;4;True;zvv-vgl-p-Z470;zvv-vgl-i-Z470
+Z471;zh;gleich;Uerikon, Töbeli;Schalchen, altes Schulhaus;17:50;19:52;19:52;0.0;78.0;78.0;4;4;True;zvv-vgl-p-Z471;zvv-vgl-i-Z471
+Z472;zh;gleich;Winterthur, Post Seen;Höri, Oberhöri;16:50;17:56;17:56;0.0;61.0;61.0;3;3;True;zvv-vgl-p-Z472;zvv-vgl-i-Z472
+Z473;zh;gleiche Fahrten, andere Umsteigewege;Regensberg, Höfli;Henggart, Bahnhof;11:35;13:16;13:16;0.0;73.0;73.0;4;4;True;zvv-vgl-p-Z473;zvv-vgl-i-Z473
+Z474;zh;andere Verbindung, gleiche Ankunft;Rorbas, Aubrücke;Zürich, Dreiwiesen;16:05;17:26;17:26;0.0;67.0;67.0;2;2;False;zvv-vgl-p-Z474;zvv-vgl-i-Z474
+Z475;zh;gleich;Hofstetten ZH, Dorf;Kilchberg ZH, Hornhaldenstr.;16:25;18:02;18:02;0.0;74.0;74.0;5;5;True;zvv-vgl-p-Z475;zvv-vgl-i-Z475
+Z476;zh;gleich;Horgen, Bergli;Dübendorf, Neugut Süd;18:35;19:38;19:38;0.0;59.0;59.0;4;4;True;zvv-vgl-p-Z476;zvv-vgl-i-Z476
+Z477;zh;gleiche Fahrten, andere Umsteigewege;Ottenbach, Geeren;Mettmenstetten, Rennweg;09:45;10:15;10:15;0.0;19.0;19.0;1;1;True;zvv-vgl-p-Z477;zvv-vgl-i-Z477
+Z478;zh;gleich;Zürich, Spyriplatz;Wollerau, Obermühle;09:10;10:27;10:27;0.0;57.0;57.0;3;3;True;zvv-vgl-p-Z478;zvv-vgl-i-Z478
+Z479;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Rigiblick;Zollikon, Beugi;14:45;15:30;15:30;0.0;36.0;36.0;2;2;True;zvv-vgl-p-Z479;zvv-vgl-i-Z479
+Z480;zh;andere Verbindung, gleiche Ankunft;Weiach, Gemeindehaus;Kilchberg ZH, Hornhaldenstr.;12:55;14:40;14:40;0.0;83.0;83.0;3;3;False;zvv-vgl-p-Z480;zvv-vgl-i-Z480
+Z481;zh;gleich;Buch am Irchel, Desibach;Zürich, Stauffacher;11:35;12:53;12:53;0.0;54.0;54.0;3;3;True;zvv-vgl-p-Z481;zvv-vgl-i-Z481
+Z482;zh;gleiche Fahrten, andere Umsteigewege;Spreitenbach, Geeracher;Zürich, Langmauerstrasse;11:05;12:00;12:00;0.0;52.0;52.0;4;4;True;zvv-vgl-p-Z482;zvv-vgl-i-Z482
+Z483;zh;gleich;Fällanden, Eggler;Zürich, Schönauring;11:30;12:09;12:09;0.0;39.0;39.0;3;3;True;zvv-vgl-p-Z483;zvv-vgl-i-Z483
+Z484;zh;gleich;Lindau, Rigacher;Richterswil, Chrummbächli;11:00;12:25;12:25;0.0;80.0;80.0;2;2;True;zvv-vgl-p-Z484;zvv-vgl-i-Z484
+Z485;zh;andere Verbindung, gleiche Ankunft;Adliswil, Schulhaus Kopfholz;Zürich, Seidelhof;16:05;16:54;16:54;0.0;46.0;46.0;3;3;False;zvv-vgl-p-Z485;zvv-vgl-i-Z485
+Z486;zh;gleich;Rüti ZH, Steinstrasse;Thalwil, Mettli;10:25;11:46;11:46;0.0;70.0;70.0;2;2;True;zvv-vgl-p-Z486;zvv-vgl-i-Z486
+Z487;zh;gleich;Sternenberg, Höchstock;Oberglatt ZH, Mösli Hofstetten;10:25;12:34;12:34;0.0;100.0;100.0;4;4;True;zvv-vgl-p-Z487;zvv-vgl-i-Z487
+Z488;zh;gleiche Fahrten, andere Umsteigewege;Horgen, Zentrum Tödi;Geroldswil, Welbrig;12:05;13:27;13:27;0.0;73.0;73.0;4;4;True;zvv-vgl-p-Z488;zvv-vgl-i-Z488
+Z489;zh;gleich;Niederhasli, Bahnhof;Dübendorf, Schwimmbad;12:50;13:59;13:59;0.0;46.0;46.0;2;2;True;zvv-vgl-p-Z489;zvv-vgl-i-Z489
+Z490;zh;gleich;Küsnacht ZH, Oberwacht;Zürich, Eschergutweg;12:15;13:02;13:02;0.0;41.0;41.0;2;2;True;zvv-vgl-p-Z490;zvv-vgl-i-Z490
+Z491;zh;gleich;Volketswil, Zentrum;Kollbrunn, Bahnhof;12:15;13:29;13:29;0.0;56.0;56.0;3;3;True;zvv-vgl-p-Z491;zvv-vgl-i-Z491
+Z492;zh;gleich;Unterlunkhofen, Breitenäcker;Zürich, Kantonsschule;18:20;19:37;19:37;0.0;60.0;60.0;2;2;True;zvv-vgl-p-Z492;zvv-vgl-i-Z492
+Z493;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Fröhlichstrasse;Zürich, Schulhaus Buchlern;10:00;10:38;10:38;0.0;35.0;35.0;2;2;True;zvv-vgl-p-Z493;zvv-vgl-i-Z493
+Z494;zh;INT früher;Wädenswil, Coop;Winterthur, Sulzer;10:10;11:27;11:24;-3.0;68.0;73.0;3;2;False;zvv-vgl-p-Z494;zvv-vgl-i-Z494
+Z495;zh;andere Verbindung, gleiche Ankunft;Buch am Irchel, Desibach;Freienbach, Obstgarten;15:10;17:54;17:54;0.0;115.0;115.0;3;3;False;zvv-vgl-p-Z495;zvv-vgl-i-Z495
+Z496;zh;INT früher;Wettswil a.A., Dettenbühl;Oberlunkhofen, Haldenmatten;08:55;10:42;10:15;-27.0;96.0;69.0;2;4;False;zvv-vgl-p-Z496;zvv-vgl-i-Z496
+Z497;zh;gleich;Kempten, Bahnhof;Zürich, Wonnebergstrasse;17:55;18:57;18:57;0.0;51.0;51.0;3;3;True;zvv-vgl-p-Z497;zvv-vgl-i-Z497
+Z498;zh;gleich;Bertschikon bei Attikon;Zürich, Tierspital;10:50;12:16;12:16;0.0;55.0;55.0;3;3;True;zvv-vgl-p-Z498;zvv-vgl-i-Z498
+Z499;zh;gleich;Wädenswil, Meierhof-Rain;Zürich, Aubrücke;15:00;16:10;16:10;0.0;53.0;53.0;3;3;True;zvv-vgl-p-Z499;zvv-vgl-i-Z499
+Z500;zh;gleich;Regensdorf, Feldblumenstrasse;Horgen, Plattenhof;10:10;11:34;11:34;0.0;76.0;76.0;3;3;True;zvv-vgl-p-Z500;zvv-vgl-i-Z500
+Z501;zh;andere Verbindung, gleiche Ankunft;Dietikon, Hätschen;Wermatswil, Ledi;09:00;10:08;10:08;0.0;65.0;65.0;3;3;False;zvv-vgl-p-Z501;zvv-vgl-i-Z501
+Z502;zh;gleich;Horgen, Waldhof;Urdorf, Rainweg;06:35;08:20;08:20;0.0;79.0;79.0;3;3;True;zvv-vgl-p-Z502;zvv-vgl-i-Z502
+Z503;zh;gleiche Fahrten, andere Umsteigewege;Winterthur, Rosenau;Bauma, Hörnen;07:40;09:05;09:05;0.0;74.0;74.0;1;1;True;zvv-vgl-p-Z503;zvv-vgl-i-Z503
+Z504;zh;andere Verbindung, gleiche Ankunft;Itschnach, Rebweg;Waldegg, Birmensdorferstrasse;16:15;17:19;17:19;0.0;54.0;54.0;2;2;False;zvv-vgl-p-Z504;zvv-vgl-i-Z504
+Z505;zh;gleich;Kilchberg ZH, Lindt & Sprüngli;Hochfelden, Grabenstrasse;07:15;08:43;08:43;0.0;82.0;82.0;4;4;True;zvv-vgl-p-Z505;zvv-vgl-i-Z505
+Z506;zh;andere Verbindung, gleiche Ankunft;Meilen, Plätzli;Bellikon, Abz. Hausen;12:05;13:40;13:40;0.0;76.0;76.0;4;4;False;zvv-vgl-p-Z506;zvv-vgl-i-Z506
+Z507;zh;gleich;Zürich, Neuaffoltern;Wädenswil, Mühlebach;09:20;10:19;10:19;0.0;50.0;50.0;2;2;True;zvv-vgl-p-Z507;zvv-vgl-i-Z507
+Z508;zh;gleich;Brüttisellen, Gemeindehaus;Maur, Dorf;11:20;12:18;12:18;0.0;42.0;42.0;2;2;True;zvv-vgl-p-Z508;zvv-vgl-i-Z508
+Z509;zh;gleich;Thalwil, Feldstrasse;Altendorf Seestatt;16:00;17:05;17:05;0.0;53.0;53.0;2;2;True;zvv-vgl-p-Z509;zvv-vgl-i-Z509
+Z510;zh;gleiche Fahrten, andere Umsteigewege;Ehrendingen, Tiefenwaag;Wiesendangen, Ländli;16:05;17:59;17:59;0.0;94.0;94.0;3;3;True;zvv-vgl-p-Z510;zvv-vgl-i-Z510
+Z511;zh;gleich;Wädenswil, Gulmenmatt;Erlenbach ZH, Schulhaus;17:25;19:06;19:06;0.0;77.0;77.0;3;3;True;zvv-vgl-p-Z511;zvv-vgl-i-Z511
+Z512;zh;gleich;Zürich, Kunsthaus;Buchs ZH, Post;13:40;14:30;14:30;0.0;43.0;43.0;1;1;True;zvv-vgl-p-Z512;zvv-vgl-i-Z512
+Z513;zh;gleich;Stallikon, Bleiki;Zürich, Schulhaus Altweg;18:45;19:12;19:12;0.0;22.0;22.0;1;1;True;zvv-vgl-p-Z513;zvv-vgl-i-Z513
+Z514;zh;gleich;Pfäffikon ZH, Bussenhausen;Wädenswil, Tobelrain;12:25;14:10;14:10;0.0;83.0;83.0;3;3;True;zvv-vgl-p-Z514;zvv-vgl-i-Z514
+Z515;zh;andere Verbindung, gleiche Ankunft;Breite b. N., Winterthurerstr.;Wettswil a.A., Rehweid;12:50;14:45;14:45;0.0;87.0;87.0;3;3;False;zvv-vgl-p-Z515;zvv-vgl-i-Z515
+Z516;zh;gleich;Niederweningen, Bahnhof;Jonen, Taverne;13:00;14:21;14:21;0.0;79.0;79.0;3;3;True;zvv-vgl-p-Z516;zvv-vgl-i-Z516
+Z517;zh;gleich;Bäch SZ, Schulhaus;Halbinsel Au;16:45;17:41;17:41;0.0;40.0;40.0;1;1;True;zvv-vgl-p-Z517;zvv-vgl-i-Z517
+Z518;zh;gleiche Fahrten, andere Umsteigewege;Schalchen, altes Schulhaus;Riedikon, Dorf;17:00;17:51;17:51;0.0;48.0;48.0;2;2;True;zvv-vgl-p-Z518;zvv-vgl-i-Z518
+Z519;zh;gleich;Regensdorf, Sportanl Wisacher;Turbenthal, Usserdorfweg;11:20;13:18;13:18;0.0;112.0;112.0;2;2;True;zvv-vgl-p-Z519;zvv-vgl-i-Z519
+Z520;zh;gleich;Dübendorf, Sonnenberg;Winterthur, Bahnhof Wülflingen;07:25;08:19;08:19;0.0;53.0;53.0;3;3;True;zvv-vgl-p-Z520;zvv-vgl-i-Z520
+Z521;zh;gleich;Horgen Oberdorf, Bahnhof;Au ZH, Gwad;08:25;09:19;09:19;0.0;30.0;30.0;1;1;True;zvv-vgl-p-Z521;zvv-vgl-i-Z521
+Z522;zh;gleich;Opfikon, Grossacker;Horgen, Schnegg;12:30;14:10;14:10;0.0;73.0;73.0;3;3;True;zvv-vgl-p-Z522;zvv-vgl-i-Z522
+Z523;zh;andere Verbindung, gleiche Ankunft;Wald ZH, Abzweigung Oberholz;Zürich Flughafen, Werft;08:10;10:27;10:27;0.0;81.0;81.0;5;4;False;zvv-vgl-p-Z523;zvv-vgl-i-Z523
+Z524;zh;andere Verbindung, gleiche Ankunft;Lindau, Nürensdorferstrasse;Affoltern a.A., Bahnhof;15:00;16:40;16:40;0.0;76.0;76.0;2;2;False;zvv-vgl-p-Z524;zvv-vgl-i-Z524
+Z525;zh;INT später;Zürich, Schürgistrasse;Zürich, Unteraffoltern;14:45;15:08;15:23;15.0;23.0;29.0;1;1;False;zvv-vgl-p-Z525;zvv-vgl-i-Z525
+Z526;zh;gleich;Rorbas, Bruggi;Bülach, Kantonsschule;15:30;16:41;16:41;0.0;49.0;49.0;2;2;True;zvv-vgl-p-Z526;zvv-vgl-i-Z526
+Z527;zh;gleich;Urdorf, Oberurdorf;Zürich, Juchhof;06:30;06:57;06:57;0.0;27.0;27.0;1;1;True;zvv-vgl-p-Z527;zvv-vgl-i-Z527
+Z528;zh;gleiche Fahrten, andere Umsteigewege;Kindhausen ZH, Bodenacher;Winterthur, Scheidegg;17:30;18:10;18:10;0.0;32.0;32.0;2;2;True;zvv-vgl-p-Z528;zvv-vgl-i-Z528
+Z529;zh;gleich;Greifensee, Tumigerstrasse;Zürich, Triemli;08:15;09:07;09:07;0.0;50.0;50.0;3;3;True;zvv-vgl-p-Z529;zvv-vgl-i-Z529
+Z530;zh;gleiche Fahrten, andere Umsteigewege;Watt, Haldensteig;Schlieren, Zentrum/Bahnhof;11:30;12:26;12:26;0.0;56.0;56.0;3;3;True;zvv-vgl-p-Z530;zvv-vgl-i-Z530
+Z531;zh;andere Verbindung, gleiche Ankunft;Zürich, Klinik Hirslanden;Illnau, Horben;11:55;13:22;13:22;0.0;64.0;64.0;3;3;False;zvv-vgl-p-Z531;zvv-vgl-i-Z531
+Z532;zh;gleich;Zürich, Binz;Oberrieden, Seehalde;14:55;15:32;15:32;0.0;37.0;37.0;2;2;True;zvv-vgl-p-Z532;zvv-vgl-i-Z532
+Z533;zh;andere Verbindung, gleiche Ankunft;Wolfhausen, Neugut;Zürich, Schützenhaus Höngg;15:55;17:15;17:15;0.0;79.0;79.0;3;3;False;zvv-vgl-p-Z533;zvv-vgl-i-Z533
+Z534;zh;gleiche Fahrten, andere Umsteigewege;Muri AG, Kreisel;Bonstetten, Lätten;13:55;14:31;14:31;0.0;35.0;35.0;1;1;True;zvv-vgl-p-Z534;zvv-vgl-i-Z534
+Z535;zh;gleich;Feuerthalen, Kirchstrasse;Bauma, Hörnen;06:30;08:35;08:35;0.0;114.0;114.0;2;2;True;zvv-vgl-p-Z535;zvv-vgl-i-Z535
+Z536;zh;andere Verbindung, gleiche Ankunft;Winterthur, Römertor;Bassersdorf, Rietli;15:10;16:06;16:06;0.0;53.0;53.0;1;1;False;zvv-vgl-p-Z536;zvv-vgl-i-Z536
+Z537;zh;andere Verbindung, gleiche Ankunft;Kloten, Säntisstrasse;Goldingen, Egligen;17:50;19:49;19:49;0.0;92.0;92.0;3;3;False;zvv-vgl-p-Z537;zvv-vgl-i-Z537
+Z538;zh;INT früher;Kloten, Stadthaus;Winterthur, Spital;10:50;11:38;11:36;-2.0;46.0;44.0;2;2;False;zvv-vgl-p-Z538;zvv-vgl-i-Z538
+Z539;zh;gleich;Wädenswil, Tiefenhofweiher;Zürich, Museum für Gestaltung;09:15;10:25;10:25;0.0;38.0;38.0;2;2;True;zvv-vgl-p-Z539;zvv-vgl-i-Z539
+Z540;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Elektrowatt;Benglen, Bodenacher;09:10;09:54;09:54;0.0;32.0;32.0;2;2;True;zvv-vgl-p-Z540;zvv-vgl-i-Z540
+Z541;zh;gleich;Rapperswil SG, Bahnhof Süd;Zürich, Bahnhof Wipkingen;18:50;19:48;19:48;0.0;53.0;53.0;1;1;True;zvv-vgl-p-Z541;zvv-vgl-i-Z541
+Z542;zh;gleich;Horgen, Käpfnach;Uerikon (See);08:55;10:20;10:20;0.0;61.0;61.0;2;2;True;zvv-vgl-p-Z542;zvv-vgl-i-Z542
+Z543;zh;gleich;Zürich, Winzerhalde;Dietikon, Marmori-Weiher;09:05;09:29;09:29;0.0;23.0;23.0;2;2;True;zvv-vgl-p-Z543;zvv-vgl-i-Z543
+Z544;zh;gleich;Urdorf, Niederurdorf;Affoltern a.A., Bahnhof;11:05;11:51;11:51;0.0;36.0;36.0;1;1;True;zvv-vgl-p-Z544;zvv-vgl-i-Z544
+Z545;zh;gleich;Kilchberg ZH, Weinbergstrasse;Wollerau, Studenbühl;07:45;08:54;08:54;0.0;53.0;53.0;2;2;True;zvv-vgl-p-Z545;zvv-vgl-i-Z545
+Z546;zh;andere Verbindung, gleiche Ankunft;Winterthur, Stocken;Samstagern, Fälmis;15:55;17:52;17:52;0.0;101.0;93.0;4;4;False;zvv-vgl-p-Z546;zvv-vgl-i-Z546
+Z547;zh;gleich;Sternenberg, Kirche;Wetzikon ZH, Kastellstrasse;17:20;19:40;19:40;0.0;49.0;49.0;1;1;True;zvv-vgl-p-Z547;zvv-vgl-i-Z547
+Z548;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Hürstholz;Dietikon, Silbern;16:05;17:04;17:04;0.0;44.0;44.0;3;3;True;zvv-vgl-p-Z548;zvv-vgl-i-Z548
+Z549;zh;INT früher;Oetwil am See, Willikon;Winterthur, Schachenweg;11:40;13:17;13:10;-7.0;86.0;79.0;3;3;False;zvv-vgl-p-Z549;zvv-vgl-i-Z549
+Z550;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Brunnenhof;Zürich, Neeserweg;09:55;10:31;10:31;0.0;27.0;27.0;3;3;True;zvv-vgl-p-Z550;zvv-vgl-i-Z550
+Z551;zh;gleich;Ehrikon;Zürich, Schweighof;16:05;17:45;17:45;0.0;69.0;69.0;2;2;True;zvv-vgl-p-Z551;zvv-vgl-i-Z551
+Z552;zh;INT früher;Grafstal, Engelacher;Winterthur, Rosenberg;17:50;18:44;18:36;-8.0;48.0;40.0;2;2;False;zvv-vgl-p-Z552;zvv-vgl-i-Z552
+Z553;zh;gleich;Niederglatt ZH,Altes Schulhaus;Neerach, Post;16:25;17:00;17:00;0.0;8.0;8.0;0;0;True;zvv-vgl-p-Z553;zvv-vgl-i-Z553
+Z554;zh;andere Verbindung, gleiche Ankunft;Bremgarten Isenlauf;Rumlikon, Stuketen;11:55;13:43;13:43;0.0;87.0;87.0;3;3;False;zvv-vgl-p-Z554;zvv-vgl-i-Z554
+Z555;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Luegisland;Stäfa, Binz;08:05;09:19;09:19;0.0;65.0;65.0;3;3;True;zvv-vgl-p-Z555;zvv-vgl-i-Z555
+Z556;zh;gleich;Berikon, Stalden;Schlieren, Gasometerbrücke;08:15;08:57;08:57;0.0;36.0;36.0;3;3;True;zvv-vgl-p-Z556;zvv-vgl-i-Z556
+Z557;zh;INT später;Wald ZH, Abzweigung Oberholz;Stallikon, Bleiki;09:40;11:39;11:48;9.0;93.0;102.0;4;3;False;zvv-vgl-p-Z557;zvv-vgl-i-Z557
+Z558;zh;gleich;Zürich, Bahnhof Stadelhofen;Watt, Schulhaus;16:05;16:56;16:56;0.0;33.0;33.0;1;1;True;zvv-vgl-p-Z558;zvv-vgl-i-Z558
+Z559;zh;andere Verbindung, gleiche Ankunft;Wädenswil, Meierhof-Rain;Uitikon, Schlössli;07:45;09:24;09:24;0.0;67.0;67.0;3;3;False;zvv-vgl-p-Z559;zvv-vgl-i-Z559
+Z560;zh;INT früher;Uster, Sonnenberg;Zürich, Friedhof Sihlfeld;16:05;16:56;16:48;-8.0;50.0;42.0;2;3;False;zvv-vgl-p-Z560;zvv-vgl-i-Z560
+Z561;zh;INT früher;Winterthur, Bolrebenweg;Rüti ZH, Pilgerhof;15:15;17:00;16:48;-12.0;90.0;81.0;5;3;False;zvv-vgl-p-Z561;zvv-vgl-i-Z561
+Z562;zh;INT früher;Kloten, Stadthaus;Zürichhorn (See);16:05;17:02;17:00;-2.0;55.0;53.0;2;2;False;zvv-vgl-p-Z562;zvv-vgl-i-Z562
+Z563;zh;gleich;Hagenbuch ZH, Dorf;Zürich, Letzipark West;07:05;08:28;08:28;0.0;70.0;70.0;2;2;True;zvv-vgl-p-Z563;zvv-vgl-i-Z563
+Z564;zh;andere Verbindung, gleiche Ankunft;Tann, Sonnenberg;Weiningen ZH, Schulhaus;11:05;12:24;12:24;0.0;72.0;72.0;3;3;False;zvv-vgl-p-Z564;zvv-vgl-i-Z564
+Z565;zh;andere Verbindung, gleiche Ankunft;Oetwil an der Limmat, Halde;Saland, Dillhus;09:25;11:51;11:51;0.0;88.0;88.0;3;3;False;zvv-vgl-p-Z565;zvv-vgl-i-Z565
+Z566;zh;gleich;Zell ZH, Dorf;Wettswil a.A., Beerimoos;17:30;19:37;19:37;0.0;118.0;117.0;3;3;True;zvv-vgl-p-Z566;zvv-vgl-i-Z566
+Z567;zh;gleich;Birmensdorf ZH, Ristet;Uster, Hegetsberg;15:50;16:51;16:51;0.0;58.0;58.0;2;2;True;zvv-vgl-p-Z567;zvv-vgl-i-Z567
+Z568;zh;andere Verbindung, gleiche Ankunft;Regensdorf, Chrüzächer;Feuerthalen, Lindenbuck;16:10;18:01;18:01;0.0;90.0;90.0;3;3;False;zvv-vgl-p-Z568;zvv-vgl-i-Z568
+Z569;zh;andere Verbindung, gleiche Ankunft;Zürich, Röntgenstrasse;Dübendorf, Raubbühl;08:20;09:11;09:11;0.0;40.0;40.0;3;3;False;zvv-vgl-p-Z569;zvv-vgl-i-Z569
+Z570;zh;andere Verbindung, gleiche Ankunft;Zürich, Am Suteracher;Horgen, Fähre;09:40;10:47;10:47;0.0;54.0;54.0;2;2;False;zvv-vgl-p-Z570;zvv-vgl-i-Z570
+Z571;zh;andere Verbindung, gleiche Ankunft;Dietlikon, Lettenstrasse;Zürich, Dunkelhölzli;15:30;17:19;17:19;0.0;61.0;61.0;3;3;False;zvv-vgl-p-Z571;zvv-vgl-i-Z571
+Z572;zh;gleich;Schlieren, Mülligen;Oberlunkhofen, Waldegg;12:45;13:42;13:42;0.0;43.0;43.0;2;2;True;zvv-vgl-p-Z572;zvv-vgl-i-Z572
+Z573;zh;gleiche Fahrten, andere Umsteigewege;Seuzach, Mörsburgstrasse;Zürich, Chaletweg;13:00;13:53;13:53;0.0;52.0;52.0;2;2;True;zvv-vgl-p-Z573;zvv-vgl-i-Z573
+Z574;zh;INT früher;Watt, Schulhaus;Hettlingen, Bahnhof;09:25;10:51;10:50;-1.0;79.0;78.0;1;3;False;zvv-vgl-p-Z574;zvv-vgl-i-Z574
+Z575;zh;gleich;Rüti ZH, Ferrach;Horgen, Bahnhof;17:40;18:32;18:32;0.0;52.0;52.0;1;1;True;zvv-vgl-p-Z575;zvv-vgl-i-Z575
+Z576;zh;gleich;Erlenbach ZH, Im Streuli;Bülach, Untere Frohalde;18:40;20:08;20:08;0.0;83.0;83.0;3;3;True;zvv-vgl-p-Z576;zvv-vgl-i-Z576
+Z577;zh;gleich;Tann, Blatt;Rheinau, Psych. Uniklinik;08:10;10:10;10:10;0.0;91.0;91.0;4;4;True;zvv-vgl-p-Z577;zvv-vgl-i-Z577
+Z578;zh;gleiche Fahrten, andere Umsteigewege;Dürnten, Langacher;Wolfhausen, Zentrum;13:50;14:31;14:31;0.0;22.0;22.0;1;1;True;zvv-vgl-p-Z578;zvv-vgl-i-Z578
+Z579;zh;gleich;Zürich, Farbhof;Horgen, Glärnischhof;08:55;10:10;10:10;0.0;54.0;54.0;2;2;True;zvv-vgl-p-Z579;zvv-vgl-i-Z579
+Z580;zh;INT früher;Dübendorf, Branzenäsch;Rüti ZH, Löwen;09:20;10:46;10:41;-5.0;59.0;54.0;3;4;False;zvv-vgl-p-Z580;zvv-vgl-i-Z580
+Z581;zh;gleiche Fahrten, andere Umsteigewege;Hütten, Schulhaus;Unterohringen, Dorf;14:45;16:55;16:55;0.0;120.0;120.0;2;2;True;zvv-vgl-p-Z581;zvv-vgl-i-Z581
+Z582;zh;andere Verbindung, gleiche Ankunft;Zürich, Löwenbräu;Zürich, Käshaldenstrasse;16:10;16:41;16:41;0.0;25.0;29.0;4;3;False;zvv-vgl-p-Z582;zvv-vgl-i-Z582
+Z583;zh;gleich;Samstagern, Fälmis;Bülach, Sonnenhof;15:50;17:23;17:23;0.0;77.0;77.0;4;4;True;zvv-vgl-p-Z583;zvv-vgl-i-Z583
+Z584;zh;andere Verbindung, gleiche Ankunft;Zürich, Tobelhof;Adlikon b. R., Sonnhalde West;15:45;17:00;17:00;0.0;55.0;55.0;3;3;False;zvv-vgl-p-Z584;zvv-vgl-i-Z584
+Z585;zh;gleich;Rothenthurm, Altmatt Bahnhof;Meilen, Zentrum Feldmeilen;09:00;10:50;10:50;0.0;95.0;95.0;4;4;True;zvv-vgl-p-Z585;zvv-vgl-i-Z585
+Z586;zh;andere Verbindung, gleiche Ankunft;Greifensee, Tumigerstrasse;Wollerau, Fürti;18:35;20:00;20:00;0.0;73.0;73.0;4;4;False;zvv-vgl-p-Z586;zvv-vgl-i-Z586
+Z587;zh;gleich;Russikon, Wilhof;Stadel b. N., Stig;17:55;19:54;19:54;0.0;89.0;89.0;3;3;True;zvv-vgl-p-Z587;zvv-vgl-i-Z587
+Z588;zh;gleiche Fahrten, andere Umsteigewege;Winterthur, Talacker;Wädenswil, Töbelibach;13:45;15:14;15:14;0.0;84.0;84.0;3;3;True;zvv-vgl-p-Z588;zvv-vgl-i-Z588
+Z589;zh;gleiche Fahrten, andere Umsteigewege;Seuzach, Forrenbergstrasse;Oberlunkhofen, Oberdorf;18:50;20:23;20:23;0.0;80.0;80.0;3;3;True;zvv-vgl-p-Z589;zvv-vgl-i-Z589
+Z590;zh;gleich;Adliswil, Rifertstrasse;Niederhasli, Hofstetterstrasse;16:45;18:05;18:05;0.0;74.0;74.0;3;3;True;zvv-vgl-p-Z590;zvv-vgl-i-Z590
+Z591;zh;gleich;Zollikerb., Langägerten/Spital;Windlach, Raat;14:45;16:06;16:06;0.0;74.0;74.0;2;2;True;zvv-vgl-p-Z591;zvv-vgl-i-Z591
+Z592;zh;gleich;Pfäffikon SZ, Driesbüel;Urdorf, Oberurdorf;15:20;16:58;16:58;0.0;84.0;84.0;3;3;True;zvv-vgl-p-Z592;zvv-vgl-i-Z592
+Z593;zh;INT später;Uster, Oberlandstrasse;Winterthur, Schachenweg;07:40;08:40;08:55;15.0;59.0;50.0;2;4;False;zvv-vgl-p-Z593;zvv-vgl-i-Z593
+Z594;zh;INT später;Dietlikon, Rebackerweg;Dübendorf, Hoffnung;10:35;11:06;11:14;8.0;24.0;32.0;1;1;False;zvv-vgl-p-Z594;zvv-vgl-i-Z594
+Z595;zh;nur PROD;Benglen, Gerlisbrunnen;Tössegg, Schiffstation;17:45;;;;;;;;;zvv-vgl-p-Z595;zvv-vgl-i-Z595
+Z596;zh;gleiche Fahrten, andere Umsteigewege;Nürensdorf, Chrüzstrass;Hittnau, Oberdorf;16:15;17:39;17:39;0.0;57.0;57.0;3;3;True;zvv-vgl-p-Z596;zvv-vgl-i-Z596
+Z597;zh;andere Verbindung, gleiche Ankunft;Dällikon, Industrie;Weisslingen, Widum;13:55;15:43;15:43;0.0;82.0;82.0;2;2;False;zvv-vgl-p-Z597;zvv-vgl-i-Z597
+Z598;zh;gleich;Glattpark, Wright-Strasse;Winterthur, Klösterli Iberg;08:40;10:16;10:16;0.0;57.0;57.0;3;3;True;zvv-vgl-p-Z598;zvv-vgl-i-Z598
+Z599;zh;andere Verbindung, gleiche Ankunft;Zürichhorn (See);Uetikon am See, Brandrain;15:30;16:42;16:42;0.0;46.0;45.0;2;1;False;zvv-vgl-p-Z599;zvv-vgl-i-Z599
+Z600;zh;gleich;Winterthur, Bhf Oberwinterthur;Wollerau, Erlenmoos;17:00;18:32;18:32;0.0;86.0;86.0;2;2;True;zvv-vgl-p-Z600;zvv-vgl-i-Z600
+Z601;zh;gleich;Fehraltorf, Schrännenbrunnen;Herrliberg, Schulhaus;12:00;13:57;13:57;0.0;68.0;68.0;3;3;True;zvv-vgl-p-Z601;zvv-vgl-i-Z601
+Z602;zh;gleich;Neuthal bei Bäretswil;Esslingen, Bahnhof;06:30;07:42;07:42;0.0;54.0;54.0;2;2;True;zvv-vgl-p-Z602;zvv-vgl-i-Z602
+Z603;zh;gleich;Uster, Im Hölzli;Sternenberg, Gfell;10:55;12:40;12:40;0.0;77.0;77.0;3;3;True;zvv-vgl-p-Z603;zvv-vgl-i-Z603
+Z604;zh;andere Verbindung, gleiche Ankunft;Illnau, Weisslingerstrasse;Dietikon, Niderfeld;17:35;18:52;18:52;0.0;56.0;56.0;3;3;False;zvv-vgl-p-Z604;zvv-vgl-i-Z604
+Z605;zh;gleich;Zürich, Riedgraben;Zürich, Uetlihof;13:50;14:24;14:24;0.0;34.0;34.0;2;2;True;zvv-vgl-p-Z605;zvv-vgl-i-Z605
+Z606;zh;gleich;Waldegg, Katholische Kirche;Uster, Gschwader;08:50;10:03;10:03;0.0;56.0;56.0;2;2;True;zvv-vgl-p-Z606;zvv-vgl-i-Z606
+Z607;zh;gleich;Bassersdorf, Gemeindehaus;Dussnang, Tannegg;07:30;09:55;09:55;0.0;86.0;86.0;3;3;True;zvv-vgl-p-Z607;zvv-vgl-i-Z607
+Z608;zh;gleich;Zürich, Förrlibuckstrasse;Niederhasli, Nassenwil;18:05;18:57;18:57;0.0;41.0;41.0;2;2;True;zvv-vgl-p-Z608;zvv-vgl-i-Z608
+Z609;zh;gleich;Zürich, Hardturm;Benglen, Langwis;18:50;19:38;19:38;0.0;44.0;44.0;2;2;True;zvv-vgl-p-Z609;zvv-vgl-i-Z609
+Z610;zh;gleich;Schindellegi, Kirche;Stammheim, Bahnhof;09:30;12:15;12:15;0.0;146.0;146.0;3;3;True;zvv-vgl-p-Z610;zvv-vgl-i-Z610
+Z611;zh;andere Verbindung, gleiche Ankunft;Dietikon, Lätten;Berikon, Kesslernmatt;11:00;11:53;11:53;0.0;37.0;37.0;3;3;False;zvv-vgl-p-Z611;zvv-vgl-i-Z611
+Z612;zh;andere Verbindung, gleiche Ankunft;Männedorf, Allmendhof;Jona, Buech Industrie;17:30;18:43;18:43;0.0;56.0;56.0;2;2;False;zvv-vgl-p-Z612;zvv-vgl-i-Z612
+Z613;zh;gleich;Rifferswil, Hausmatte;Zürich, Hönggerberg;13:15;14:33;14:33;0.0;58.0;58.0;2;2;True;zvv-vgl-p-Z613;zvv-vgl-i-Z613
+Z614;zh;gleich;Zürich, Hardplatz;Affoltern a.A., Lindenmoos;18:35;19:11;19:11;0.0;36.0;36.0;2;2;True;zvv-vgl-p-Z614;zvv-vgl-i-Z614
+Z615;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Dreispitz;Dübendorf, Im Grund;15:30;16:03;16:03;0.0;24.0;24.0;3;3;True;zvv-vgl-p-Z615;zvv-vgl-i-Z615
+Z616;zh;gleiche Fahrten, andere Umsteigewege;Kilchberg ZH, Gemeindehaus;Winterthur, Nussbaumweg;18:55;20:06;20:06;0.0;68.0;68.0;2;2;True;zvv-vgl-p-Z616;zvv-vgl-i-Z616
+Z617;zh;gleich;Pfäffikon SZ, Zentrum;Zürich, Binz Center;12:00;13:21;13:21;0.0;72.0;72.0;2;2;True;zvv-vgl-p-Z617;zvv-vgl-i-Z617
+Z618;zh;gleich;Embrach, Gemeindehaus;Wädenswil, Hintere Rüti West;16:10;17:42;17:42;0.0;74.0;74.0;3;3;True;zvv-vgl-p-Z618;zvv-vgl-i-Z618
+Z619;zh;gleich;Zürich, Kreuzplatz;Uster, Haberweid;10:35;11:05;11:05;0.0;30.0;30.0;2;2;True;zvv-vgl-p-Z619;zvv-vgl-i-Z619
+Z620;zh;gleich;Bremgarten AG, Stockweier;Winkel, Oberdorf;06:55;08:52;08:52;0.0;112.0;112.0;3;3;True;zvv-vgl-p-Z620;zvv-vgl-i-Z620
+Z621;zh;INT später;Au ZH, Unter Ort;Küsnacht ZH Heslibach;11:10;12:26;12:38;12.0;71.0;83.0;3;3;False;zvv-vgl-p-Z621;zvv-vgl-i-Z621
+Z622;zh;gleich;Zürich, Hegianwandweg;Horgen, Schinzenhof;16:10;17:05;17:05;0.0;39.0;39.0;3;3;True;zvv-vgl-p-Z622;zvv-vgl-i-Z622
+Z623;zh;gleich;Gattikon, Obstgarten;Adliswil, Badstrasse;18:35;19:07;19:07;0.0;25.0;25.0;2;2;True;zvv-vgl-p-Z623;zvv-vgl-i-Z623
+Z624;zh;gleiche Fahrten, andere Umsteigewege;Wollerau, Wächlen;Hütten, Friedhof;11:55;13:02;13:02;0.0;60.0;60.0;2;2;True;zvv-vgl-p-Z624;zvv-vgl-i-Z624
+Z625;zh;gleiche Fahrten, andere Umsteigewege;Winterthur, Fotozentrum;Bassersdorf, Sportanlage;08:40;09:24;09:24;0.0;44.0;44.0;2;2;True;zvv-vgl-p-Z625;zvv-vgl-i-Z625
+Z626;zh;INT früher;Pfäffikon ZH, Matten;Wallisellen, Kaserne;10:30;11:38;11:37;-1.0;53.0;52.0;2;2;True;zvv-vgl-p-Z626;zvv-vgl-i-Z626
+Z627;zh;gleich;Horgenberg, Widenbach;Zürich, Mötteliweg;13:00;14:32;14:32;0.0;58.0;58.0;2;2;True;zvv-vgl-p-Z627;zvv-vgl-i-Z627
+Z628;zh;gleich;Zürich, Zielweg;Zürich, Birchdörfli;08:20;09:42;09:42;0.0;40.0;40.0;2;2;True;zvv-vgl-p-Z628;zvv-vgl-i-Z628
+Z629;zh;gleiche Fahrten, andere Umsteigewege;Dietlikon, Hofwiesen;Rorbas, Hirschen;16:50;17:58;17:58;0.0;64.0;64.0;3;3;True;zvv-vgl-p-Z629;zvv-vgl-i-Z629
+Z630;zh;INT früher;Bäch SZ, Bahnhof;Zumikon, Gössikon;07:10;08:15;08:14;-1.0;61.0;60.0;2;2;False;zvv-vgl-p-Z630;zvv-vgl-i-Z630
+Z631;zh;gleich;Zürich, Triemli;Bülach, Soligänter;08:10;09:11;09:11;0.0;50.0;50.0;2;2;True;zvv-vgl-p-Z631;zvv-vgl-i-Z631
+Z632;zh;andere Verbindung, gleiche Ankunft;Eglisau, Oberseglingen;Wald ZH, Abzweigung Oberholz;14:10;16:50;16:50;0.0;104.0;104.0;4;4;False;zvv-vgl-p-Z632;zvv-vgl-i-Z632
+Z633;zh;INT später;Zürich, Bändliweg;Zürich, Mattenhof;18:50;19:27;19:30;3.0;30.0;29.0;2;2;False;zvv-vgl-p-Z633;zvv-vgl-i-Z633
+Z634;zh;gleiche Fahrten, andere Umsteigewege;Winterthur, Kantonsschule;Uster, Buchholz;12:20;13:36;13:36;0.0;62.0;62.0;3;3;True;zvv-vgl-p-Z634;zvv-vgl-i-Z634
+Z635;zh;gleich;Elgg, Torweiher;Oetwil an der Limmat, Halde;11:55;14:19;14:19;0.0;85.0;85.0;3;3;True;zvv-vgl-p-Z635;zvv-vgl-i-Z635
+Z636;zh;gleich;Wallisellen, Herti;Zürich, Binz;16:35;17:19;17:19;0.0;34.0;34.0;2;2;True;zvv-vgl-p-Z636;zvv-vgl-i-Z636
+Z637;zh;gleich;Baar, Waldmannhalle;Jona, Tägernau;15:20;17:08;17:08;0.0;77.0;77.0;3;3;True;zvv-vgl-p-Z637;zvv-vgl-i-Z637
+Z638;zh;gleich;Baar, Bahnhof;Dübendorf, City Center;15:05;16:17;16:17;0.0;65.0;65.0;3;3;True;zvv-vgl-p-Z638;zvv-vgl-i-Z638
+Z639;zh;gleich;Urdorf, Rainweg;Zollikon, Bahnübergang;08:40;09:41;09:41;0.0;50.0;50.0;2;2;True;zvv-vgl-p-Z639;zvv-vgl-i-Z639
+Z640;zh;gleiche Fahrten, andere Umsteigewege;Schindellegi, Chaltenboden;Winterthur, Fachschule;08:00;10:05;10:05;0.0;120.0;120.0;3;3;True;zvv-vgl-p-Z640;zvv-vgl-i-Z640
+Z641;zh;andere Verbindung, gleiche Ankunft;Uznach, Bahnhof;Bremgarten Isenlauf;14:35;16:26;16:26;0.0;104.0;104.0;3;3;False;zvv-vgl-p-Z641;zvv-vgl-i-Z641
+Z642;zh;gleich;Wald ZH, Pflegezentrum;Wolfhausen, Hüebli;08:35;09:19;09:19;0.0;40.0;40.0;2;2;True;zvv-vgl-p-Z642;zvv-vgl-i-Z642
+Z643;zh;gleich;Samstagern, Frohberg;Freienbach, Sarenbach;06:45;07:24;07:24;0.0;28.0;28.0;2;2;True;zvv-vgl-p-Z643;zvv-vgl-i-Z643
+Z644;zh;andere Verbindung, gleiche Ankunft;Uznach, Bahnhof;Wallisellen, Stadthaus;12:40;13:43;13:43;0.0;61.0;61.0;3;3;False;zvv-vgl-p-Z644;zvv-vgl-i-Z644
+Z645;zh;gleich;Zürich, Grubenstrasse;Hausen a.A., Vollenweid;08:05;09:34;09:34;0.0;58.0;58.0;0;0;True;zvv-vgl-p-Z645;zvv-vgl-i-Z645
+Z646;zh;andere Verbindung, gleiche Ankunft;Zürich, Ausserdorfstrasse;Merenschwand, Hinterdorf;10:40;12:10;12:10;0.0;85.0;85.0;5;5;False;zvv-vgl-p-Z646;zvv-vgl-i-Z646
+Z647;zh;gleich;Itschnach, Fallacher;Gossau ZH, Rigistrasse;10:00;10:56;10:56;0.0;55.0;55.0;2;2;True;zvv-vgl-p-Z647;zvv-vgl-i-Z647
+Z648;zh;gleich;Reppischhof, Station;Lindau, Rigacher;16:50;18:23;18:23;0.0;64.0;64.0;2;2;True;zvv-vgl-p-Z648;zvv-vgl-i-Z648
+Z649;zh;gleich;Aristau, Birri;Zürich, Heuried;11:10;12:38;12:38;0.0;68.0;68.0;2;2;True;zvv-vgl-p-Z649;zvv-vgl-i-Z649
+Z650;zh;gleiche Fahrten, andere Umsteigewege;Kilchberg ZH, Sanatorium;Aristau, Dorf;10:20;11:55;11:55;0.0;84.0;84.0;3;3;True;zvv-vgl-p-Z650;zvv-vgl-i-Z650
+Z651;zh;INT später;Zürich, Fischerweg;Wolfhausen, Bachstrasse;10:00;11:05;11:08;3.0;55.0;58.0;2;3;False;zvv-vgl-p-Z651;zvv-vgl-i-Z651
+Z652;zh;andere Verbindung, gleiche Ankunft;Hinwil, Ringwil;Pfäffikon SZ, Sonnenhof;08:40;10:18;10:18;0.0;63.0;63.0;3;3;False;zvv-vgl-p-Z652;zvv-vgl-i-Z652
+Z653;zh;gleich;Halbinsel Au;Dübendorf, Hochbord Süd;17:00;18:17;18:17;0.0;66.0;66.0;2;2;True;zvv-vgl-p-Z653;zvv-vgl-i-Z653
+Z654;zh;gleich;Schlieren, Kesslerplatz;Grüt (Gossau ZH), Lindenhof;18:10;19:22;19:22;0.0;60.0;60.0;2;2;True;zvv-vgl-p-Z654;zvv-vgl-i-Z654
+Z655;zh;beide ohne Ergebnis;Turbenthal, Girenbad;Bonstetten, Isenbach;18:50;;;;;;;;;zvv-vgl-p-Z655;zvv-vgl-i-Z655
+Z656;zh;gleich;Zürich, Schwandenholz;Wangen, Neuwisen;13:00;13:53;13:53;0.0;49.0;49.0;2;2;True;zvv-vgl-p-Z656;zvv-vgl-i-Z656
+Z657;zh;gleiche Fahrten, andere Umsteigewege;Horgenberg, Vorderklausen;Wädenswil, Burstel;09:45;11:14;11:14;0.0;37.0;37.0;2;2;True;zvv-vgl-p-Z657;zvv-vgl-i-Z657
+Z658;zh;gleich;Laupen ZH, Hubwies;Illnau, Horben;16:40;18:33;18:33;0.0;83.0;83.0;3;3;True;zvv-vgl-p-Z658;zvv-vgl-i-Z658
+Z659;zh;gleich;Rekingen, Bahnhof;Ottenbach, Geeren;12:30;15:26;15:26;0.0;121.0;121.0;3;3;True;zvv-vgl-p-Z659;zvv-vgl-i-Z659
+Z660;zh;andere Verbindung, gleiche Ankunft;Zürich, Freiestrasse;Zufikon, Algier;13:20;14:40;14:40;0.0;68.0;69.0;5;5;False;zvv-vgl-p-Z660;zvv-vgl-i-Z660
+Z661;zh;gleich;Samstagern, Sagenbach;Rümlang, Hörnlistrasse;07:15;08:40;08:40;0.0;75.0;75.0;3;3;True;zvv-vgl-p-Z661;zvv-vgl-i-Z661
+Z662;zh;gleiche Fahrten, andere Umsteigewege;Wil ZH, Dorf;Winterthur, Endliker;10:25;11:43;11:43;0.0;71.0;71.0;3;3;True;zvv-vgl-p-Z662;zvv-vgl-i-Z662
+Z663;zh;gleich;Zumikon, Gössikon;Hittnau, Oberhittnau;15:35;17:14;17:14;0.0;73.0;73.0;3;3;True;zvv-vgl-p-Z663;zvv-vgl-i-Z663
+Z664;zh;gleich;Ottikon (Gossau), Brüschweid;Herrliberg, Oberdorfweg;07:40;09:11;09:11;0.0;69.0;69.0;3;3;True;zvv-vgl-p-Z664;zvv-vgl-i-Z664
+Z665;zh;gleich;Wilen bei Wollerau, Obereulen;Oetwil am See, Beichlen;08:55;10:14;10:14;0.0;74.0;74.0;3;3;True;zvv-vgl-p-Z665;zvv-vgl-i-Z665
+Z666;zh;gleich;Dietikon, Stadthalle Ost;Horgen, Säntisstrasse;08:40;10:07;10:07;0.0;65.0;65.0;3;3;True;zvv-vgl-p-Z666;zvv-vgl-i-Z666
+Z667;zh;gleiche Fahrten, andere Umsteigewege;Fällanden, Gemeindehaus;Herrliberg, Harzerstrasse;10:00;10:54;10:54;0.0;49.0;49.0;3;3;True;zvv-vgl-p-Z667;zvv-vgl-i-Z667
+Z668;zh;gleiche Fahrten, andere Umsteigewege;Stäfa, Schützenhaus Wanne;Zürich, Seilbahn Rigiblick;11:00;12:00;12:00;0.0;54.0;54.0;2;2;True;zvv-vgl-p-Z668;zvv-vgl-i-Z668
+Z669;zh;gleich;Zürich, Bellevue;Wolfhausen, Hüebli;14:50;15:32;15:32;0.0;40.0;40.0;2;2;True;zvv-vgl-p-Z669;zvv-vgl-i-Z669
+Z670;zh;gleich;Samstagern, Drei Eichen;Zürich, Kreuzstrasse;09:10;10:24;10:24;0.0;63.0;63.0;3;3;True;zvv-vgl-p-Z670;zvv-vgl-i-Z670
+Z671;zh;gleich;Gattikon, Gattikerhöhe;Küsnacht ZH, Allmend;15:40;16:57;16:57;0.0;69.0;69.0;3;3;True;zvv-vgl-p-Z671;zvv-vgl-i-Z671
+Z672;zh;andere Verbindung, gleiche Ankunft;Zürich, Morgental;Bertschikon b. G., Dorf;11:45;12:55;12:55;0.0;55.0;55.0;4;4;False;zvv-vgl-p-Z672;zvv-vgl-i-Z672
+Z673;zh;INT später;Affoltern a.A., Friedhof;Zürich, Segantinistrasse;08:40;09:56;10:01;5.0;55.0;60.0;4;3;False;zvv-vgl-p-Z673;zvv-vgl-i-Z673
+Z674;zh;gleich;Wädenswil, Krähbach;Stäfa, Obstgarten;09:30;11:13;11:13;0.0;83.0;83.0;3;3;True;zvv-vgl-p-Z674;zvv-vgl-i-Z674
+Z675;zh;gleich;Zürich, Friedhof Witikon;Zürich, Hagenholz;17:35;18:19;18:19;0.0;43.0;43.0;2;2;True;zvv-vgl-p-Z675;zvv-vgl-i-Z675
+Z676;zh;gleich;Langnau am Albis, Hehlstrasse;Opfikon, Dorf;08:00;09:13;09:13;0.0;65.0;65.0;3;3;True;zvv-vgl-p-Z676;zvv-vgl-i-Z676
+Z677;zh;gleich;Rudolfstetten, Station;Langnau am Albis, Dorf;10:40;12:17;12:17;0.0;77.0;77.0;3;3;True;zvv-vgl-p-Z677;zvv-vgl-i-Z677
+Z678;zh;gleich;Oberwil-Lieli, Dreispitz;Zürich Flughafen, Fracht;16:35;17:31;17:31;0.0;53.0;53.0;3;3;True;zvv-vgl-p-Z678;zvv-vgl-i-Z678
+Z679;zh;gleich;Schaffhausen, Bahnhof Nord;Rapperswil SG, Bildau;06:35;08:18;08:18;0.0;94.0;94.0;2;2;True;zvv-vgl-p-Z679;zvv-vgl-i-Z679
+Z680;zh;gleich;Meilen, Beugen;Zürich, Sihlweidstrasse;08:50;09:55;09:55;0.0;62.0;62.0;3;3;True;zvv-vgl-p-Z680;zvv-vgl-i-Z680
+Z681;zh;andere Verbindung, gleiche Ankunft;Zürich Storchen;Dietikon, Weidstrasse;08:20;09:09;09:09;0.0;43.0;43.0;2;2;False;zvv-vgl-p-Z681;zvv-vgl-i-Z681
+Z682;zh;gleich;Horgen, Schärbächli/Fähre;Winterthur, Klösterli Iberg;09:20;11:16;11:16;0.0;84.0;84.0;3;3;True;zvv-vgl-p-Z682;zvv-vgl-i-Z682
+Z683;zh;gleiche Fahrten, andere Umsteigewege;Dübendorf, Zwinggarten;Wetzikon ZH, Oberwetzikon;08:50;09:38;09:38;0.0;43.0;43.0;3;3;True;zvv-vgl-p-Z683;zvv-vgl-i-Z683
+Z684;zh;gleich;Feusisberg, Ried;Zollikerberg, Trichtenhauserm.;10:05;11:57;11:57;0.0;88.0;88.0;4;4;True;zvv-vgl-p-Z684;zvv-vgl-i-Z684
+Z685;zh;gleich;Regensdorf, Moosächer;Meilen, Bezibüel/Chilchbüel;13:00;15:10;15:10;0.0;86.0;86.0;2;2;True;zvv-vgl-p-Z685;zvv-vgl-i-Z685
+Z686;zh;gleiche Fahrten, andere Umsteigewege;Agasul;Dägerlen, Oberwil;12:10;13:56;13:56;0.0;64.0;64.0;3;3;True;zvv-vgl-p-Z686;zvv-vgl-i-Z686
+Z687;zh;gleich;Horgen, Waidli;Adliswil, Moos;10:50;11:30;11:30;0.0;40.0;40.0;3;3;True;zvv-vgl-p-Z687;zvv-vgl-i-Z687
+Z688;zh;gleich;Wettswil a.A., Dorf;Wädenswil, Campus Rothus;18:55;20:21;20:21;0.0;60.0;60.0;1;1;True;zvv-vgl-p-Z688;zvv-vgl-i-Z688
+Z689;zh;andere Verbindung, gleiche Ankunft;Pfaffhausen, Müseren;Otelfingen, Bahnhof;09:55;10:58;10:58;0.0;54.0;59.0;3;2;False;zvv-vgl-p-Z689;zvv-vgl-i-Z689
+Z690;zh;gleich;Wald ZH, Nordeck;Zürich, Aargauerstrasse;17:50;19:20;19:20;0.0;65.0;65.0;2;2;True;zvv-vgl-p-Z690;zvv-vgl-i-Z690
+Z691;zh;gleich;Wallisellen, Rosenberg;Erlenbach ZH, Alterswohnheim;11:45;12:35;12:35;0.0;46.0;46.0;3;3;True;zvv-vgl-p-Z691;zvv-vgl-i-Z691
+Z692;zh;andere Verbindung, gleiche Ankunft;Glanzenberg, Bahnhof;Wald ZH, Sonnenberg;08:10;09:47;09:47;0.0;78.0;78.0;3;3;False;zvv-vgl-p-Z692;zvv-vgl-i-Z692
+Z693;zh;gleiche Fahrten, andere Umsteigewege;Wilen bei Wollerau, Bahnhof;Zürich, Auzelg;14:35;15:43;15:43;0.0;65.0;65.0;3;3;True;zvv-vgl-p-Z693;zvv-vgl-i-Z693
+Z694;zh;gleich;Zürich Tiefenbrunnen (See);Jona, Kreuz;08:15;09:19;09:19;0.0;55.0;55.0;1;1;True;zvv-vgl-p-Z694;zvv-vgl-i-Z694
+Z695;zh;andere Verbindung, gleiche Ankunft;Zürich, Unteraffoltern;Stallikon, Langfuren;12:35;13:41;13:41;0.0;50.0;65.0;4;2;False;zvv-vgl-p-Z695;zvv-vgl-i-Z695
+Z696;zh;andere Verbindung, gleiche Ankunft;Eglisau, Kaiserhof;Jona, Raineggstrasse;10:10;12:10;12:10;0.0;97.0;97.0;3;3;False;zvv-vgl-p-Z696;zvv-vgl-i-Z696
+Z697;zh;gleich;Regensdorf, Allmend;Wetzikon ZH, Bahnhof;18:05;19:14;19:14;0.0;54.0;54.0;2;2;True;zvv-vgl-p-Z697;zvv-vgl-i-Z697
+Z698;zh;gleich;Thalwil, Böni;Pfäffikon SZ, Schützenstrasse;10:50;11:47;11:47;0.0;45.0;45.0;2;2;True;zvv-vgl-p-Z698;zvv-vgl-i-Z698
+Z699;zh;andere Verbindung, gleiche Ankunft;Elgg, Meisenplatz;Freienbach, Leutschen;12:50;15:21;15:21;0.0;116.0;116.0;3;3;False;zvv-vgl-p-Z699;zvv-vgl-i-Z699
+Z700;zh;gleiche Fahrten, andere Umsteigewege;Winterthur, Scheidegg;Wollerau, Oswäldli;13:35;15:21;15:21;0.0;90.0;90.0;3;3;True;zvv-vgl-p-Z700;zvv-vgl-i-Z700
+Z701;zh;gleich;Thalwil, Seehaldenstrasse;Wollerau, Studenbühl;15:05;16:24;16:24;0.0;51.0;51.0;3;3;True;zvv-vgl-p-Z701;zvv-vgl-i-Z701
+Z702;zh;andere Verbindung, gleiche Ankunft;Zürich, Friedhof Hönggerberg;Dietlikon, Schwimmbad;16:30;17:39;17:39;0.0;52.0;52.0;3;3;False;zvv-vgl-p-Z702;zvv-vgl-i-Z702
+Z703;zh;gleich;Zürich, Winzerhalde;Wald ZH, Dieterswil;08:55;10:24;10:24;0.0;78.0;78.0;3;3;True;zvv-vgl-p-Z703;zvv-vgl-i-Z703
+Z704;zh;gleich;Schleinikon, Gemeindehaus;Zürich, Maillartstrasse;07:50;08:44;08:44;0.0;46.0;46.0;2;2;True;zvv-vgl-p-Z704;zvv-vgl-i-Z704
+Z705;zh;andere Verbindung, gleiche Ankunft;Zürich, Winzerhalde;Zürich, Scheuchzerstrasse;14:15;14:42;14:42;0.0;22.0;24.0;2;2;False;zvv-vgl-p-Z705;zvv-vgl-i-Z705
+Z706;zh;gleich;Zufikon, Belvédère;Langnau am Albis, Mittelalbis;10:35;12:24;12:24;0.0;88.0;88.0;3;3;True;zvv-vgl-p-Z706;zvv-vgl-i-Z706
+Z707;zh;gleich;Zürich, Köschenrüti;Zürich, Morgental;17:10;17:51;17:51;0.0;40.0;40.0;2;2;True;zvv-vgl-p-Z707;zvv-vgl-i-Z707
+Z708;zh;gleich;Jona, Weiden;Zürich, Sihlstrasse;08:50;09:59;09:59;0.0;68.0;68.0;2;2;True;zvv-vgl-p-Z708;zvv-vgl-i-Z708
+Z709;zh;gleich;Mönchaltorf, Traube;Marthalen, Bahnhof;13:30;15:03;15:03;0.0;76.0;76.0;2;2;True;zvv-vgl-p-Z709;zvv-vgl-i-Z709
+Z710;zh;andere Verbindung, gleiche Ankunft;Hombrechtikon, Garstlig;Freienstein, Dorf;16:45;18:50;18:50;0.0;103.0;103.0;4;4;False;zvv-vgl-p-Z710;zvv-vgl-i-Z710
+Z711;zh;gleich;Gattikon, Obstgarten;Horgenberg, Vorderklausen;11:05;12:17;12:17;0.0;40.0;40.0;2;2;True;zvv-vgl-p-Z711;zvv-vgl-i-Z711
+Z712;zh;gleich;Rickenbach Sulz, Sunnezirkel;Regensdorf, Feldblumenstrasse;06:55;08:10;08:10;0.0;74.0;74.0;3;3;True;zvv-vgl-p-Z712;zvv-vgl-i-Z712
+Z713;zh;gleiche Fahrten, andere Umsteigewege;Gockhausen, Dorf;Rümlang, Rümelbach;09:50;10:56;10:56;0.0;50.0;50.0;3;3;True;zvv-vgl-p-Z713;zvv-vgl-i-Z713
+Z714;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Neumarkt;Elsau, Ebnet;18:00;19:02;19:02;0.0;51.0;51.0;4;4;True;zvv-vgl-p-Z714;zvv-vgl-i-Z714
+Z715;zh;gleich;Zürich, Museum für Gestaltung;Herrliberg, Aryanastrasse;09:20;10:11;10:11;0.0;35.0;35.0;2;2;True;zvv-vgl-p-Z715;zvv-vgl-i-Z715
+Z716;zh;INT später;Zürich, Segantinistrasse;Waldegg, Birmensdorferstrasse;14:25;14:59;15:00;1.0;28.0;33.0;2;3;False;zvv-vgl-p-Z716;zvv-vgl-i-Z716
+Z717;zh;gleich;Bauma, Holderbaum;Embrach, Oberdorf;09:20;11:12;11:12;0.0;103.0;103.0;2;2;True;zvv-vgl-p-Z717;zvv-vgl-i-Z717
+Z718;zh;gleich;Wädenswil, Campus Rothus;Zürich, Feusisbergli;13:50;14:48;14:48;0.0;58.0;58.0;2;2;True;zvv-vgl-p-Z718;zvv-vgl-i-Z718
+Z719;zh;andere Verbindung, gleiche Ankunft;Geroldswil, Welbrig;Wald ZH, Riet;10:25;12:05;12:05;0.0;95.0;95.0;3;3;False;zvv-vgl-p-Z719;zvv-vgl-i-Z719
+Z720;zh;INT später;Ebmatingen, Dorf;Kilchberg ZH, Alterszentrum;06:30;07:22;07:35;13.0;49.0;62.0;4;3;False;zvv-vgl-p-Z720;zvv-vgl-i-Z720
+Z721;zh;andere Verbindung, gleiche Ankunft;Winterthur, Tellstrasse;Wettswil a.A., Beerimoos;11:30;13:08;13:08;0.0;69.0;69.0;3;3;False;zvv-vgl-p-Z721;zvv-vgl-i-Z721
+Z722;zh;gleich;Gundetswil, Hofacker;Oberlunkhofen, Waldegg;18:40;20:23;20:23;0.0;103.0;103.0;3;3;True;zvv-vgl-p-Z722;zvv-vgl-i-Z722
+Z723;zh;gleich;Kloten, Kirchgasse;Horgen, Hüttenstrasse;11:55;12:51;12:51;0.0;56.0;56.0;2;2;True;zvv-vgl-p-Z723;zvv-vgl-i-Z723
+Z724;zh;andere Verbindung, gleiche Ankunft;Dietikon, Hagackerstrasse;Jona, Allmeindstrasse;10:35;12:02;12:02;0.0;76.0;76.0;3;3;False;zvv-vgl-p-Z724;zvv-vgl-i-Z724
+Z725;zh;gleiche Fahrten, andere Umsteigewege;Regensberg, Höfli;Winterthur, Schiltwiesen;10:05;11:46;11:46;0.0;73.0;73.0;4;4;True;zvv-vgl-p-Z725;zvv-vgl-i-Z725
+Z726;zh;gleich;Winterthur, Schiltwiesen;Zürich, Micafil;16:25;17:26;17:26;0.0;50.0;50.0;3;3;True;zvv-vgl-p-Z726;zvv-vgl-i-Z726
+Z727;zh;gleich;Feuerthalen, Rhymarkt;Horgen, Bergwerk;16:15;18:07;18:07;0.0;92.0;92.0;3;3;True;zvv-vgl-p-Z727;zvv-vgl-i-Z727
+Z728;zh;gleich;Uster, Nossikon;Zürich Tiefenbrunnen (See);18:40;19:33;19:33;0.0;41.0;41.0;2;2;True;zvv-vgl-p-Z728;zvv-vgl-i-Z728
+Z729;zh;gleich;Horgen, Ebnetstrasse;Forch, Bahnhof;14:15;15:56;15:56;0.0;73.0;73.0;3;3;True;zvv-vgl-p-Z729;zvv-vgl-i-Z729
+Z730;zh;gleich;Nänikon, Grossriet;Villmergen, Birkenweg;10:50;12:24;12:24;0.0;94.0;94.0;4;4;True;zvv-vgl-p-Z730;zvv-vgl-i-Z730
+Z731;zh;andere Verbindung, gleiche Ankunft;Zürich, Klosbach;Pfäffikon SZ, Schiessstand;15:30;16:49;16:49;0.0;65.0;65.0;3;3;False;zvv-vgl-p-Z731;zvv-vgl-i-Z731
+Z732;zh;gleich;Regensdorf, Sportanl Wisacher;Zürich, Klinik Hirslanden;09:40;10:48;10:48;0.0;63.0;63.0;2;2;True;zvv-vgl-p-Z732;zvv-vgl-i-Z732
+Z733;zh;gleich;Stallikon, Wolfenhof;Bauma, Holderbaum;16:30;18:21;18:21;0.0;103.0;103.0;4;4;True;zvv-vgl-p-Z733;zvv-vgl-i-Z733
+Z734;zh;gleich;Feldbach, Bahnhof;Winterthur, Minervaplatz;10:45;12:21;12:21;0.0;67.0;67.0;2;2;True;zvv-vgl-p-Z734;zvv-vgl-i-Z734
+Z735;zh;gleiche Fahrten, andere Umsteigewege;Winterthur, Bolrebenweg;Wettswil a.A., Moosstrasse;15:05;16:31;16:31;0.0;79.0;79.0;2;2;True;zvv-vgl-p-Z735;zvv-vgl-i-Z735
+Z736;zh;gleich;Bertschikon bei Attikon;Kloten, Mühle;08:20;09:24;09:24;0.0;63.0;63.0;3;3;True;zvv-vgl-p-Z736;zvv-vgl-i-Z736
+Z737;zh;gleich;Bremgarten Isenlauf;Pfäffikon SZ, Zeughaus;08:45;10:18;10:18;0.0;92.0;92.0;3;3;True;zvv-vgl-p-Z737;zvv-vgl-i-Z737
+Z738;zh;gleich;Dübendorf, Kämmaten;Maur, Kirche;06:30;07:19;07:19;0.0;25.0;25.0;1;1;True;zvv-vgl-p-Z738;zvv-vgl-i-Z738
+Z739;zh;gleich;Bülach, Obere Frohalde;Zürich, Siemens;12:35;13:32;13:32;0.0;54.0;54.0;3;3;True;zvv-vgl-p-Z739;zvv-vgl-i-Z739
+Z740;zh;andere Verbindung, gleiche Ankunft;Richterswil, Schwyzerstrasse;Dübendorf, Am Ring;13:10;14:37;14:37;0.0;61.0;61.0;3;3;False;zvv-vgl-p-Z740;zvv-vgl-i-Z740
+Z741;zh;gleich;Saland, Dillhus;Dietlikon, Haldensteig;10:45;12:06;12:06;0.0;65.0;65.0;2;2;True;zvv-vgl-p-Z741;zvv-vgl-i-Z741
+Z742;zh;gleiche Fahrten, andere Umsteigewege;Hausen a.A., Heisch;Rheinau, Hallenbad;09:25;11:37;11:37;0.0;124.0;124.0;3;3;True;zvv-vgl-p-Z742;zvv-vgl-i-Z742
+Z743;zh;INT später;Volketswil, Chapf;Winterthur, Gutschick;11:55;13:21;13:28;7.0;69.0;76.0;4;4;False;zvv-vgl-p-Z743;zvv-vgl-i-Z743
+Z744;zh;gleiche Fahrten, andere Umsteigewege;Meilen, Bahnhof;Zürich, Farbhof;12:10;13:08;13:08;0.0;38.0;38.0;2;2;True;zvv-vgl-p-Z744;zvv-vgl-i-Z744
+Z745;zh;gleich;Rüdlingen, Gemeindehaus;Hirzel, Kirche;10:00;12:23;12:23;0.0;124.0;124.0;3;3;True;zvv-vgl-p-Z745;zvv-vgl-i-Z745
+Z746;zh;gleich;Wiesendangen, Oberdorf;Wollerau, Fürti;17:05;19:23;19:23;0.0;136.0;136.0;4;4;True;zvv-vgl-p-Z746;zvv-vgl-i-Z746
+Z747;zh;gleich;Oberrieden, Tannenbach;Bülach, Soligänter;16:45;17:58;17:58;0.0;70.0;70.0;3;3;True;zvv-vgl-p-Z747;zvv-vgl-i-Z747
+Z748;zh;gleich;Waltikon, Station;Fisibach, Schulhaus;06:30;08:24;08:24;0.0;95.0;95.0;2;2;True;zvv-vgl-p-Z748;zvv-vgl-i-Z748
+Z749;zh;gleich;Schaffhausen, Bachstrasse;Wetzikon ZH, Bahnhof;07:10;08:44;08:44;0.0;86.0;86.0;2;2;True;zvv-vgl-p-Z749;zvv-vgl-i-Z749
+Z750;zh;andere Verbindung, gleiche Ankunft;Bachenbülach, Bramenstrasse;Zürich, Kappenbühlweg;06:50;08:09;08:09;0.0;51.0;52.0;3;4;False;zvv-vgl-p-Z750;zvv-vgl-i-Z750
+Z751;zh;andere Verbindung, gleiche Ankunft;Zürich, Berghaldenstrasse;Dinhard, Gemeindehaus;10:10;11:51;11:51;0.0;80.0;80.0;4;4;False;zvv-vgl-p-Z751;zvv-vgl-i-Z751
+Z752;zh;INT später;Zürich, Kreuzplatz;Uster (See);15:20;15:57;15:58;1.0;37.0;38.0;2;2;True;zvv-vgl-p-Z752;zvv-vgl-i-Z752
+Z753;zh;gleiche Fahrten, andere Umsteigewege;Wila, Geissackerstrasse;Schaffhausen, Bahnhof Nord;17:00;18:41;18:41;0.0;101.0;101.0;3;3;True;zvv-vgl-p-Z753;zvv-vgl-i-Z753
+Z754;zh;gleiche Fahrten, andere Umsteigewege;Regensdorf, Strassenverkehrs.;Zürich, Letzigrund;06:40;07:22;07:22;0.0;40.0;40.0;3;3;True;zvv-vgl-p-Z754;zvv-vgl-i-Z754
+Z755;zh;gleich;Zweidlen, Riverside;Zürich, Regensbergbrücke;08:25;09:54;09:54;0.0;46.0;46.0;2;2;True;zvv-vgl-p-Z755;zvv-vgl-i-Z755
+Z756;zh;gleich;Zürich, Meierhofplatz;Turbenthal,Strandbad Bichelsee;16:55;18:49;18:49;0.0;86.0;86.0;3;3;True;zvv-vgl-p-Z756;zvv-vgl-i-Z756
+Z757;zh;gleiche Fahrten, andere Umsteigewege;Uster, See;Elsau, Dorf;09:15;10:31;10:31;0.0;75.0;75.0;3;3;True;zvv-vgl-p-Z757;zvv-vgl-i-Z757
+Z758;zh;gleich;Richterswil (See);Rümlang, Heuelstrasse;06:55;08:12;08:12;0.0;63.0;63.0;2;2;True;zvv-vgl-p-Z758;zvv-vgl-i-Z758
+Z759;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Grubenstrasse;Kilchberg ZH, Paradiessteig;13:40;14:41;14:41;0.0;35.0;35.0;3;3;True;zvv-vgl-p-Z759;zvv-vgl-i-Z759
+Z760;zh;gleich;Au ZH, Schützenhaus;Kloten, Säntisstrasse;18:20;19:46;19:46;0.0;71.0;71.0;2;2;True;zvv-vgl-p-Z760;zvv-vgl-i-Z760
+Z761;zh;INT früher;Mettmenstetten, Zentrum;Winterthur, Sennhof;06:35;08:13;08:11;-2.0;94.0;92.0;2;2;False;zvv-vgl-p-Z761;zvv-vgl-i-Z761
+Z762;zh;gleich;Meilen, Zur Au;Zürich, Wonnebergstrasse;15:55;16:58;16:58;0.0;37.0;37.0;3;3;True;zvv-vgl-p-Z762;zvv-vgl-i-Z762
+Z763;zh;gleich;Küsnacht ZH, Himmelistrasse;Zürich, Buhnstrasse;17:05;18:07;18:07;0.0;49.0;49.0;2;2;True;zvv-vgl-p-Z763;zvv-vgl-i-Z763
+Z764;zh;andere Verbindung, gleiche Ankunft;Erlenbach ZH, Im Loo;Glattfelden, Schulhaus Hof;13:30;15:17;15:17;0.0;86.0;86.0;3;3;False;zvv-vgl-p-Z764;zvv-vgl-i-Z764
+Z765;zh;gleiche Fahrten, andere Umsteigewege;Maur, Kirche;Meilen, Au;10:30;11:46;11:46;0.0;66.0;66.0;3;3;True;zvv-vgl-p-Z765;zvv-vgl-i-Z765
+Z766;zh;gleich;Wädenswil, Tiefenhofstrasse;Wädenswil, Meierhof-Rain;10:10;10:37;10:37;0.0;16.0;16.0;1;1;True;zvv-vgl-p-Z766;zvv-vgl-i-Z766
+Z767;zh;INT früher;Winterthur, Etzberg;Zürich Wollishofen (See);09:45;10:52;10:48;-4.0;63.0;59.0;1;3;False;zvv-vgl-p-Z767;zvv-vgl-i-Z767
+Z768;zh;gleiche Fahrten, andere Umsteigewege;Horgen, Reithy;Winterthur, Schlossberg;09:35;11:04;11:04;0.0;76.0;76.0;2;2;True;zvv-vgl-p-Z768;zvv-vgl-i-Z768
+Z769;zh;gleich;Zürich, Bahnhof Altstetten;Bremgarten AG, Zelgli;11:25;12:38;12:38;0.0;52.0;52.0;2;2;True;zvv-vgl-p-Z769;zvv-vgl-i-Z769
+Z770;zh;INT früher;Horgen, Rietli;Winterthur, Schmidgasse;11:45;12:56;12:55;-1.0;67.0;66.0;2;2;False;zvv-vgl-p-Z770;zvv-vgl-i-Z770
+Z771;zh;andere Verbindung, gleiche Ankunft;Bülach, Güterbahnhof;Meilen, Hohenegg;09:35;11:08;11:08;0.0;74.0;74.0;2;2;False;zvv-vgl-p-Z771;zvv-vgl-i-Z771
+Z772;zh;gleiche Fahrten, andere Umsteigewege;Dällikon, Dorf;Dägerlen, Lindenhof;12:20;13:57;13:57;0.0;90.0;90.0;3;3;True;zvv-vgl-p-Z772;zvv-vgl-i-Z772
+Z773;zh;gleich;Dällikon, Dorf;Bauma, Schindlet;08:55;12:28;12:28;0.0;121.0;121.0;4;4;True;zvv-vgl-p-Z773;zvv-vgl-i-Z773
+Z774;zh;gleich;Buch am Irchel, Irchelhof;Zürich, Widmerstrasse;12:00;13:43;13:43;0.0;99.0;99.0;2;2;True;zvv-vgl-p-Z774;zvv-vgl-i-Z774
+Z775;zh;gleich;Zürich, Rehalp;Dietikon, Stoffelbach;09:25;10:21;10:21;0.0;48.0;48.0;2;2;True;zvv-vgl-p-Z775;zvv-vgl-i-Z775
+Z776;zh;gleich;Itschnach, Tägermoos;Agasul;12:20;13:35;13:35;0.0;61.0;61.0;2;2;True;zvv-vgl-p-Z776;zvv-vgl-i-Z776
+Z777;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Marbachweg;Glattbrugg, Unterriet;16:05;17:03;17:03;0.0;50.0;50.0;3;3;True;zvv-vgl-p-Z777;zvv-vgl-i-Z777
+Z778;zh;INT später;Zürich, Schlyfi;Zürich, Guggachstrasse;10:40;11:01;11:08;7.0;19.0;26.0;2;1;False;zvv-vgl-p-Z778;zvv-vgl-i-Z778
+Z779;zh;gleich;Embrach, Zürcherstrasse;Dübendorf, City Center;14:05;14:54;14:54;0.0;48.0;48.0;1;1;True;zvv-vgl-p-Z779;zvv-vgl-i-Z779
+Z780;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Zoo/Forrenweid;Rottenschwil, Seematten;14:15;15:49;15:49;0.0;69.0;69.0;3;3;True;zvv-vgl-p-Z780;zvv-vgl-i-Z780
+Z781;zh;gleich;Uster, Zentralstrasse;Zürich, Sternen Oerlikon;13:35;14:19;14:19;0.0;39.0;39.0;2;2;True;zvv-vgl-p-Z781;zvv-vgl-i-Z781
+Z782;zh;INT später;Zürich, Aubrücke;Oetwil am See, Holzhusen;07:10;08:22;08:35;13.0;65.0;58.0;3;3;False;zvv-vgl-p-Z782;zvv-vgl-i-Z782
+Z783;zh;gleich;Zürich, Stierenried;Jona, Bollwies;07:40;08:52;08:52;0.0;61.0;61.0;2;2;True;zvv-vgl-p-Z783;zvv-vgl-i-Z783
+Z784;zh;gleich;Zürich, Museum für Gestaltung;Wallisellen, Guggenbühlstrasse;06:55;07:27;07:27;0.0;24.0;24.0;2;2;True;zvv-vgl-p-Z784;zvv-vgl-i-Z784
+Z785;zh;andere Verbindung, gleiche Ankunft;Meilen, Eichholz;Ottenbach, Geeren;09:30;10:56;10:56;0.0;85.0;85.0;3;3;False;zvv-vgl-p-Z785;zvv-vgl-i-Z785
+Z786;zh;gleiche Fahrten, andere Umsteigewege;Oberschlatt TG, Dorf;Bülach, Schuemacher;10:00;11:42;11:42;0.0;85.0;85.0;3;3;True;zvv-vgl-p-Z786;zvv-vgl-i-Z786
+Z787;zh;gleich;Winterthur, Hauptbahnhof;Ottikon (Gossau), Kirschgarten;12:00;13:00;13:00;0.0;56.0;55.0;3;3;True;zvv-vgl-p-Z787;zvv-vgl-i-Z787
+Z788;zh;gleiche Fahrten, andere Umsteigewege;Schönenberg ZH, Mühlestalden;Männedorf, Asylstrasse;10:15;11:27;11:27;0.0;52.0;52.0;2;2;True;zvv-vgl-p-Z788;zvv-vgl-i-Z788
+Z789;zh;INT später;Winterthur, Stadthaus;Horgen, untere Mühle;06:40;07:41;08:06;25.0;59.0;67.0;3;2;False;zvv-vgl-p-Z789;zvv-vgl-i-Z789
+Z790;zh;gleich;Eglisau, Bahnhof;Lufingen, Augwil;09:45;10:25;10:25;0.0;36.0;36.0;2;2;True;zvv-vgl-p-Z790;zvv-vgl-i-Z790
+Z791;zh;INT später;Fällanden, Industrie;Zürich, Thujastrasse;10:00;10:46;10:53;7.0;40.0;47.0;4;3;False;zvv-vgl-p-Z791;zvv-vgl-i-Z791
+Z792;zh;gleich;Hüttlingen (CH), Hauptstrasse;Wädenswil, Winterberg;11:00;13:06;13:06;0.0;111.0;111.0;3;3;True;zvv-vgl-p-Z792;zvv-vgl-i-Z792
+Z793;zh;gleich;Eglisau, Bahnhof;Wädenswil, Mühlebach;11:25;13:19;13:19;0.0;90.0;90.0;2;2;True;zvv-vgl-p-Z793;zvv-vgl-i-Z793
+Z794;zh;gleich;Hirzel, Wolfisbühl;Dietlikon, Lettenstrasse;17:40;19:15;19:15;0.0;68.0;68.0;2;2;True;zvv-vgl-p-Z794;zvv-vgl-i-Z794
+Z795;zh;andere Verbindung, gleiche Ankunft;Seuzach, Alterszentrum;Glattfelden, Schwimmbad;11:20;12:59;12:59;0.0;86.0;86.0;4;4;False;zvv-vgl-p-Z795;zvv-vgl-i-Z795
+Z796;zh;gleiche Fahrten, andere Umsteigewege;Zürich, Hegianwandweg;Wädenswil, Gisenrüti;18:50;20:18;20:18;0.0;61.0;61.0;3;3;True;zvv-vgl-p-Z796;zvv-vgl-i-Z796
+Z797;zh;gleiche Fahrten, andere Umsteigewege;Aristau, Birri;Kleinandelfingen, Bad;15:00;17:04;17:04;0.0;117.0;117.0;3;3;True;zvv-vgl-p-Z797;zvv-vgl-i-Z797
+Z798;zh;gleich;Müllheim-Wigoltingen, Bahnhof;Wald ZH, Etzelstrasse;08:10;10:27;10:27;0.0;132.0;132.0;2;2;True;zvv-vgl-p-Z798;zvv-vgl-i-Z798
+Z799;zh;beide ohne Ergebnis;Embrach-Rorbas, Bahnhof;Seegräben, Gemeindehaus;08:10;;;;;;;;;zvv-vgl-p-Z799;zvv-vgl-i-Z799
+Z800;zh;gleich;Uetikon am See, Tramstrasse;Kloten, Mühle;17:10;18:16;18:16;0.0;61.0;61.0;2;2;True;zvv-vgl-p-Z800;zvv-vgl-i-Z800
+S001;extern;gleiche Fahrten, andere Umsteigewege;Saas-Fee, Parkhaus;Dietlikon, Brandbachstrasse;06:40;10:39;10:39;0.0;222.0;222.0;3;3;True;zvv-vgl-p-S001;zvv-vgl-i-S001
+S002;extern;beide ohne Ergebnis;Bülach, Moritz-Meyer-Weg;La Punt, Alp Alesch;07:00;;;;;;;;;zvv-vgl-p-S002;zvv-vgl-i-S002
+S003;extern;gleich;Porrentruy, JURASSICA Museum;Luzern, Würzenbachmatte;14:55;19:12;19:12;0.0;205.0;205.0;5;5;True;zvv-vgl-p-S003;zvv-vgl-i-S003
+S004;extern;gleich;Hergiswil NW, Obermatt;Hombrechtikon, Wisental;12:40;16:09;16:09;0.0;157.0;157.0;4;4;True;zvv-vgl-p-S004;zvv-vgl-i-S004
+S005;extern;gleich;Reinach BL, Bodmenstrasse;Monte Carasso, Urènn/Funivia;16:10;21:04;21:04;0.0;279.0;279.0;2;2;True;zvv-vgl-p-S005;zvv-vgl-i-S005
+S006;extern;gleich;Wigoltingen, Engwangerstrasse;Montreux, Vernex-Dessus;11:50;16:13;16:13;0.0;247.0;247.0;3;3;True;zvv-vgl-p-S006;zvv-vgl-i-S006
+S007;extern;gleich;Stans, Sportanlage Eichli;Studen BE, Sagi;07:20;11:05;11:05;0.0;217.0;217.0;4;4;True;zvv-vgl-p-S007;zvv-vgl-i-S007
+S008;extern;gleich;Champsec;Coppet, Les Rojalets;16:00;19:24;19:24;0.0;173.0;173.0;3;3;True;zvv-vgl-p-S008;zvv-vgl-i-S008
+S009;extern;gleich;Reichenbach i. K., Bären;Castasegna, Farzett;12:15;19:30;19:30;0.0;422.0;422.0;4;4;True;zvv-vgl-p-S009;zvv-vgl-i-S009
+S010;extern;gleich;Balsthal, Pfadiheim;Sils im Domleschg, Dorf;14:35;18:39;18:39;0.0;197.0;197.0;5;5;True;zvv-vgl-p-S010;zvv-vgl-i-S010
+S011;extern;gleich;Schönenberg ZH, Wolfbühl;Auw, Altersheim;10:35;12:40;12:40;0.0;102.0;102.0;4;4;True;zvv-vgl-p-S011;zvv-vgl-i-S011
+S012;extern;gleich;Othmarsingen;Basel, Bernoullianum;13:55;15:34;15:34;0.0;88.0;88.0;2;2;True;zvv-vgl-p-S012;zvv-vgl-i-S012
+S013;extern;gleich;Jona, Vita-Parcours;St. Gallen, Kolosseumstrasse;15:40;17:49;17:49;0.0;105.0;105.0;2;2;True;zvv-vgl-p-S013;zvv-vgl-i-S013
+S014;extern;gleich;Kriens Mattenhof;Ronco (Gambarogno), Str. Lozze;14:15;18:12;18:12;0.0;229.0;229.0;4;4;True;zvv-vgl-p-S014;zvv-vgl-i-S014
+S015;extern;beide ohne Ergebnis;Foroglio (Bavona);Gryon, Les Roseyres;12:55;;;;;;;;;zvv-vgl-p-S015;zvv-vgl-i-S015
+S016;extern;beide ohne Ergebnis;Scheyenholz;Lac-des-Dix (téléphérique);10:30;;;;;;;;;zvv-vgl-p-S016;zvv-vgl-i-S016
+S017;extern;andere Verbindung, gleiche Ankunft;Môtiers NE;Frauenfeld, Erchingerhof;07:10;10:48;10:48;0.0;189.0;189.0;3;3;False;zvv-vgl-p-S017;zvv-vgl-i-S017
+S018;extern;andere Verbindung, gleiche Ankunft;Selzach, Haag;Frauenfeld, Mittelrüti;13:45;16:57;16:57;0.0;160.0;160.0;4;4;False;zvv-vgl-p-S018;zvv-vgl-i-S018
+S019;extern;gleich;Corcelles NE, Place de la Gare;Beatenberg, Hohlen;14:05;16:46;16:46;0.0;149.0;149.0;4;4;True;zvv-vgl-p-S019;zvv-vgl-i-S019
+S020;extern;gleich;Gstaad;Waldenburg, Station;18:25;22:19;22:19;0.0;234.0;234.0;3;3;True;zvv-vgl-p-S020;zvv-vgl-i-S020
+S021;extern;gleich;Schwarzer Bären;Alt St. Johann, Dorf;13:10;15:08;15:08;0.0;91.0;91.0;2;2;True;zvv-vgl-p-S021;zvv-vgl-i-S021
+S022;extern;gleich;Dietlikon, Brandbachstrasse;Pfäfers, Grosswies;10:15;12:59;12:59;0.0;136.0;136.0;2;2;True;zvv-vgl-p-S022;zvv-vgl-i-S022
+S023;extern;gleich;Rüti ZH, Steinstrasse;Tesserete, Stazione;10:45;14:57;14:57;0.0;201.0;201.0;3;3;True;zvv-vgl-p-S023;zvv-vgl-i-S023
+S024;extern;gleich;Sundlauenen, Pilgerweg;Plan-les-Ouates, Vélodrome;09:00;13:34;13:34;0.0;236.0;236.0;4;4;True;zvv-vgl-p-S024;zvv-vgl-i-S024
+S025;extern;gleich;Mägenwil, Gewerbepark;Merenschwand, Allmend Gut;07:10;08:18;08:18;0.0;42.0;42.0;2;2;True;zvv-vgl-p-S025;zvv-vgl-i-S025
+S026;extern;gleich;Merishausen, Schlauch;Sion, Envol Est;12:25;16:55;16:55;0.0;259.0;259.0;4;4;True;zvv-vgl-p-S026;zvv-vgl-i-S026
+S027;extern;gleiche Fahrten, andere Umsteigewege;Bergdietikon, Vorbühl;Strahlholz;12:40;15:17;15:17;0.0;146.0;146.0;3;3;True;zvv-vgl-p-S027;zvv-vgl-i-S027
+S028;extern;gleich;Evilard, place du village;St. Gallen, St. Fiden Zentrum;18:05;21:16;21:16;0.0;174.0;174.0;2;2;True;zvv-vgl-p-S028;zvv-vgl-i-S028
+S029;extern;gleich;Wikon, Kreuzung;Heerbrugg, Bahnhof;08:35;11:37;11:37;0.0;166.0;166.0;4;4;True;zvv-vgl-p-S029;zvv-vgl-i-S029
+S030;extern;gleich;Wittnau, Mitteldorf;Bern, Holenacker;08:05;10:17;10:17;0.0;112.0;112.0;5;5;True;zvv-vgl-p-S030;zvv-vgl-i-S030
+S031;extern;beide ohne Ergebnis;Goumois, Belfond;Laupersdorf, Bremgarten;13:20;;;;;;;;;zvv-vgl-p-S031;zvv-vgl-i-S031
+S032;extern;gleich;Hub b. Krauchthal,Spritzenhaus;Engi, Dorf;11:55;15:38;15:38;0.0;200.0;200.0;5;5;True;zvv-vgl-p-S032;zvv-vgl-i-S032
+S033;extern;gleich;Vallorbe, La Promenade;Luterbach, Attisholzstrasse;15:35;18:12;18:12;0.0;130.0;130.0;2;2;True;zvv-vgl-p-S033;zvv-vgl-i-S033
+S034;extern;gleich;Grüsch, Danusa;Goldingen, Wolfertingen;07:25;10:31;10:31;0.0;145.0;145.0;4;4;True;zvv-vgl-p-S034;zvv-vgl-i-S034
+S035;extern;gleich;Engelberg, Eien;Lamone-Cadempino, Stazione;18:00;21:46;21:46;0.0;223.0;223.0;3;3;True;zvv-vgl-p-S035;zvv-vgl-i-S035
+S036;extern;gleich;Küblis, Fryegg;Pambio, S. Pietro Chiesa;10:30;14:53;14:53;0.0;250.0;250.0;4;4;True;zvv-vgl-p-S036;zvv-vgl-i-S036
+S037;extern;andere Verbindung, gleiche Ankunft;Schaffhausen, Hornbergstieg;Dietikon, Weidstrasse;17:40;19:39;19:39;0.0;90.0;90.0;3;3;False;zvv-vgl-p-S037;zvv-vgl-i-S037
+S038;extern;gleich;Loderio, Nucleo;La Chaux-de-F, Lycée-Blaise-C;13:30;19:35;19:35;0.0;353.0;353.0;4;4;True;zvv-vgl-p-S038;zvv-vgl-i-S038
+S039;extern;andere Verbindung, gleiche Ankunft;Schwarzenburg, Brüllen;Gossau SG, Zeughausstrasse;12:00;15:26;15:26;0.0;198.0;198.0;4;4;False;zvv-vgl-p-S039;zvv-vgl-i-S039
+S040;extern;gleich;Pfungen, Eskimo;Uznach, Tor;12:35;14:52;14:52;0.0;106.0;106.0;4;4;True;zvv-vgl-p-S040;zvv-vgl-i-S040
+S041;extern;gleich;Weinfelden, Sonnenplatz;Alvaschein, vischnanca;08:40;15:55;15:55;0.0;196.0;196.0;5;5;True;zvv-vgl-p-S041;zvv-vgl-i-S041
+S042;extern;gleich;Biasca, Via ai Grotti;Rothenburg Station, Bhf. Ost;17:45;21:20;21:20;0.0;212.0;212.0;2;2;True;zvv-vgl-p-S042;zvv-vgl-i-S042
+S043;extern;gleich;Tiefencastel, staziun;Gwatt, Deltapark;14:25;18:37;18:37;0.0;235.0;235.0;4;4;True;zvv-vgl-p-S043;zvv-vgl-i-S043
+S044;extern;gleiche Fahrten, andere Umsteigewege;Zürich, Zypressenstrasse;Meggen, Buchmatt;14:45;16:20;16:20;0.0;92.0;92.0;4;4;True;zvv-vgl-p-S044;zvv-vgl-i-S044
+S045;extern;gleich;Allaman, gare;Bussigny;09:10;10:05;10:05;0.0;34.0;34.0;1;1;True;zvv-vgl-p-S045;zvv-vgl-i-S045
+S046;extern;gleich;Hauptwil;Aarau, Wöschnauring;10:25;12:58;12:58;0.0;148.0;148.0;2;2;True;zvv-vgl-p-S046;zvv-vgl-i-S046
+S047;extern;gleich;Gommiswald, Alpenblick;Lenzerheide/Lai, Skischulplatz;08:00;11:16;11:16;0.0;143.0;143.0;4;4;True;zvv-vgl-p-S047;zvv-vgl-i-S047
+S048;extern;gleich;Zürich, Leutschenbach;Asuel, La Malcôte;10:55;14:58;14:58;0.0;173.0;173.0;4;4;True;zvv-vgl-p-S048;zvv-vgl-i-S048
+S049;extern;gleich;Bulle, Bouleyres;Maglio di Colla, Paese;10:15;17:23;17:23;0.0;420.0;420.0;6;6;True;zvv-vgl-p-S049;zvv-vgl-i-S049
+S050;extern;gleich;Baar, Geissbüel;Wermatswil, Ledi;13:45;15:08;15:08;0.0;82.0;82.0;3;3;True;zvv-vgl-p-S050;zvv-vgl-i-S050
+S051;extern;gleich;Münsingen, Erlenauweg;Beinwil SO, Oberbeinwil;17:20;08:24;08:24;0.0;162.0;162.0;3;3;True;zvv-vgl-p-S051;zvv-vgl-i-S051
+S052;extern;gleich;Lauterbrunnen, Kirche;Riehen, Martinsrain;18:50;22:32;22:32;0.0;194.0;194.0;6;6;True;zvv-vgl-p-S052;zvv-vgl-i-S052
+S053;extern;andere Verbindung, gleiche Ankunft;La Chaux-de-F, Conservatoire;Uster, Nossikon;11:45;15:06;15:06;0.0;178.0;168.0;5;5;False;zvv-vgl-p-S053;zvv-vgl-i-S053
+S054;extern;gleich;Lausanne, Georgette;Vogorno, San Bartolomeo;08:05;15:35;15:35;0.0;369.0;369.0;3;3;True;zvv-vgl-p-S054;zvv-vgl-i-S054
+S055;extern;gleich;Bendlehn, Bahnhof;Vermes, bif. Tiergarten;08:40;13:25;13:25;0.0;240.0;240.0;4;4;True;zvv-vgl-p-S055;zvv-vgl-i-S055
+S056;extern;gleich;Oberwil b. Zug, Stolzengraben;Egg SZ, Postplatz;06:30;09:02;09:02;0.0;112.0;112.0;4;4;True;zvv-vgl-p-S056;zvv-vgl-i-S056
+S057;extern;gleich;La Chaux-de-Fonds, Chasseral;Dietlikon, Mäenriet;09:50;13:08;13:08;0.0;169.0;169.0;4;4;True;zvv-vgl-p-S057;zvv-vgl-i-S057
+S058;extern;gleich;Samstagern, Zopfschmitten;Val-d'Illiez, Ch. de Pommat;11:55;17:39;17:39;0.0;316.0;316.0;5;5;True;zvv-vgl-p-S058;zvv-vgl-i-S058
+S059;extern;gleich;Unteriberg, Nidlau;Hägendorf, Weinhalden;16:55;20:04;20:04;0.0;155.0;155.0;3;3;True;zvv-vgl-p-S059;zvv-vgl-i-S059
+S060;extern;gleich;Arosa, Seilpark;Genolier, village;18:25;00:48;00:48;0.0;370.0;370.0;6;6;True;zvv-vgl-p-S060;zvv-vgl-i-S060
+S061;extern;gleich;Rekingen AG, Rainächer;Kirchenthurnen, Dorf;13:35;16:44;16:44;0.0;175.0;175.0;5;5;True;zvv-vgl-p-S061;zvv-vgl-i-S061
+S062;extern;gleich;Fischenthal, Schmittenbach;Porrentruy, Etang Corbat;07:30;11:39;11:39;0.0;245.0;245.0;5;5;True;zvv-vgl-p-S062;zvv-vgl-i-S062
+S063;extern;gleich;Zürich, Saatlenstrasse;Sent, Sala;17:30;21:39;21:39;0.0;207.0;207.0;4;4;True;zvv-vgl-p-S063;zvv-vgl-i-S063
+S064;extern;gleich;Bözberg, Mittlerer Hafen;Poliez-Pittet, Grands-Champs;14:10;17:54;17:54;0.0;192.0;192.0;3;3;True;zvv-vgl-p-S064;zvv-vgl-i-S064
+S065;extern;gleich;Kandersteg, Bahnhof;Sion, Corbassière;11:40;14:10;14:10;0.0;92.0;92.0;2;2;True;zvv-vgl-p-S065;zvv-vgl-i-S065
+S066;extern;gleich;St. Niklausen OW, Haueti;Genève, Dôle;09:40;14:04;14:04;0.0;245.0;245.0;5;5;True;zvv-vgl-p-S066;zvv-vgl-i-S066
+S067;extern;gleich;Paradiso, La Sguancia;Boudry, Praz;12:40;19:38;19:38;0.0;361.0;361.0;6;6;True;zvv-vgl-p-S067;zvv-vgl-i-S067
+S068;extern;gleiche Fahrten, andere Umsteigewege;Silenen, Dägerlohn;Chur, Araschgerrank;15:15;18:36;18:36;0.0;199.0;199.0;4;4;True;zvv-vgl-p-S068;zvv-vgl-i-S068
+S069;extern;gleich;Morges, Bief;Erdmannlistein;15:50;19:23;19:23;0.0;193.0;193.0;4;4;True;zvv-vgl-p-S069;zvv-vgl-i-S069
+S070;extern;gleich;Vucherens, église;Aeugst a.A., Höchweg;10:05;13:52;13:52;0.0;227.0;227.0;6;6;True;zvv-vgl-p-S070;zvv-vgl-i-S070
+S071;extern;gleich;Wetzikon ZH, Zentrum;Saanen, Bellerivestrasse;12:15;16:05;16:05;0.0;229.0;229.0;4;4;True;zvv-vgl-p-S071;zvv-vgl-i-S071
+S072;extern;beide ohne Ergebnis;Scuol, San Jon;Praratoud, Laiterie;15:25;;;;;;;;;zvv-vgl-p-S072;zvv-vgl-i-S072
+S073;extern;gleich;Unterzollikofen, Bahnhof;Spiegel, Jurablick;15:20;16:13;16:13;0.0;42.0;42.0;2;2;True;zvv-vgl-p-S073;zvv-vgl-i-S073
+S074;extern;gleich;Bigogno, Cappella di Bigogno;Reiden, Sonne;17:35;22:53;22:53;0.0;265.0;265.0;2;2;True;zvv-vgl-p-S074;zvv-vgl-i-S074
+S075;extern;gleich;Villy;Villars-sur-Glâne, Berra;09:35;11:48;11:48;0.0;129.0;129.0;3;3;True;zvv-vgl-p-S075;zvv-vgl-i-S075
+S076;extern;gleich;Derendingen, Freiheit;Törbel, Zen Springen;16:25;09:10;09:10;0.0;190.0;190.0;4;4;True;zvv-vgl-p-S076;zvv-vgl-i-S076
+S077;extern;gleich;Rothenburg, Flecken;Kreuzlingen, Egelsee;08:55;11:54;11:54;0.0;164.0;164.0;3;3;True;zvv-vgl-p-S077;zvv-vgl-i-S077
+S078;extern;gleich;Oberembrach, Dorf;Les Bayards, gare;08:40;12:38;12:38;0.0;210.0;210.0;3;3;True;zvv-vgl-p-S078;zvv-vgl-i-S078
+S079;extern;gleich;Vaulruz, village;Argnou (Ayent), d'en Haut;17:55;21:19;21:19;0.0;194.0;194.0;3;3;True;zvv-vgl-p-S079;zvv-vgl-i-S079
+S080;extern;gleich;Bulle, Les Mosseires;Vufflens-la-Ville, gare;14:00;15:53;15:53;0.0;103.0;103.0;3;3;True;zvv-vgl-p-S080;zvv-vgl-i-S080
+S081;extern;gleich;Lonay, Grassiaz;St. Gallen, Seeblick;09:45;14:20;14:20;0.0;250.0;250.0;4;4;True;zvv-vgl-p-S081;zvv-vgl-i-S081
+S082;extern;gleich;Sion, Entrepôts;Frauenfeld, Kurzfeld;10:30;14:20;14:20;0.0;213.0;213.0;5;5;True;zvv-vgl-p-S082;zvv-vgl-i-S082
+S083;extern;gleich;Villaraboud, école;Mühlehorn, Beerenboden;18:45;23:43;23:43;0.0;293.0;293.0;4;4;True;zvv-vgl-p-S083;zvv-vgl-i-S083
+S084;extern;gleich;Campo (VMaggia), Ganelle;Bilten, Linth-Escherstrasse;18:25;15:37;15:37;0.0;374.0;374.0;8;8;True;zvv-vgl-p-S084;zvv-vgl-i-S084
+S085;extern;andere Verbindung, gleiche Ankunft;Ringgenberg (See);Hinwil, Hinwil Center West;08:50;12:23;12:23;0.0;198.0;198.0;6;6;False;zvv-vgl-p-S085;zvv-vgl-i-S085
+S086;extern;gleich;Chur, Rätusstrasse;Bernex, Loëx Hôpital;15:40;21:07;21:07;0.0;311.0;311.0;5;5;True;zvv-vgl-p-S086;zvv-vgl-i-S086
+S087;extern;beide ohne Ergebnis;Les Montuires;Gampelen, Bahnhofstrasse;14:45;;;;;;;;;zvv-vgl-p-S087;zvv-vgl-i-S087
+S088;extern;andere Verbindung, gleiche Ankunft;Gelterkinden, Schwimmbad;Flumserberg Saxli, Saxlirank;14:15;12:14;12:14;0.0;182.0;182.0;5;5;False;zvv-vgl-p-S088;zvv-vgl-i-S088
+S089;extern;gleich;Haltikon, Kapelle;Hoch-Ybrig, Talst. Weglosen;10:40;14:36;14:36;0.0;146.0;146.0;3;3;True;zvv-vgl-p-S089;zvv-vgl-i-S089
+S090;extern;gleich;Bottmingen, Blauenstrasse;Champ-du-Moulin;11:45;14:57;14:57;0.0;134.0;134.0;4;4;True;zvv-vgl-p-S090;zvv-vgl-i-S090
+S091;extern;gleich;Bad Ragaz, Dorfbad;Cugy VD, Cavenette;18:20;23:56;23:56;0.0;277.0;277.0;4;4;True;zvv-vgl-p-S091;zvv-vgl-i-S091
+S092;extern;gleich;S. Maria Maggiore;Corippo, Pontid;10:25;14:06;14:06;0.0;114.0;114.0;2;2;True;zvv-vgl-p-S092;zvv-vgl-i-S092
+S093;extern;gleich;Zürich, Wonnebergstrasse;Davos Wolfgang, Hochgebirgskl.;06:40;09:30;09:30;0.0;168.0;168.0;4;4;True;zvv-vgl-p-S093;zvv-vgl-i-S093
+S094;extern;gleich;L'Orient, Paul Golay;Bözberg, Ursprung;07:30;12:16;12:16;0.0;273.0;273.0;4;4;True;zvv-vgl-p-S094;zvv-vgl-i-S094
+S095;extern;gleich;Kreuzlingen, Granegg;Pratteln, Steinhölzli;12:20;15:32;15:32;0.0;185.0;185.0;4;4;True;zvv-vgl-p-S095;zvv-vgl-i-S095
+S096;extern;gleich;Conthey, village;Luins, village;15:10;17:40;17:40;0.0;146.0;146.0;3;3;True;zvv-vgl-p-S096;zvv-vgl-i-S096
+S097;extern;beide ohne Ergebnis;Camperio, Alta;Stockhütte (Bergstation);11:00;;;;;;;;;zvv-vgl-p-S097;zvv-vgl-i-S097
+S098;extern;gleich;Achseten, Elsigbach/Luftseilb.;Flims Waldhaus, Camping;18:45;15:38;15:38;0.0;318.0;318.0;4;4;True;zvv-vgl-p-S098;zvv-vgl-i-S098
+S099;extern;gleich;Oberkirch LU, Zum gold. Wagen;Lancy-Pont-Rouge;09:40;13:21;13:21;0.0;202.0;202.0;3;3;True;zvv-vgl-p-S099;zvv-vgl-i-S099
+S100;extern;gleich;Hägendorf, Solothurnerstrasse;Movelier, haut du village;06:40;09:12;09:12;0.0;118.0;118.0;3;3;True;zvv-vgl-p-S100;zvv-vgl-i-S100
+S101;extern;gleich;Seewis-Schmitten;Münchenstein;12:20;15:44;15:44;0.0;190.0;190.0;4;4;True;zvv-vgl-p-S101;zvv-vgl-i-S101
+S102;extern;gleich;St. Gallen, St. Fiden Zentrum;Montfaucon, bif. Les Enfers;09:20;14:11;14:11;0.0;265.0;265.0;5;5;True;zvv-vgl-p-S102;zvv-vgl-i-S102
+S103;extern;gleich;Moudon, L'Ochette;St. Gallen, Berneggstrasse;14:35;19:12;19:12;0.0;226.0;226.0;6;6;True;zvv-vgl-p-S103;zvv-vgl-i-S103
+S104;extern;gleich;Uetikon am See, Rundi;Sedrun, Niregl;17:40;21:27;21:27;0.0;220.0;220.0;4;4;True;zvv-vgl-p-S104;zvv-vgl-i-S104
+S105;extern;gleich;Frutigen, Meise;Evionnaz, grande salle;11:25;16:15;16:15;0.0;246.0;246.0;4;4;True;zvv-vgl-p-S105;zvv-vgl-i-S105
+S106;extern;gleich;Les Giettes, La Loëx;Piotta, Via Centrale Ritom;11:40;17:15;17:15;0.0;326.0;326.0;5;5;True;zvv-vgl-p-S106;zvv-vgl-i-S106
+S107;extern;gleich;Hüttwilen, Kalchrain;Ruggell, Rössleplatz;18:25;21:54;21:54;0.0;171.0;171.0;7;7;True;zvv-vgl-p-S107;zvv-vgl-i-S107
+S108;extern;INT früher;Zürich, Chinagarten;Diesse, village;14:55;18:15;17:16;-59.0;135.0;135.0;4;4;False;zvv-vgl-p-S108;zvv-vgl-i-S108
+S109;extern;gleich;Luzern, Friedental;Vaz/Obervaz, Muldain;06:40;10:18;10:18;0.0;213.0;213.0;4;4;True;zvv-vgl-p-S109;zvv-vgl-i-S109
+S110;extern;gleich;Kreuzboden;Wohlen AG, Bahnhof;10:45;15:13;15:13;0.0;215.0;215.0;4;4;True;zvv-vgl-p-S110;zvv-vgl-i-S110
+S111;extern;gleich;Laufen;Grüsch, Salätschis;11:50;15:07;15:07;0.0;186.0;186.0;3;3;True;zvv-vgl-p-S111;zvv-vgl-i-S111
+S112;extern;gleich;Wetzikon ZH, Haldenstrasse;Seewis-Pardisla, Bahnhof;15:20;17:38;17:38;0.0;132.0;132.0;5;5;True;zvv-vgl-p-S112;zvv-vgl-i-S112
+S113;extern;gleich;Chiasso, Piazza Indipendenza;Etoy, En Folliar;11:45;18:06;18:06;0.0;371.0;371.0;4;4;True;zvv-vgl-p-S113;zvv-vgl-i-S113
+S114;extern;andere Verbindung, gleiche Ankunft;Wettswil a.A., Beerimoos;Bratsch, Dorf;08:50;14:56;14:56;0.0;222.0;222.0;4;4;False;zvv-vgl-p-S114;zvv-vgl-i-S114
+S115;extern;gleich;Thun, Waisenhausstrasse;Biel/Bienne, Badhausstrasse;11:00;12:44;12:44;0.0;83.0;83.0;3;3;True;zvv-vgl-p-S115;zvv-vgl-i-S115
+S116;extern;gleich;Kilchberg ZH, Gottlieb-Binder;Lugano FLP;12:35;15:52;15:52;0.0;195.0;195.0;2;2;True;zvv-vgl-p-S116;zvv-vgl-i-S116
+S117;extern;gleich;Rindal, Unterrindal;Brünigen, Gnoll;18:30;10:25;10:25;0.0;256.0;256.0;3;3;True;zvv-vgl-p-S117;zvv-vgl-i-S117
+S118;extern;gleich;Aeschiried, Ebenen;Thalwil, Aubrigstrasse;09:45;12:40;12:40;0.0;161.0;161.0;2;2;True;zvv-vgl-p-S118;zvv-vgl-i-S118
+S119;extern;gleich;La Chaux-de-Fonds, Morgarten;Buchegg, Blumenhaus;16:10;18:18;18:18;0.0;116.0;116.0;4;4;True;zvv-vgl-p-S119;zvv-vgl-i-S119
+S120;extern;gleich;Kehrsatz;Balerna, Mezzana;17:05;22:09;22:09;0.0;266.0;266.0;6;6;True;zvv-vgl-p-S120;zvv-vgl-i-S120
+S121;extern;beide ohne Ergebnis;Stoos (Klingenstockbahn);Einsiedeln,Altersheim Langrüti;09:35;;;;;;;;;zvv-vgl-p-S121;zvv-vgl-i-S121
+S122;extern;andere Verbindung, gleiche Ankunft;Zürich, Hügelstrasse;Riggisberg, Hasli;09:55;12:30;12:30;0.0;137.0;137.0;5;5;False;zvv-vgl-p-S122;zvv-vgl-i-S122
+S123;extern;andere Verbindung, gleiche Ankunft;Campocologno;Zug, Weinberghöhe;08:15;15:16;15:16;0.0;369.0;369.0;5;5;False;zvv-vgl-p-S123;zvv-vgl-i-S123
+S124;extern;gleich;Châtonnaye, Pré Terrapon;Nenzlingen, Unterdorf;14:05;17:12;17:12;0.0;184.0;184.0;5;5;True;zvv-vgl-p-S124;zvv-vgl-i-S124
+S125;extern;gleich;Blatten b. Naters, Soll;Flims Dorf, Wohnheim Plaids;10:35;15:34;15:34;0.0;288.0;288.0;4;4;True;zvv-vgl-p-S125;zvv-vgl-i-S125
+S126;extern;gleich;Andermatt, Altkirch;Riehen, Habermatten;07:20;11:24;11:24;0.0;222.0;222.0;4;4;True;zvv-vgl-p-S126;zvv-vgl-i-S126
+S127;extern;gleich;Messen, Schulhaus;Triesenberg, Dorfzentrum;13:45;17:42;17:42;0.0;221.0;221.0;5;5;True;zvv-vgl-p-S127;zvv-vgl-i-S127
+S128;extern;gleich;Lantsch/Lenz, Biathlon Arena;Deitingen;07:00;10:38;10:38;0.0;203.0;203.0;4;4;True;zvv-vgl-p-S128;zvv-vgl-i-S128
+S129;extern;gleich;Furi;Senèdes, bif.;11:10;16:02;16:02;0.0;236.0;236.0;4;4;True;zvv-vgl-p-S129;zvv-vgl-i-S129
+S130;extern;gleich;St. Gallen, Theater;Wolfhalden, Lindenberg;11:05;12:12;12:12;0.0;57.0;57.0;2;2;True;zvv-vgl-p-S130;zvv-vgl-i-S130
+S131;extern;gleich;Niederösch, Unterdorf;Spreitenbach, Furttalstrasse;09:50;11:48;11:48;0.0;105.0;105.0;4;4;True;zvv-vgl-p-S131;zvv-vgl-i-S131
+S132;extern;gleich;Oberwil b. Zug, Mülimatt;Wädenswil, Tiefenhof;12:00;13:46;13:46;0.0;65.0;65.0;3;3;True;zvv-vgl-p-S132;zvv-vgl-i-S132
+S133;extern;gleich;Lausanne, Halle de Sébeillon;Hohenrain, Oberebersol;13:50;17:38;17:38;0.0;195.0;195.0;5;5;True;zvv-vgl-p-S133;zvv-vgl-i-S133
+S134;extern;gleich;Bözberg, Oberer Hafen;Balzers, Schlossweg;07:50;10:25;10:25;0.0;134.0;134.0;3;3;True;zvv-vgl-p-S134;zvv-vgl-i-S134
+S135;extern;gleich;Steffisburg, Dorf;Alpe des Chaux, Frience;06:40;11:05;11:05;0.0;208.0;208.0;4;4;True;zvv-vgl-p-S135;zvv-vgl-i-S135
+S136;extern;gleich;Furtschellas Mittelstation;Wollerau, Wyssenfluh;15:30;20:23;20:23;0.0;263.0;263.0;7;7;True;zvv-vgl-p-S136;zvv-vgl-i-S136
+S137;extern;gleich;Hergiswil NW, Dorfhaldenstr.;Siebnen, Bettnau;15:55;18:41;18:41;0.0;149.0;149.0;5;5;True;zvv-vgl-p-S137;zvv-vgl-i-S137
+S138;extern;gleich;Wald ZH, Binzholz;Aarau, Hans-Hässig-Strasse;07:55;10:28;10:28;0.0;126.0;126.0;4;4;True;zvv-vgl-p-S138;zvv-vgl-i-S138
+S139;extern;gleich;Dottikon-Dintikon;Küsnacht ZH, Himmelistrasse;16:10;17:24;17:24;0.0;64.0;64.0;3;3;True;zvv-vgl-p-S139;zvv-vgl-i-S139
+S140;extern;gleich;Sion, Clinique;Montricher, gare;11:40;14:26;14:26;0.0;162.0;162.0;4;4;True;zvv-vgl-p-S140;zvv-vgl-i-S140
+S141;extern;gleich;Davos Dorf, Bahnhof;St. Gallen, Rotmonten;11:20;14:23;14:23;0.0;168.0;168.0;2;2;True;zvv-vgl-p-S141;zvv-vgl-i-S141
+S142;extern;beide ohne Ergebnis;Spiegel, Hohliebe;Stein (Obersaxen);14:00;;;;;;;;;zvv-vgl-p-S142;zvv-vgl-i-S142
+S143;extern;gleich;Autigny, Café de l'Ecu;Thun, Scherzligen/Schadau;11:45;13:33;13:33;0.0;99.0;99.0;4;4;True;zvv-vgl-p-S143;zvv-vgl-i-S143
+S144;extern;gleich;Putz, Dorf;Massagno, Vicolo Vecchio;12:50;17:38;17:38;0.0;246.0;246.0;3;3;True;zvv-vgl-p-S144;zvv-vgl-i-S144
+S145;extern;gleich;Ascona, Moscia;Zürich, Friedhof Hönggerberg;10:15;15:06;15:06;0.0;197.0;197.0;3;3;True;zvv-vgl-p-S145;zvv-vgl-i-S145
+S146;extern;gleich;Rümikon AG, Bahnhof;Bennau, Wettertannen;15:35;18:16;18:16;0.0;157.0;157.0;4;4;True;zvv-vgl-p-S146;zvv-vgl-i-S146
+S147;extern;gleich;Russo, Ai Mundaa;Mauren FL, Freihof;13:40;20:20;20:20;0.0;334.0;334.0;6;6;True;zvv-vgl-p-S147;zvv-vgl-i-S147
+S148;extern;gleiche Fahrten, andere Umsteigewege;Binz bei Maur, Bautacher;Braunau, Hittingen;13:20;15:39;15:39;0.0;99.0;99.0;4;4;True;zvv-vgl-p-S148;zvv-vgl-i-S148
+S149;extern;gleich;Chesalles-sur-Moudon;Schmitten FR;09:00;13:43;13:43;0.0;93.0;93.0;2;2;True;zvv-vgl-p-S149;zvv-vgl-i-S149
+S150;extern;gleich;Wohlen AG, Durisolstrasse;Basel, Stücki;12:05;14:49;14:49;0.0;111.0;111.0;4;4;True;zvv-vgl-p-S150;zvv-vgl-i-S150
+S151;extern;gleich;Auvernier (bateau);Buchs-Dällikon;07:35;10:37;10:37;0.0;178.0;178.0;3;3;True;zvv-vgl-p-S151;zvv-vgl-i-S151
+S152;extern;gleich;Uzwil, Sonnenbergstrasse;Kreuzlingen Hafen, Bahnhof;11:25;12:49;12:49;0.0;82.0;82.0;2;2;True;zvv-vgl-p-S152;zvv-vgl-i-S152
+S153;extern;gleich;Linthal, Bahnhof;Veysonnaz, La Ramuge;09:10;15:22;15:22;0.0;342.0;342.0;3;3;True;zvv-vgl-p-S153;zvv-vgl-i-S153
+S154;extern;gleich;Liesberg, Riederwald;Heimenschwand, Kuhstelle;13:45;17:55;17:55;0.0;184.0;184.0;3;3;True;zvv-vgl-p-S154;zvv-vgl-i-S154
+S155;extern;andere Verbindung, gleiche Ankunft;Brunnenthal, Dorf;Ruggell, Sennerei;16:45;20:46;20:46;0.0;231.0;231.0;7;7;False;zvv-vgl-p-S155;zvv-vgl-i-S155
+S156;extern;andere Verbindung, gleiche Ankunft;Château-d'Oex, Le Petit-Pré;Oberengstringen, Paradies;17:20;22:00;22:00;0.0;256.0;256.0;6;6;False;zvv-vgl-p-S156;zvv-vgl-i-S156
+S157;extern;gleich;St-Martin FR, Le Jordil;Bellinzona, Parco Giochi;06:40;12:59;12:59;0.0;347.0;347.0;4;4;True;zvv-vgl-p-S157;zvv-vgl-i-S157
+S158;extern;gleich;Mutten, Stafel;Cressier FR;07:50;14:10;14:10;0.0;290.0;290.0;5;5;True;zvv-vgl-p-S158;zvv-vgl-i-S158
+S159;extern;gleich;Lonay, collège sud;Himmelried, Dorf;17:40;21:12;21:12;0.0;185.0;185.0;5;5;True;zvv-vgl-p-S159;zvv-vgl-i-S159
+S160;extern;gleich;Triesenberg, Güetli;Premier, croisée de Forel;17:30;13:09;13:09;0.0;329.0;329.0;6;6;True;zvv-vgl-p-S160;zvv-vgl-i-S160
+S161;extern;gleich;Kirchberg SG, Remis;Rothenburg, Eichenring;09:20;14:53;14:53;0.0;168.0;168.0;5;5;True;zvv-vgl-p-S161;zvv-vgl-i-S161
+S162;extern;gleich;St-Prex, gare sud;Montagnola, Il Maggio;14:30;21:24;21:24;0.0;380.0;380.0;3;3;True;zvv-vgl-p-S162;zvv-vgl-i-S162
+S163;extern;gleich;Gstaad, Eggli Talstation;Kleinwangen, Ferren;14:30;19:18;19:18;0.0;275.0;275.0;7;7;True;zvv-vgl-p-S163;zvv-vgl-i-S163
+S164;extern;gleich;Waldstatt;Meierskappel, Robmatt;11:05;14:25;14:25;0.0;154.0;154.0;3;3;True;zvv-vgl-p-S164;zvv-vgl-i-S164
+S165;extern;gleich;Dietlikon, Rebackerweg;Abtwil SG, Gemeindehaus;15:55;17:51;17:51;0.0;86.0;86.0;3;3;True;zvv-vgl-p-S165;zvv-vgl-i-S165
+S166;extern;gleich;La Tour-de-Trême, Le Closalet;Baden;13:00;15:37;15:37;0.0;153.0;153.0;2;2;True;zvv-vgl-p-S166;zvv-vgl-i-S166
+S167;extern;gleich;Viano, Paese;Adelboden, Chäli;07:35;16:33;16:33;0.0;538.0;538.0;8;8;True;zvv-vgl-p-S167;zvv-vgl-i-S167
+S168;extern;gleich;Bellinzona, Via Gerretta;Magadino-Vira, Stazione;16:40;17:35;17:35;0.0;52.0;52.0;3;3;True;zvv-vgl-p-S168;zvv-vgl-i-S168
+S169;extern;gleich;Lüscherz, Post;Avry-sur-Matran, école;12:45;14:53;14:53;0.0;125.0;125.0;2;2;True;zvv-vgl-p-S169;zvv-vgl-i-S169
+S170;extern;andere Verbindung, gleiche Ankunft;Rüschlikon, Schlossstrasse;Schleinikon, Gemeindehaus;06:35;07:58;07:58;0.0;70.0;70.0;3;3;False;zvv-vgl-p-S170;zvv-vgl-i-S170
+S171;extern;gleich;La Tour-de-Peilz,av. des Alpes;Grenchen, Holzerhütte;12:45;15:27;15:27;0.0;153.0;153.0;4;4;True;zvv-vgl-p-S171;zvv-vgl-i-S171
+S172;extern;beide ohne Ergebnis;Splügenpass, Berghaus;Hasliberg Hohfluh, Bodemli;11:55;;;;;;;;;zvv-vgl-p-S172;zvv-vgl-i-S172
+S173;extern;gleich;Reigoldswil, Linde;Buhwil, Dorf;13:40;17:21;17:21;0.0;199.0;199.0;3;3;True;zvv-vgl-p-S173;zvv-vgl-i-S173
+S174;extern;gleich;Glattfelden, Eichhölzli;Uzwil, Gupfenstrasse;10:45;12:11;12:11;0.0;86.0;86.0;4;4;True;zvv-vgl-p-S174;zvv-vgl-i-S174
+S175;extern;gleich;Riehen, Auf dem Rücken;Landeyeux;13:05;16:12;16:12;0.0;184.0;184.0;5;5;True;zvv-vgl-p-S175;zvv-vgl-i-S175
+S176;extern;gleich;St. Antönien, Meierhof;Clarens;10:15;15:49;15:49;0.0;312.0;312.0;7;7;True;zvv-vgl-p-S176;zvv-vgl-i-S176
+S177;extern;gleich;Luchsingen-Hätzingen;Villarlod, poste;06:45;10:44;10:44;0.0;233.0;233.0;3;3;True;zvv-vgl-p-S177;zvv-vgl-i-S177
+S178;extern;gleich;Wimmis, Brodhüsi;Chermignon, Diogne;11:30;13:21;13:21;0.0;111.0;111.0;3;3;True;zvv-vgl-p-S178;zvv-vgl-i-S178
+S179;extern;gleich;Alosen, Schmidte;Stüsslingen, Garage;13:30;16:07;16:07;0.0;138.0;138.0;5;5;True;zvv-vgl-p-S179;zvv-vgl-i-S179
+S180;extern;gleich;Chesalles-sur-Moudon;Martigny-Combe, Drapeau Suisse;17:40;12:23;12:23;0.0;224.0;224.0;3;3;True;zvv-vgl-p-S180;zvv-vgl-i-S180
+S181;extern;beide ohne Ergebnis;Crans-Montana, Plans Mayens;Düdingen, Bahnhof;09:25;;;;;;;;;zvv-vgl-p-S181;zvv-vgl-i-S181
+S182;extern;gleich;Flawil, Lindengut;Rochers-de-Naye;08:00;10:22;10:22;0.0;310.0;310.0;2;2;True;zvv-vgl-p-S182;zvv-vgl-i-S182
+S183;extern;gleich;Wiggen, Unterbach;Wilen bei Wollerau, Bahnhof;13:40;16:25;16:25;0.0;136.0;136.0;5;5;True;zvv-vgl-p-S183;zvv-vgl-i-S183
+S184;extern;gleich;Tentlingen, Dürrenberg;Ennetbürgen, Strandbad;11:35;14:40;14:40;0.0;157.0;157.0;3;3;True;zvv-vgl-p-S184;zvv-vgl-i-S184
+S185;extern;gleich;Ladir, vitg;Breitenbach, TCS Rastplatz;18:25;23:15;23:15;0.0;249.0;249.0;5;5;True;zvv-vgl-p-S185;zvv-vgl-i-S185
+S186;extern;gleich;Quinto, Paese;Daro, Via Malmera;13:35;15:12;15:12;0.0;84.0;84.0;2;2;True;zvv-vgl-p-S186;zvv-vgl-i-S186
+S187;extern;gleich;Breganzona, Medi;Eptingen, Edelweiss;16:30;21:21;21:21;0.0;275.0;275.0;3;3;True;zvv-vgl-p-S187;zvv-vgl-i-S187
+S188;extern;gleich;Piano Stampa, Farera;Speicher;07:55;13:32;13:32;0.0;324.0;324.0;4;4;True;zvv-vgl-p-S188;zvv-vgl-i-S188
+S189;extern;gleich;Corban, bas du village;Kehlhof, Bahnhof;08:45;12:44;12:44;0.0;211.0;211.0;4;4;True;zvv-vgl-p-S189;zvv-vgl-i-S189
+S190;extern;gleich;Stechelberg, Schilthornbahn;Knonau, Bahnhof;16:00;19:48;19:48;0.0;218.0;218.0;4;4;True;zvv-vgl-p-S190;zvv-vgl-i-S190
+S191;extern;gleich;Delémont, Innodel;Au SG, Oberdorf;09:15;13:25;13:25;0.0;235.0;235.0;5;5;True;zvv-vgl-p-S191;zvv-vgl-i-S191
+S192;extern;gleich;Preonzo, Bivio per Claro;Vuiteboeuf, collège;14:05;20:54;20:54;0.0;366.0;366.0;4;4;True;zvv-vgl-p-S192;zvv-vgl-i-S192
+S193;extern;beide ohne Ergebnis;Blonay, gare;Aedermannsdorf, Güggel;09:55;;;;;;;;;zvv-vgl-p-S193;zvv-vgl-i-S193
+S194;extern;andere Verbindung, gleiche Ankunft;Visp, St. Jodern;Dietlikon, Fuchshalde;12:45;16:14;16:14;0.0;183.0;183.0;3;3;False;zvv-vgl-p-S194;zvv-vgl-i-S194
+S195;extern;gleich;Visperterminen, Kellerei;Ischalp (Talst. Jakobshorn);11:35;10:19;10:19;0.0;352.0;352.0;5;5;True;zvv-vgl-p-S195;zvv-vgl-i-S195
+S196;extern;beide ohne Ergebnis;Zug, Bellevueweg;Klöntal, Rhodannenberg;11:40;;;;;;;;;zvv-vgl-p-S196;zvv-vgl-i-S196
+S197;extern;gleich;Cham, Pfad;Gurmels, Kirche;06:40;10:02;10:02;0.0;181.0;181.0;4;4;True;zvv-vgl-p-S197;zvv-vgl-i-S197
+S198;extern;andere Verbindung, gleiche Ankunft;Wettswil a.A., Moosstrasse;Pully, Verney;13:55;17:07;17:07;0.0;189.0;189.0;3;3;False;zvv-vgl-p-S198;zvv-vgl-i-S198
+S199;extern;gleich;Icogne, Prasserin;Lamone, Posta Vecchia;17:55;01:24;01:24;0.0;366.0;366.0;5;5;True;zvv-vgl-p-S199;zvv-vgl-i-S199
+S200;extern;beide ohne Ergebnis;Sonlerto (Bavona);Aven, La Croix;09:45;;;;;;;;;zvv-vgl-p-S200;zvv-vgl-i-S200
+S201;extern;gleich;Fornet-Dessous, bif. Pré-Piat;Davos Dorf, Solaria;13:35;19:38;19:38;0.0;327.0;327.0;5;5;True;zvv-vgl-p-S201;zvv-vgl-i-S201
+S202;extern;gleich;Vitznau, Unteraltdorf;Couvet;14:35;18:14;18:14;0.0;213.0;213.0;4;4;True;zvv-vgl-p-S202;zvv-vgl-i-S202
+S203;extern;gleich;Ilanz, Grüneck;Lupfig, Bahnhof;17:50;21:20;21:20;0.0;183.0;183.0;4;4;True;zvv-vgl-p-S203;zvv-vgl-i-S203
+S204;extern;beide ohne Ergebnis;Parsonz, Radons;Orbe, Suchet;07:50;;;;;;;;;zvv-vgl-p-S204;zvv-vgl-i-S204
+S205;extern;gleich;Les Chavannes-sous-Romont;Frauenfeld, Zeughausstrasse;15:10;18:20;18:20;0.0;179.0;179.0;3;3;True;zvv-vgl-p-S205;zvv-vgl-i-S205
+S206;extern;gleich;Fällanden, Jugendherberge;Ponte Cremenaga, Roncaccio;11:40;15:20;15:20;0.0;217.0;217.0;4;4;True;zvv-vgl-p-S206;zvv-vgl-i-S206
+S207;extern;gleich;Hofstetten b. B., Holzkuhplatz;Schmerikon;18:30;22:41;22:41;0.0;212.0;212.0;6;6;True;zvv-vgl-p-S207;zvv-vgl-i-S207
+S208;extern;gleich;St-Sulpice VD (lac);Marin-Epagnier, Marin Centre;09:25;11:18;11:18;0.0;102.0;102.0;2;2;True;zvv-vgl-p-S208;zvv-vgl-i-S208
+S209;extern;gleich;Basel, Tinguely Museum;Thörishaus Station;16:15;18:03;18:03;0.0;108.0;108.0;2;2;True;zvv-vgl-p-S209;zvv-vgl-i-S209
+S210;extern;gleich;Le Prévoux, Bas Du Prévoux;Meilen;17:25;21:27;21:27;0.0;216.0;216.0;4;4;True;zvv-vgl-p-S210;zvv-vgl-i-S210
+S211;extern;gleich;Kandersteg;Hasle LU, Büelweid;13:45;17:01;17:01;0.0;167.0;167.0;2;2;True;zvv-vgl-p-S211;zvv-vgl-i-S211
+S212;extern;andere Verbindung, gleiche Ankunft;Schlatt ZH, Unterschlatt;Gaggio, Paese;09:10;14:57;14:57;0.0;313.0;313.0;4;4;False;zvv-vgl-p-S212;zvv-vgl-i-S212
+S213;extern;gleich;Ottenbach, Rigiblick;Rorschach, Langmoosstrasse;14:10;17:05;17:05;0.0;151.0;151.0;4;4;True;zvv-vgl-p-S213;zvv-vgl-i-S213
+S214;extern;INT später;Zürich, Förrlibuckstrasse;Studen BE;17:15;19:28;19:30;2.0;131.0;101.0;3;2;False;zvv-vgl-p-S214;zvv-vgl-i-S214
+S215;extern;gleich;Cheseaux-N., gymnase d'Yverdon;Rheinsulz, Dorf;17:25;11:14;11:14;0.0;210.0;210.0;4;4;True;zvv-vgl-p-S215;zvv-vgl-i-S215
+S216;extern;beide ohne Ergebnis;Dornach, Ober-Erli;Pochtenalp, Abzw. Waldrand;17:00;;;;;;;;;zvv-vgl-p-S216;zvv-vgl-i-S216
+S217;extern;gleich;Bourrignon, haut du village;Chur, Lachen;13:55;18:01;18:01;0.0;218.0;218.0;4;4;True;zvv-vgl-p-S217;zvv-vgl-i-S217
+S218;extern;gleich;Haute-Nendaz, station/poste;Flond, Platta Lada;09:25;15:47;15:47;0.0;339.0;339.0;6;6;True;zvv-vgl-p-S218;zvv-vgl-i-S218
+S219;extern;gleich;Tumegl/Tomils, Ortenstein;Trub, Ried;09:00;13:23;13:23;0.0;250.0;250.0;5;5;True;zvv-vgl-p-S219;zvv-vgl-i-S219
+S220;extern;gleich;Yverdon, Champs-Lovats;Bözberg, Linn;15:30;18:28;18:28;0.0;161.0;161.0;3;3;True;zvv-vgl-p-S220;zvv-vgl-i-S220
+S221;extern;gleich;Vallorbe, Le Creux;Kleinlützel, Ring;17:30;12:03;12:03;0.0;165.0;165.0;4;4;True;zvv-vgl-p-S221;zvv-vgl-i-S221
+S222;extern;gleich;Züberwangen, Schulhaus;Othmarsingen, Högern;09:40;11:42;11:42;0.0;117.0;117.0;3;3;True;zvv-vgl-p-S222;zvv-vgl-i-S222
+S223;extern;gleich;Cuolm Sura (Valata);Eich, Seematt;07:30;13:53;13:53;0.0;246.0;246.0;6;6;True;zvv-vgl-p-S223;zvv-vgl-i-S223
+S224;extern;gleich;Lausanne, gare;Mamishaus, Abzw. Borbezried;15:35;17:53;17:53;0.0;134.0;134.0;2;2;True;zvv-vgl-p-S224;zvv-vgl-i-S224
+S225;extern;gleich;Kreuzlingen, Löwenstrasse;Thônex, Pont-Bochet;09:40;15:08;15:08;0.0;303.0;303.0;4;4;True;zvv-vgl-p-S225;zvv-vgl-i-S225
+S226;extern;gleich;Tägerschen;Herisau, Tüfi;12:50;13:55;13:55;0.0;58.0;58.0;3;3;True;zvv-vgl-p-S226;zvv-vgl-i-S226
+S227;extern;gleich;Genève-Champel, gare;Lenk, Boden Zentrum;18:05;22:31;22:31;0.0;261.0;261.0;4;4;True;zvv-vgl-p-S227;zvv-vgl-i-S227
+S228;extern;beide ohne Ergebnis;Laupen BE, Betagtenzentrum;Gigerwald, Restaurant;13:50;;;;;;;;;zvv-vgl-p-S228;zvv-vgl-i-S228
+S229;extern;gleich;Surlej, Islas;Lugano, Moncucco Clinica;16:40;22:49;22:49;0.0;318.0;318.0;4;4;True;zvv-vgl-p-S229;zvv-vgl-i-S229
+S230;extern;gleich;Vuisternens-dt-Romont, foyer;Landquart, Schulhaus Ried;09:00;12:52;12:52;0.0;216.0;216.0;4;4;True;zvv-vgl-p-S230;zvv-vgl-i-S230
+S231;extern;gleich;Münsingen, Bärenmatte;Ilanz, Via Santeri;18:25;22:47;22:47;0.0;230.0;230.0;4;4;True;zvv-vgl-p-S231;zvv-vgl-i-S231
+S232;extern;gleich;Oberstocken, Kreuzgasse;Soral, église;07:00;10:58;10:58;0.0;235.0;235.0;4;4;True;zvv-vgl-p-S232;zvv-vgl-i-S232
+S233;extern;gleich;Luzern, Klinik St. Anna;Odogno, Piana;07:55;11:39;11:39;0.0;219.0;219.0;4;4;True;zvv-vgl-p-S233;zvv-vgl-i-S233
+S234;extern;beide ohne Ergebnis;Le Châble VS, Le Tarpin;Melano, Al Ponte;18:55;;;;;;;;;zvv-vgl-p-S234;zvv-vgl-i-S234
+S235;extern;gleich;L'Abergement, village;Spiringen, Glätti;12:50;18:06;18:06;0.0;292.0;292.0;4;4;True;zvv-vgl-p-S235;zvv-vgl-i-S235
+S236;extern;gleich;Schaffhausen, Ebnatring;Bolligen, Stockeren;15:30;18:32;18:32;0.0;154.0;154.0;5;5;True;zvv-vgl-p-S236;zvv-vgl-i-S236
+S237;extern;gleich;Concise;Villeneuve VD, Poterlaz;13:45;16:02;16:02;0.0;77.0;77.0;3;3;True;zvv-vgl-p-S237;zvv-vgl-i-S237
+S238;extern;gleich;Langnau i.E., Hirschenplatz;Rothenthurm, Biberegg;17:55;20:12;20:12;0.0;135.0;135.0;3;3;True;zvv-vgl-p-S238;zvv-vgl-i-S238
+S239;extern;gleich;Wallisellen, Glatt (Tram);Pfäfers, Grosswies;07:10;09:53;09:53;0.0;128.0;128.0;3;3;True;zvv-vgl-p-S239;zvv-vgl-i-S239
+S240;extern;gleich;Bern, Bümpliz Unterführung;Unterlunkhofen, Mühlegg;15:05;17:11;17:11;0.0;113.0;113.0;4;4;True;zvv-vgl-p-S240;zvv-vgl-i-S240
+S241;extern;gleich;Versoix, Stand de tir;Solothurn, Baseltor;17:55;21:19;21:19;0.0;183.0;183.0;5;5;True;zvv-vgl-p-S241;zvv-vgl-i-S241
+S242;extern;beide ohne Ergebnis;Thônex, Sous-Moulin;Andeer, posta;18:35;;;;;;;;;zvv-vgl-p-S242;zvv-vgl-i-S242
+S243;extern;gleich;La Plaine, gare;Erstfeld, Lindenried;13:40;19:11;19:11;0.0;295.0;295.0;3;3;True;zvv-vgl-p-S243;zvv-vgl-i-S243
+S244;extern;gleich;Oberwil b. Zug, Rigiblick;Liestal, Oris;12:30;14:40;14:40;0.0;123.0;123.0;3;3;True;zvv-vgl-p-S244;zvv-vgl-i-S244
+S245;extern;gleich;Glis, Holowistutz;Vuippens, village;18:45;21:52;21:52;0.0;171.0;171.0;3;3;True;zvv-vgl-p-S245;zvv-vgl-i-S245
+S246;extern;gleich;Fornet-Dessus, village;Dorénaz, école;18:55;09:43;09:43;0.0;260.0;260.0;5;5;True;zvv-vgl-p-S246;zvv-vgl-i-S246
+S247;extern;beide ohne Ergebnis;Hemmental, Kreuzweg (Randen);Opfikon, Austrasse;07:05;;;;;;;;;zvv-vgl-p-S247;zvv-vgl-i-S247
+S248;extern;gleich;Fällanden, Neuhus;Enson-la-Fin;18:35;21:48;21:48;0.0;184.0;184.0;5;5;True;zvv-vgl-p-S248;zvv-vgl-i-S248
+S249;extern;INT früher;Prapperot;Veltheim AG, Wildenstein;07:25;14:03;14:01;-2.0;283.0;281.0;4;4;True;zvv-vgl-p-S249;zvv-vgl-i-S249
+S250;extern;gleich;Unterwasser, Chäserrugg Bahn;Ibach, Oberschönenbuch;08:40;11:36;11:36;0.0;176.0;176.0;4;4;True;zvv-vgl-p-S250;zvv-vgl-i-S250
+S251;extern;gleich;Unterentfelden, Am Distelberg;Oftringen, Gilam;13:30;14:29;14:29;0.0;48.0;48.0;2;2;True;zvv-vgl-p-S251;zvv-vgl-i-S251
+S252;extern;gleich;Genève, Gos;St. Gallen, Hodlerstrasse;09:00;13:48;13:48;0.0;279.0;279.0;3;3;True;zvv-vgl-p-S252;zvv-vgl-i-S252
+S253;extern;gleich;Vella, Sumsiaras;Bex-Place-du-Marché;17:25;23:24;23:24;0.0;348.0;348.0;7;7;True;zvv-vgl-p-S253;zvv-vgl-i-S253
+S254;extern;gleich;Oberkirch LU, Schule;Lyss, Seelandweg;07:00;09:49;09:49;0.0;110.0;110.0;4;4;True;zvv-vgl-p-S254;zvv-vgl-i-S254
+S255;extern;gleich;Maur, Aschbach;Salvan, Le Tinderet;10:25;16:16;16:16;0.0;304.0;304.0;5;5;True;zvv-vgl-p-S255;zvv-vgl-i-S255
+S256;extern;gleich;Niederrohrdorf, Oberdorf;Muri AG, Dorf;16:30;17:36;17:36;0.0;57.0;57.0;3;3;True;zvv-vgl-p-S256;zvv-vgl-i-S256
+S257;extern;beide ohne Ergebnis;Savigny, centre;Saanenwald (Saanerslochgrat);16:00;;;;;;;;;zvv-vgl-p-S257;zvv-vgl-i-S257
+S258;extern;gleich;Unteriberg, Twingi;Bärau, Schärischachen;17:40;12:49;12:49;0.0;208.0;208.0;4;4;True;zvv-vgl-p-S258;zvv-vgl-i-S258
+S259;extern;gleich;Bern, Inselspital;Riehen, Dorf;08:25;10:27;10:27;0.0;94.0;94.0;2;2;True;zvv-vgl-p-S259;zvv-vgl-i-S259
+S260;extern;gleich;Luzern, Hermitage;Zug, Weinberghöhe;07:50;08:46;08:46;0.0;54.0;54.0;2;2;True;zvv-vgl-p-S260;zvv-vgl-i-S260
+S261;extern;gleich;Mosogno, Barione;Rigi Kulm;12:55;10:36;10:36;0.0;283.0;283.0;3;3;True;zvv-vgl-p-S261;zvv-vgl-i-S261
+S262;extern;gleich;Arolla, Magine;Mont-Tramelan, La Paule;17:20;14:19;14:19;0.0;307.0;307.0;6;6;True;zvv-vgl-p-S262;zvv-vgl-i-S262
+S263;extern;beide ohne Ergebnis;Lukmanier Passhöhe;Taverne, Carvina;11:25;;;;;;;;;zvv-vgl-p-S263;zvv-vgl-i-S263
+S264;extern;gleich;Crans-Montana, Etoile;Montreux, Marché;16:15;18:04;18:04;0.0;108.0;108.0;3;3;True;zvv-vgl-p-S264;zvv-vgl-i-S264
+S265;extern;gleich;Luzern, Zumbachhof;Ausserberg, Bahnhof;09:35;13:06;13:06;0.0;199.0;199.0;3;3;True;zvv-vgl-p-S265;zvv-vgl-i-S265
+S266;extern;gleich;Waldibrücke, Bahnhof;Villaz-St-Pierre;18:00;20:58;20:58;0.0;136.0;136.0;3;3;True;zvv-vgl-p-S266;zvv-vgl-i-S266
+S267;extern;gleich;Chêne-Bourg, gare;Bovernier;17:00;20:00;20:00;0.0;149.0;149.0;2;2;True;zvv-vgl-p-S267;zvv-vgl-i-S267
+S268;extern;gleich;Baar, Sennweid Schulhaus;Montricher, Grand Faubourg;10:10;15:26;15:26;0.0;291.0;291.0;5;5;True;zvv-vgl-p-S268;zvv-vgl-i-S268
+S269;extern;gleich;St-Imier (funiculaire);Baulmes, Cul de Villars;06:30;08:39;08:39;0.0;126.0;126.0;3;3;True;zvv-vgl-p-S269;zvv-vgl-i-S269
+S270;extern;gleich;Lausanne, Maladière-Lac;Crans-Montana, télé Arnouva;08:35;11:28;11:28;0.0;155.0;155.0;3;3;True;zvv-vgl-p-S270;zvv-vgl-i-S270
+S271;extern;andere Verbindung, gleiche Ankunft;Muraz (Collombey), Raffinerie;Wil SG, Rössli;14:15;19:02;19:02;0.0;285.0;285.0;6;6;False;zvv-vgl-p-S271;zvv-vgl-i-S271
+S272;extern;gleich;Claro, Biv. per Scubiago;Bülach, Glasi;09:30;13:30;13:30;0.0;220.0;220.0;2;2;True;zvv-vgl-p-S272;zvv-vgl-i-S272
+S273;extern;gleich;Niederönz, Eggen;Schaan, Im Duxer;15:05;18:19;18:19;0.0;185.0;185.0;5;5;True;zvv-vgl-p-S273;zvv-vgl-i-S273
+S274;extern;gleich;Bülach, Sonnenhof;Lausanne, Chauderon;15:25;18:32;18:32;0.0;183.0;183.0;4;4;True;zvv-vgl-p-S274;zvv-vgl-i-S274
+S275;extern;gleich;Ibach, Erlen;Muri AG, Dorf;14:15;16:36;16:36;0.0;106.0;106.0;4;4;True;zvv-vgl-p-S275;zvv-vgl-i-S275
+S276;extern;gleich;Buochs, Linden;Hergiswil (See);07:30;08:15;08:15;0.0;32.0;32.0;1;1;True;zvv-vgl-p-S276;zvv-vgl-i-S276
+S277;extern;gleich;Matten b. I., Kesslergasse;Windisch, Löwen;13:15;15:45;15:45;0.0;145.0;145.0;4;4;True;zvv-vgl-p-S277;zvv-vgl-i-S277
+S278;extern;gleich;Altstätten SG, Industriestr.;Chevenez, place la Grangette;18:05;09:26;09:26;0.0;284.0;284.0;4;4;True;zvv-vgl-p-S278;zvv-vgl-i-S278
+S279;extern;gleich;Davos Platz, AO Zentrum;Schaffhausen, Durach;15:15;19:46;19:46;0.0;213.0;213.0;4;4;True;zvv-vgl-p-S279;zvv-vgl-i-S279
+S280;extern;gleich;Triesenberg, Leitawis;Ascharina, Tola;11:00;13:45;13:45;0.0;141.0;141.0;4;4;True;zvv-vgl-p-S280;zvv-vgl-i-S280
+S281;extern;gleich;Teuffenthal b.Thun, Burghalten;Sils/Segl Maria,Chesa Cumünela;11:45;18:29;18:29;0.0;358.0;358.0;5;5;True;zvv-vgl-p-S281;zvv-vgl-i-S281
+S282;extern;gleich;Penthalaz, village;Baar, Bachtalerhöhe;12:55;17:09;17:09;0.0;212.0;212.0;4;4;True;zvv-vgl-p-S282;zvv-vgl-i-S282
+S283;extern;andere Verbindung, gleiche Ankunft;Jonschwil, Kreisel;Romanens, Grotte;12:00;16:38;16:38;0.0;238.0;238.0;5;5;False;zvv-vgl-p-S283;zvv-vgl-i-S283
+S284;extern;gleich;Iffwil, Spritzenhaus;Murten, Merlachfeld;07:40;09:52;09:52;0.0;88.0;88.0;3;3;True;zvv-vgl-p-S284;zvv-vgl-i-S284
+S285;extern;gleich;Chavannes-Les-Forts, La Pierra;Chamby;13:50;15:58;15:58;0.0;104.0;104.0;3;3;True;zvv-vgl-p-S285;zvv-vgl-i-S285
+S286;extern;gleich;Grenchen, Schmelzi;Brugg AG;09:45;11:28;11:28;0.0;83.0;83.0;2;2;True;zvv-vgl-p-S286;zvv-vgl-i-S286
+S287;extern;gleich;Weggis, Neubüel;Sursee, Badrain;07:10;09:07;09:07;0.0;93.0;93.0;3;3;True;zvv-vgl-p-S287;zvv-vgl-i-S287
+S288;extern;gleich;Basel, Clarastrasse;Porrentruy, Ô Vergers d'Ajoie;18:40;20:42;20:42;0.0;121.0;121.0;2;2;True;zvv-vgl-p-S288;zvv-vgl-i-S288
+S289;extern;gleich;Soyhières, La Combe;Brittnau-Wikon;14:10;16:47;16:47;0.0;112.0;112.0;3;3;True;zvv-vgl-p-S289;zvv-vgl-i-S289
+S290;extern;gleich;Lommiswil, Bahnhofstrasse;Monthey, Malévoz;07:00;10:19;10:19;0.0;199.0;199.0;5;5;True;zvv-vgl-p-S290;zvv-vgl-i-S290
+S291;extern;gleich;Herisau, Nordhalde;Iseltwald, am Urfer;10:15;14:20;14:20;0.0;245.0;245.0;5;5;True;zvv-vgl-p-S291;zvv-vgl-i-S291
+S292;extern;gleich;Sugiez, Industrie;Lugaggia, Sureggio;10:10;16:22;16:22;0.0;333.0;333.0;4;4;True;zvv-vgl-p-S292;zvv-vgl-i-S292
+S293;extern;andere Verbindung, gleiche Ankunft;Wil SG, Waldau;Undervelier, Forges;16:35;10:13;10:13;0.0;201.0;201.0;5;5;False;zvv-vgl-p-S293;zvv-vgl-i-S293
+S294;extern;gleich;Cossonay-Ville, La Condémine;Vordemwald, Chratzernstrasse;14:40;19:18;19:18;0.0;208.0;208.0;4;4;True;zvv-vgl-p-S294;zvv-vgl-i-S294
+S295;extern;gleich;La Tour-de-Peilz, Vassin;Guggisberg, Kirchhalten;12:20;16:00;16:00;0.0;166.0;166.0;4;4;True;zvv-vgl-p-S295;zvv-vgl-i-S295
+S296;extern;gleich;Appenzell, Forren;Les Reussilles, La Chaux;16:40;21:25;21:25;0.0;283.0;283.0;5;5;True;zvv-vgl-p-S296;zvv-vgl-i-S296
+S297;extern;gleich;Ascona, Palestre;Les Geneveys-sur-Coffrane,gare;07:45;14:16;14:16;0.0;350.0;350.0;4;4;True;zvv-vgl-p-S297;zvv-vgl-i-S297
+S298;extern;gleich;Bellinzona, Espocentro;Molinis, Dorf;14:50;18:51;18:51;0.0;204.0;204.0;2;2;True;zvv-vgl-p-S298;zvv-vgl-i-S298
+S299;extern;gleich;Rohrbach;Palézieux-Village;08:25;11:13;11:13;0.0;144.0;144.0;3;3;True;zvv-vgl-p-S299;zvv-vgl-i-S299
+S300;extern;gleich;Widen, Imbismatt;Othmarsingen, Rössli;16:45;17:41;17:41;0.0;41.0;41.0;2;2;True;zvv-vgl-p-S300;zvv-vgl-i-S300
+S301;extern;gleich;Niederteufen;Puplinge, Les Petoux;10:40;15:41;15:41;0.0;301.0;301.0;4;4;True;zvv-vgl-p-S301;zvv-vgl-i-S301
+S302;extern;beide ohne Ergebnis;Tortin (Col-des-Gentianes);Zumhof;16:50;;;;;;;;;zvv-vgl-p-S302;zvv-vgl-i-S302
+S303;extern;gleich;Kilchberg ZH, Weinbergstrasse;Muhen Nord, Bahnhof;17:05;18:54;18:54;0.0;83.0;83.0;3;3;True;zvv-vgl-p-S303;zvv-vgl-i-S303
+S304;extern;gleich;Naters, Mehlbaum;Oberdorf NW, Schulhaus;15:20;19:33;19:33;0.0;195.0;195.0;4;4;True;zvv-vgl-p-S304;zvv-vgl-i-S304
+S305;extern;gleich;Einsiedeln, Grotzenmühlestr.;Lenzburg, Fünflinden;16:05;18:11;18:11;0.0;116.0;116.0;4;4;True;zvv-vgl-p-S305;zvv-vgl-i-S305
+S306;extern;gleich;Walterswil BE, Kirche;Ottoberg, Feldhof;17:45;09:51;09:51;0.0;199.0;199.0;4;4;True;zvv-vgl-p-S306;zvv-vgl-i-S306
+S307;extern;gleich;Stadel b. N., Musterplatz;Brusio, Ginetto Deviazione;07:05;14:08;14:08;0.0;393.0;393.0;6;6;True;zvv-vgl-p-S307;zvv-vgl-i-S307
+S308;extern;gleich;Canobbio, Paese;Bürchen, Schigarten;11:20;16:38;16:38;0.0;292.0;292.0;5;5;True;zvv-vgl-p-S308;zvv-vgl-i-S308
+S309;extern;gleich;Merligen, Ralligen;Zufikon Hammergut;08:00;10:37;10:37;0.0;157.0;157.0;3;3;True;zvv-vgl-p-S309;zvv-vgl-i-S309
+S310;extern;gleich;Orsières, gare;Kandersteg, Erika;18:25;21:30;21:30;0.0;165.0;165.0;3;3;True;zvv-vgl-p-S310;zvv-vgl-i-S310
+S311;extern;gleich;Pros da Darlux;Oey, Chirelgand;17:05;14:38;14:38;0.0;325.0;325.0;4;4;True;zvv-vgl-p-S311;zvv-vgl-i-S311
+S312;extern;gleich;Holderbank SO, Steinbruch;Cortivallo, Casa Anziani;15:00;20:10;20:10;0.0;293.0;293.0;4;4;True;zvv-vgl-p-S312;zvv-vgl-i-S312
+S313;extern;gleich;Hombrechtikon, Post;Ingenbohl, Fuchsenen;10:30;12:14;12:14;0.0;102.0;102.0;5;5;True;zvv-vgl-p-S313;zvv-vgl-i-S313
+S314;extern;gleich;Basel Dreispitz;Falera, center;16:30;20:27;20:27;0.0;220.0;220.0;2;2;True;zvv-vgl-p-S314;zvv-vgl-i-S314
+S315;extern;andere Verbindung, gleiche Ankunft;Amriswil, Almensberg;Lamboing, Scierie;13:45;18:16;18:16;0.0;212.0;212.0;4;4;False;zvv-vgl-p-S315;zvv-vgl-i-S315
+S316;extern;gleich;Wil SG, Eggfeld;Solduno, Via S. Martino;09:10;13:58;13:58;0.0;276.0;276.0;4;4;True;zvv-vgl-p-S316;zvv-vgl-i-S316
+S317;extern;gleich;Fiesch, Cheera;Cossonay-Ville;08:00;11:49;11:49;0.0;213.0;213.0;4;4;True;zvv-vgl-p-S317;zvv-vgl-i-S317
+S318;extern;gleich;Vandoeuvres, Crête;Herisau, Müli;11:15;16:23;16:23;0.0;301.0;301.0;5;5;True;zvv-vgl-p-S318;zvv-vgl-i-S318
+S319;extern;gleich;Hergiswil NW, Buolterlistrasse;Schlieren, Geissweid;12:20;14:17;14:17;0.0;110.0;110.0;4;4;True;zvv-vgl-p-S319;zvv-vgl-i-S319
+S320;extern;gleich;Ebikon, Ladengasse;La Sagne;06:35;10:41;10:41;0.0;244.0;244.0;4;4;True;zvv-vgl-p-S320;zvv-vgl-i-S320
+S321;extern;gleich;Gasenried, Erbji;Platta, Fuorns;12:55;12:30;12:30;0.0;376.0;376.0;5;5;True;zvv-vgl-p-S321;zvv-vgl-i-S321
+S322;extern;gleich;Heiligenschwendi, Schulhaus;Hombrechtikon, Tobel;18:00;21:21;21:21;0.0;185.0;185.0;4;4;True;zvv-vgl-p-S322;zvv-vgl-i-S322
+S323;extern;gleich;Ringlikon, Dorf;Martigny, Grandes Maresches;14:15;18:36;18:36;0.0;244.0;244.0;3;3;True;zvv-vgl-p-S323;zvv-vgl-i-S323
+S324;extern;gleich;Minusio, Via ai Colli;Chalais, Bozon;14:45;19:20;19:20;0.0;226.0;226.0;4;4;True;zvv-vgl-p-S324;zvv-vgl-i-S324
+S325;extern;gleich;Delémont, La Deute;Brunnen, Seeschlössli;15:40;19:21;19:21;0.0;191.0;191.0;4;4;True;zvv-vgl-p-S325;zvv-vgl-i-S325
+S326;extern;gleich;Näfels, Krumm;Affoltern a.A., Weinberg;09:30;11:30;11:30;0.0;115.0;115.0;5;5;True;zvv-vgl-p-S326;zvv-vgl-i-S326
+S327;extern;gleich;Oensingen, Leuenfeld;St-Prex, Epondaz;15:10;18:32;18:32;0.0;146.0;146.0;4;4;True;zvv-vgl-p-S327;zvv-vgl-i-S327
+S328;extern;gleich;Oberwil b. Zug, Murpfli;Frasnacht, Rotbuch;10:35;13:37;13:37;0.0;148.0;148.0;3;3;True;zvv-vgl-p-S328;zvv-vgl-i-S328
+S329;extern;gleich;Lausanne, Oiseaux;Rhäzüns;09:05;13:58;13:58;0.0;282.0;282.0;5;5;True;zvv-vgl-p-S329;zvv-vgl-i-S329
+S330;extern;gleich;Rüdlingen, Sandgruben;La Châtagne, Crêt-la Châtagne;12:50;17:14;17:14;0.0;233.0;233.0;6;6;True;zvv-vgl-p-S330;zvv-vgl-i-S330
+S331;extern;gleich;Düdingen, Zelg;Männedorf, Bahnhof;12:20;15:04;15:04;0.0;133.0;133.0;3;3;True;zvv-vgl-p-S331;zvv-vgl-i-S331
+S332;extern;gleich;Villmergen, Birkenweg;Baltschieder, Erb;12:35;16:15;16:15;0.0;164.0;164.0;4;4;True;zvv-vgl-p-S332;zvv-vgl-i-S332
+S333;extern;gleich;Wangelen, Alte Post;Leuk, Bahnhof;17:35;09:21;09:21;0.0;137.0;137.0;3;3;True;zvv-vgl-p-S333;zvv-vgl-i-S333
+S334;extern;gleich;Seeberg BE, Schlüssel;Milez;16:45;10:50;10:50;0.0;270.0;270.0;6;6;True;zvv-vgl-p-S334;zvv-vgl-i-S334
+S335;extern;beide ohne Ergebnis;Frauenfeld, Kirche Kurzdorf;Mätteli;12:45;;;;;;;;;zvv-vgl-p-S335;zvv-vgl-i-S335
+S336;extern;gleich;Bowil;Ayer, Val d'Uccle;17:20;20:21;20:21;0.0;153.0;153.0;5;5;True;zvv-vgl-p-S336;zvv-vgl-i-S336
+S337;extern;gleiche Fahrten, andere Umsteigewege;Winterthur, Hedy Hahnloser;Herisau, Rütihalde;06:45;08:34;08:34;0.0;93.0;93.0;3;3;True;zvv-vgl-p-S337;zvv-vgl-i-S337
+S338;extern;gleich;Troistorrents, Ch. des Bains;Orpund, Zumbach;08:55;12:01;12:01;0.0;186.0;186.0;4;4;True;zvv-vgl-p-S338;zvv-vgl-i-S338
+S339;extern;andere Verbindung, gleiche Ankunft;Henau, Felsegg;Uetendorf, Ischlag;07:25;12:02;12:02;0.0;207.0;207.0;4;4;False;zvv-vgl-p-S339;zvv-vgl-i-S339
+S340;extern;gleich;Zermatt, Kirchbrücke;Kandersteg, Kasernement Bären;18:30;08:59;08:59;0.0;188.0;188.0;3;3;True;zvv-vgl-p-S340;zvv-vgl-i-S340
+S341;extern;gleich;Thun, Scherzligen/Schadau;Genève, Epinettes;08:20;11:29;11:29;0.0;185.0;185.0;3;3;True;zvv-vgl-p-S341;zvv-vgl-i-S341
+S342;extern;gleich;Urdorf, Uitikonerstrasse;Kölliken, Oberdorf;10:00;11:24;11:24;0.0;82.0;82.0;3;3;True;zvv-vgl-p-S342;zvv-vgl-i-S342
+S343;extern;gleich;Chemin, Ecotteaux bif.;Zollikerberg, Sennhof;15:20;19:43;19:43;0.0;260.0;260.0;4;4;True;zvv-vgl-p-S343;zvv-vgl-i-S343
+S344;extern;gleich;Orbe, Champ de la Pierre;Grabs, Spital;17:35;22:05;22:05;0.0;270.0;270.0;5;5;True;zvv-vgl-p-S344;zvv-vgl-i-S344
+S345;extern;andere Verbindung, gleiche Ankunft;Bisisthal, Steinweid;Obersaxen, Meierhof Talstation;13:40;21:11;21:11;0.0;303.0;303.0;5;5;False;zvv-vgl-p-S345;zvv-vgl-i-S345
+S346;extern;gleich;Matzendorf, Schulen;Dübendorf, Bettlistrasse;18:15;19:58;19:58;0.0;96.0;96.0;4;4;True;zvv-vgl-p-S346;zvv-vgl-i-S346
+S347;extern;gleich;Cuolm Sura (Valata);Ei im Emmental;18:45;14:32;14:32;0.0;285.0;285.0;8;8;True;zvv-vgl-p-S347;zvv-vgl-i-S347
+S348;extern;gleich;Weiningen TG, Dorfplatz;Arbon, Stahelplatz;15:50;17:29;17:29;0.0;64.0;64.0;2;2;True;zvv-vgl-p-S348;zvv-vgl-i-S348
+S349;extern;gleich;Altenrhein Schifflände;Massonnens, village;14:00;18:33;18:33;0.0;260.0;260.0;4;4;True;zvv-vgl-p-S349;zvv-vgl-i-S349
+S350;extern;gleich;Rheinau, Klosterplatz;Disentis/Mustér, staziun/posta;15:55;20:11;20:11;0.0;236.0;236.0;4;4;True;zvv-vgl-p-S350;zvv-vgl-i-S350
+S351;extern;gleich;Bevaix, Les Jonchères;Falera, Via Fuorns;13:00;18:07;18:07;0.0;298.0;298.0;3;3;True;zvv-vgl-p-S351;zvv-vgl-i-S351
+S352;extern;gleich;Staad SG Hafenmole;Simplon Pass, Simplonblick;10:10;15:57;15:57;0.0;278.0;278.0;4;4;True;zvv-vgl-p-S352;zvv-vgl-i-S352
+S353;extern;gleich;Pralong, (Val d'Hérémence);Eglisau;12:40;18:42;18:42;0.0;268.0;268.0;5;5;True;zvv-vgl-p-S353;zvv-vgl-i-S353
+S354;extern;andere Verbindung, gleiche Ankunft;Zürich, Altried;Brunnadern, Anker;14:25;16:12;16:12;0.0;92.0;92.0;4;4;False;zvv-vgl-p-S354;zvv-vgl-i-S354
+S355;extern;gleich;Les Bioux, école;Morbio Inferiore, Posta;11:45;19:51;19:51;0.0;437.0;437.0;5;5;True;zvv-vgl-p-S355;zvv-vgl-i-S355
+S356;extern;gleiche Fahrten, andere Umsteigewege;Wallisellen, Haldenstrasse;Dugny;13:45;19:28;19:28;0.0;237.0;237.0;4;4;True;zvv-vgl-p-S356;zvv-vgl-i-S356
+S357;extern;gleich;Walenstadtberg, Reha-Klinik;Bützberg, Tell;09:45;13:30;13:30;0.0;162.0;162.0;5;5;True;zvv-vgl-p-S357;zvv-vgl-i-S357
+S358;extern;gleich;Horgenberg, Nordecke;Grindel, Oberdorf;16:00;19:24;19:24;0.0;176.0;176.0;4;4;True;zvv-vgl-p-S358;zvv-vgl-i-S358
+S359;extern;gleich;Andiast, Plattatschas;La Chaux-de-F, F.-Courvoisier;17:40;22:43;22:43;0.0;283.0;283.0;5;5;True;zvv-vgl-p-S359;zvv-vgl-i-S359
+S360;extern;gleich;Ernen, Mossji;Zollikon, Bahnübergang;07:35;12:26;12:26;0.0;234.0;234.0;6;6;True;zvv-vgl-p-S360;zvv-vgl-i-S360
+S361;extern;INT später;Uster, Sonnenberg;La Chaux-de-Fonds, Gibraltar;10:30;13:39;13:50;11.0;170.0;179.0;4;5;False;zvv-vgl-p-S361;zvv-vgl-i-S361
+S362;extern;beide ohne Ergebnis;Nyon, route de Genève;Älpli;10:00;;;;;;;;;zvv-vgl-p-S362;zvv-vgl-i-S362
+S363;extern;gleich;St. Niklaus VS, Bahnhof;Cortaillod, Buffet d'un Tram;10:10;14:11;14:11;0.0;207.0;207.0;5;5;True;zvv-vgl-p-S363;zvv-vgl-i-S363
+S364;extern;gleich;Barbengo, Baldoria;Richterswil, Schwyzerstrasse;09:40;13:47;13:47;0.0;245.0;245.0;5;5;True;zvv-vgl-p-S364;zvv-vgl-i-S364
+S365;extern;gleich;Porsel, village;Flaach, Unterdorf;16:45;20:38;20:38;0.0;213.0;213.0;4;4;True;zvv-vgl-p-S365;zvv-vgl-i-S365
+S366;extern;gleich;Grand-Lancy, Place du 1er-Août;Winterthur Wallrüti;12:55;17:17;17:17;0.0;248.0;248.0;3;3;True;zvv-vgl-p-S366;zvv-vgl-i-S366
+S367;extern;gleich;Herisau, Migros/Spital;Hüttlingen-Mettendorf;16:10;17:49;17:49;0.0;78.0;78.0;2;2;True;zvv-vgl-p-S367;zvv-vgl-i-S367
+S368;extern;andere Verbindung, gleiche Ankunft;Wisen SO, Adliken;Walde SG, Rütihalde;09:25;13:36;13:36;0.0;214.0;214.0;4;4;False;zvv-vgl-p-S368;zvv-vgl-i-S368
+S369;extern;gleich;Verbier, Esserts Bas;Yverdon, Moulins Dessus;11:05;14:12;14:12;0.0;183.0;183.0;6;6;True;zvv-vgl-p-S369;zvv-vgl-i-S369
+S370;extern;gleich;Signau, Friedhof;Triengen, Dorf;13:00;15:07;15:07;0.0;124.0;124.0;3;3;True;zvv-vgl-p-S370;zvv-vgl-i-S370
+S371;extern;gleich;Jakobstal;Bonaduz, Isla;16:35;19:56;19:56;0.0;175.0;175.0;3;3;True;zvv-vgl-p-S371;zvv-vgl-i-S371
+S372;extern;beide ohne Ergebnis;Sent, Sala;Gümmenen, Mauss;18:00;;;;;;;;;zvv-vgl-p-S372;zvv-vgl-i-S372
+S373;extern;gleich;Lenzburg, Autobahn-Viadukt;Ollon VS, bif.;13:20;16:52;16:52;0.0;198.0;198.0;5;5;True;zvv-vgl-p-S373;zvv-vgl-i-S373
+S374;extern;gleich;Ennetbürgen, Flugplatz;Vuisternens-dt-Romont, forge;15:25;19:12;19:12;0.0;173.0;173.0;4;4;True;zvv-vgl-p-S374;zvv-vgl-i-S374
+S375;extern;gleich;Biel/Bienne, Omega;Leutwil, Zopf;09:15;11:41;11:41;0.0;137.0;137.0;3;3;True;zvv-vgl-p-S375;zvv-vgl-i-S375
+S376;extern;gleich;Schaffhausen, Geisshof;Schwyz, Nietenbachstrasse;17:15;20:02;20:02;0.0;146.0;146.0;5;5;True;zvv-vgl-p-S376;zvv-vgl-i-S376
+S377;extern;gleich;Samnaun-Compatsch,Spissermühle;Brig, untere Bielastrasse;07:50;15:21;15:21;0.0;419.0;419.0;5;5;True;zvv-vgl-p-S377;zvv-vgl-i-S377
+S378;extern;gleich;Ronco sopra Ascona, cimitero;Leysin, Fabiola;08:10;15:38;15:38;0.0;444.0;444.0;7;7;True;zvv-vgl-p-S378;zvv-vgl-i-S378
+S379;extern;gleich;Matzingen, Kirche;Happerswil, Dorf;17:35;19:30;19:30;0.0;67.0;67.0;2;2;True;zvv-vgl-p-S379;zvv-vgl-i-S379
+S380;extern;beide ohne Ergebnis;Balgach, Dorf;Charmey (G), Rouvènes Derrière;17:20;;;;;;;;;zvv-vgl-p-S380;zvv-vgl-i-S380
+S381;extern;gleich;Reigoldswil, Hoggen;Obergösgen, Schulhaus;15:55;17:27;17:27;0.0;82.0;82.0;2;2;True;zvv-vgl-p-S381;zvv-vgl-i-S381
+S382;extern;beide ohne Ergebnis;Hombrechtikon, Dörfli;Tignousa;17:50;;;;;;;;;zvv-vgl-p-S382;zvv-vgl-i-S382
+S383;extern;gleich;Jens, Moosgasse;Steinegg, Bahnhof;15:40;20:37;20:37;0.0;279.0;279.0;3;3;True;zvv-vgl-p-S383;zvv-vgl-i-S383
+S384;extern;gleich;Savosa, Municipio;Biberist, Emmenbrücke;16:55;22:17;22:17;0.0;280.0;280.0;3;3;True;zvv-vgl-p-S384;zvv-vgl-i-S384
+S385;extern;gleich;Jona, Fluhstrasse;Samstagern, Sagenbach;06:50;08:03;08:03;0.0;45.0;45.0;2;2;True;zvv-vgl-p-S385;zvv-vgl-i-S385
+S386;extern;gleich;Unterwasser, Wäldli;Les Bioux, AVJ;14:20;20:42;20:42;0.0;360.0;360.0;6;6;True;zvv-vgl-p-S386;zvv-vgl-i-S386
+S387;extern;gleich;Neuhausen, Herbstäcker;Lenk, Badgässli;10:15;14:39;14:39;0.0;258.0;258.0;5;5;True;zvv-vgl-p-S387;zvv-vgl-i-S387
+S388;extern;beide ohne Ergebnis;Laupersdorf, Stierenberg;Pratteln, Zurlinden;18:45;;;;;;;;;zvv-vgl-p-S388;zvv-vgl-i-S388
+S389;extern;gleich;Neschwil, Post;Surava, Dorf;16:10;19:24;19:24;0.0;191.0;191.0;5;5;True;zvv-vgl-p-S389;zvv-vgl-i-S389
+S390;extern;gleich;Münsingen, Dorfplatz;Weisstannen, Gemse;16:25;08:37;08:37;0.0;183.0;183.0;3;3;True;zvv-vgl-p-S390;zvv-vgl-i-S390
+S391;extern;gleich;Steinach, Schule;Bulle, Musée gruérien;10:20;14:47;14:47;0.0;257.0;257.0;5;5;True;zvv-vgl-p-S391;zvv-vgl-i-S391
+S392;extern;gleich;Leysin, Les Alpes;Bad Zurzach, RehaClinic;15:00;20:19;20:19;0.0;279.0;279.0;5;5;True;zvv-vgl-p-S392;zvv-vgl-i-S392
+S393;extern;gleich;Kloten, Lindenstrasse;Matten b. I., Wychelstrasse;18:15;21:04;21:04;0.0;156.0;156.0;2;2;True;zvv-vgl-p-S393;zvv-vgl-i-S393
+S394;extern;gleich;Pfäffikon SZ, Abzw. Etzelpass;Disentis/Mustér, Pendicularas;15:25;19:04;19:04;0.0;212.0;212.0;3;3;True;zvv-vgl-p-S394;zvv-vgl-i-S394
+S395;extern;gleich;Versoix, Richelien;Bellinzona, Piazza Orico;16:20;23:56;23:56;0.0;401.0;401.0;5;5;True;zvv-vgl-p-S395;zvv-vgl-i-S395
+S396;extern;andere Verbindung, gleiche Ankunft;Aeschiried, untere Allmi;Ulisbach, Traube;07:40;12:37;12:37;0.0;238.0;238.0;4;4;False;zvv-vgl-p-S396;zvv-vgl-i-S396
+S397;extern;andere Verbindung, gleiche Ankunft;Hemishofen, Dorf;Vernier, Avenue de l'Ain;08:15;13:23;13:23;0.0;296.0;296.0;5;5;False;zvv-vgl-p-S397;zvv-vgl-i-S397
+S398;extern;gleich;Altstätten SG, Kapf;Zürich, Bändliweg;17:05;19:47;19:47;0.0;125.0;125.0;4;4;True;zvv-vgl-p-S398;zvv-vgl-i-S398
+S399;extern;gleich;La Chiésaz;Himmelried, Schulhaus;11:25;15:11;15:11;0.0;207.0;207.0;5;5;True;zvv-vgl-p-S399;zvv-vgl-i-S399
+S400;extern;gleich;Aldesago, Narbostra;Horgenberg, Moorschwand;14:10;18:18;18:18;0.0;236.0;236.0;6;6;True;zvv-vgl-p-S400;zvv-vgl-i-S400
+S401;extern;gleich;Oey, Chirelgand;Orbe, Gruvatiez;18:50;22:41;22:41;0.0;202.0;202.0;4;4;True;zvv-vgl-p-S401;zvv-vgl-i-S401
+S402;extern;gleich;Oberfrittenbach, Im Bach;Schaffhausen, Finsterwaldstr.;15:25;19:49;19:49;0.0;198.0;198.0;4;4;True;zvv-vgl-p-S402;zvv-vgl-i-S402
+S403;extern;beide ohne Ergebnis;Monti di Fosano, Monti;Plan-Cernet;16:55;;;;;;;;;zvv-vgl-p-S403;zvv-vgl-i-S403
+S404;extern;gleich;Finsterwald LU, Entlematt;Cologny, Ruth;16:25;21:10;21:10;0.0;262.0;262.0;4;4;True;zvv-vgl-p-S404;zvv-vgl-i-S404
+S405;extern;gleich;Porrentruy;Strengelbach, Bifang;17:45;20:44;20:44;0.0;154.0;154.0;4;4;True;zvv-vgl-p-S405;zvv-vgl-i-S405
+S406;extern;beide ohne Ergebnis;Horgenberg, Hinterklausen;Eggerberg, Sulzacker;18:25;;;;;;;;;zvv-vgl-p-S406;zvv-vgl-i-S406
+S407;extern;beide ohne Ergebnis;Mont-sur-Rolle, Mont-Dessus;Holenstein;13:55;;;;;;;;;zvv-vgl-p-S407;zvv-vgl-i-S407
+S408;extern;gleiche Fahrten, andere Umsteigewege;Inwil bei Baar, Ebel;Tschamerie;10:35;13:27;13:27;0.0;171.0;171.0;3;3;True;zvv-vgl-p-S408;zvv-vgl-i-S408
+S409;extern;gleich;Davos Dorf, Schiabach;Baden, Baldegg;14:40;18:13;18:13;0.0;202.0;202.0;4;4;True;zvv-vgl-p-S409;zvv-vgl-i-S409
+S410;extern;gleich;Klosters, Nutlihüschi;Coppet, route du Jura;14:15;20:57;20:57;0.0;352.0;352.0;6;6;True;zvv-vgl-p-S410;zvv-vgl-i-S410
+S411;extern;gleich;Cressier NE, Malpierres;Les Bayards, Haut-de-la-Tour;17:25;19:39;19:39;0.0;102.0;102.0;2;2;True;zvv-vgl-p-S411;zvv-vgl-i-S411
+S412;extern;gleich;Amden, Soldanella;Busswil BE, Bahnhof;07:00;11:06;11:06;0.0;193.0;193.0;3;3;True;zvv-vgl-p-S412;zvv-vgl-i-S412
+S413;extern;beide ohne Ergebnis;Ulrichen, Kittbrücke;Kreuzlingen Hafen, Bahnhof;17:30;;;;;;;;;zvv-vgl-p-S413;zvv-vgl-i-S413
+S414;extern;gleich;Sent, Sala;Sementina, Campo sportivo;08:05;13:43;13:43;0.0;330.0;330.0;4;4;True;zvv-vgl-p-S414;zvv-vgl-i-S414
+S415;extern;gleich;Ruswil, Moos;Cavagnago;07:45;14:01;14:01;0.0;217.0;217.0;4;4;True;zvv-vgl-p-S415;zvv-vgl-i-S415
+S416;extern;gleich;Belp, Eissel;Ermatingen;14:55;18:29;18:29;0.0;193.0;193.0;2;2;True;zvv-vgl-p-S416;zvv-vgl-i-S416
+S417;extern;gleich;Wilen bei Wil, Langwiesen;Uettligen, Abzw. Möriswil;11:10;13:52;13:52;0.0;148.0;148.0;2;2;True;zvv-vgl-p-S417;zvv-vgl-i-S417
+S418;extern;gleich;Fribourg, Plateau-de-Pérolles;Schaffhausen;15:50;18:13;18:13;0.0;142.0;142.0;2;2;True;zvv-vgl-p-S418;zvv-vgl-i-S418
+S419;extern;gleich;Fällanden, Bruggacher;Törbel, Ueberfeld;17:00;21:48;21:48;0.0;194.0;194.0;4;4;True;zvv-vgl-p-S419;zvv-vgl-i-S419
+S420;extern;gleich;Zürich, Ueberlandpark;Luzern, Schädrütihalde;18:20;20:14;20:14;0.0;90.0;90.0;2;2;True;zvv-vgl-p-S420;zvv-vgl-i-S420
+S421;extern;gleich;St-Imier, Tivoli;Autigny, En Verdau;17:30;07:32;07:32;0.0;170.0;170.0;4;4;True;zvv-vgl-p-S421;zvv-vgl-i-S421
+S422;extern;gleich;St. Gallen, Mühlegg Talstation;Avusy, Creux-du-Loup;18:45;00:41;00:41;0.0;325.0;325.0;4;4;True;zvv-vgl-p-S422;zvv-vgl-i-S422
+S423;extern;gleich;Meggen, Tschädigen;St. Gallen, Melonenstrasse;14:40;17:39;17:39;0.0;161.0;161.0;3;3;True;zvv-vgl-p-S423;zvv-vgl-i-S423
+S424;extern;gleich;Auvernier, Pacotte;Collombey, Reutet-Bovéry;07:50;10:30;10:30;0.0;140.0;140.0;4;4;True;zvv-vgl-p-S424;zvv-vgl-i-S424
+S425;extern;gleich;Corgémont, Place Stauffer;Stalden-Saas;09:55;12:47;12:47;0.0;157.0;157.0;3;3;True;zvv-vgl-p-S425;zvv-vgl-i-S425
+S426;extern;gleich;Renens VD, Florissant;Luzern, Schädrütihalde;18:55;22:14;22:14;0.0;176.0;176.0;3;3;True;zvv-vgl-p-S426;zvv-vgl-i-S426
+S427;extern;gleich;Argnou (Ayent), d'en Haut;St. Gallen, Bachstrasse;18:50;00:06;00:06;0.0;294.0;294.0;4;4;True;zvv-vgl-p-S427;zvv-vgl-i-S427
+S428;extern;gleich;Ruvigliana, Ronchetti;Giswil, Bärecken;10:15;13:05;13:05;0.0;279.0;279.0;4;4;True;zvv-vgl-p-S428;zvv-vgl-i-S428
+S429;extern;gleich;Thalkirch, Untercamana;Fulenbach, Höchi;12:35;16:41;16:41;0.0;235.0;235.0;4;4;True;zvv-vgl-p-S429;zvv-vgl-i-S429
+S430;extern;gleich;Uebeschi, Dürrenbühl;Goumois, Belfond;18:50;08:52;08:52;0.0;203.0;203.0;4;4;True;zvv-vgl-p-S430;zvv-vgl-i-S430
+S431;extern;gleich;Planken, Abzw. Egerta;Arolla, Magine;17:40;13:53;13:53;0.0;356.0;356.0;6;6;True;zvv-vgl-p-S431;zvv-vgl-i-S431
+S432;extern;gleich;Le Locle, Haut-du-Quartier;Denens, Chatagny;15:15;18:04;18:04;0.0;149.0;149.0;3;3;True;zvv-vgl-p-S432;zvv-vgl-i-S432
+S433;extern;gleich;Wil SG, Lindenhof;Neuchâtel, Oriette;12:10;15:24;15:24;0.0;185.0;185.0;4;4;True;zvv-vgl-p-S433;zvv-vgl-i-S433
+S434;extern;gleich;Heimenschwand, Rohrimoos Bad;Gryon-Chalméry;08:35;12:38;12:38;0.0;232.0;232.0;4;4;True;zvv-vgl-p-S434;zvv-vgl-i-S434
+S435;extern;gleich;St. Gallen, Unterschachen;Brugg AG, Au;08:10;10:37;10:37;0.0;130.0;130.0;3;3;True;zvv-vgl-p-S435;zvv-vgl-i-S435
+S436;extern;gleich;Jussy, Les Mévaux;Kaisten, Kaisterberg;12:50;18:06;18:06;0.0;290.0;290.0;6;6;True;zvv-vgl-p-S436;zvv-vgl-i-S436
+S437;extern;gleich;Berolle, église;Steinen, Spiegelberg;10:35;17:02;17:02;0.0;326.0;326.0;8;8;True;zvv-vgl-p-S437;zvv-vgl-i-S437
+S438;extern;gleich;Biel/Bienne, Schleusenweg/Eclu;Kloten, Neubrunnenstrasse;14:05;16:37;16:37;0.0;131.0;131.0;2;2;True;zvv-vgl-p-S438;zvv-vgl-i-S438
+S439;extern;gleich;Intschi, Seilbahn;Bühler;15:25;19:31;19:31;0.0;203.0;203.0;3;3;True;zvv-vgl-p-S439;zvv-vgl-i-S439
+S440;extern;gleich;Asp AG, Abzw.;Bottenwil, Dorf;06:45;08:55;08:55;0.0;77.0;77.0;2;2;True;zvv-vgl-p-S440;zvv-vgl-i-S440
+S441;extern;gleich;Davos Dorf, Solaria;Ruggell, Kreuzstrasse;15:00;17:44;17:44;0.0;135.0;135.0;5;5;True;zvv-vgl-p-S441;zvv-vgl-i-S441
+S442;extern;gleich;Spiez, Parkplatz Regez;Schönenberg ZH, Müsli;17:00;19:59;19:59;0.0;171.0;171.0;3;3;True;zvv-vgl-p-S442;zvv-vgl-i-S442
+S443;extern;gleich;Wetzikon ZH, Alpenblick;Kippel, Altersheim;16:20;20:13;20:13;0.0;200.0;200.0;4;4;True;zvv-vgl-p-S443;zvv-vgl-i-S443
+S444;extern;gleich;Kreuzlingen, Kantonsschule;Wil SG, Rapp;08:55;10:04;10:04;0.0;69.0;69.0;2;2;True;zvv-vgl-p-S444;zvv-vgl-i-S444
+S445;extern;gleich;Gränichen;Kümmertshausen, Hauptstrasse;14:45;18:09;18:09;0.0;153.0;153.0;4;4;True;zvv-vgl-p-S445;zvv-vgl-i-S445
+S446;extern;gleich;Egetswil, Dorf;Tüscherz (Schiff);17:45;20:00;20:00;0.0;130.0;130.0;3;3;True;zvv-vgl-p-S446;zvv-vgl-i-S446
+S447;extern;gleich;Luzern, Steinhofstrasse;Trub, Loos;06:30;08:24;08:24;0.0;86.0;86.0;2;2;True;zvv-vgl-p-S447;zvv-vgl-i-S447
+S448;extern;gleich;Zofingen, Bleiche;Drognens, caserne;06:40;09:28;09:28;0.0;117.0;117.0;4;4;True;zvv-vgl-p-S448;zvv-vgl-i-S448
+S449;extern;beide ohne Ergebnis;Buseno, Botteghe;Platta, Sogn Gions;06:40;;;;;;;;;zvv-vgl-p-S449;zvv-vgl-i-S449
+S450;extern;gleich;Cormondrèche, Prieuré;Rorschach, Bodan;11:10;15:17;15:17;0.0;234.0;234.0;6;6;True;zvv-vgl-p-S450;zvv-vgl-i-S450
