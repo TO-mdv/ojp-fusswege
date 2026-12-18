@@ -54,6 +54,8 @@ input[type=search]:focus,select:focus{outline:2px solid var(--focus);outline-off
 #split:after{content:"";position:absolute;top:0;bottom:0;left:3px;width:1px;background:var(--line)}
 #split:hover:after,#split.drag:after{left:2px;width:3px;background:var(--focus)}
 body.resizing{cursor:col-resize;user-select:none}body.resizing #map{pointer-events:none}
+.lg.worse{background:rgba(239,68,68,.13)}.lg.worse:hover{background:rgba(239,68,68,.2)}
+.lg.diffwalk{box-shadow:inset 3px 0 0 #d97706}.lg .dw{font-size:11px;font-weight:600;color:#92400e;background:#fef3c7;border:1px solid #f59e0b;border-radius:4px;padding:0 5px;margin-left:6px}
 .lg .geo{font-size:10.5px;color:#9a6700;background:#fff7e0;border:1px solid #f0d78c;border-radius:4px;padding:0 4px;margin-left:4px}
 @media (max-width:760px){body{flex-direction:column}#map{height:55vh;flex:none}#side{width:auto!important;max-width:none;min-width:0;border-left:0}#split{display:none}}
 </style></head><body>
@@ -73,7 +75,7 @@ body.resizing{cursor:col-resize;user-select:none}body.resizing #map{pointer-even
  <div id="selbox" style="display:none">
   <h2>Ausgewählter Fall</h2>
   <div id="detail"></div>
-  <div class="sub small" style="margin-top:6px">Je eine Verbindung PROD und INT anklicken, um sie zu vergleichen; erneutes Klicken blendet sie aus. <span class="stagekey int"></span> PROD (Referenz) gestrichelt, <span class="stagekey"></span> INT durchgezogen. Fahrten folgen dem LegTrack, Fusswege der PathGuidance von EFA (IncludeLegProjection=true); Fusswege grün: INT durchgezogen, PROD gestrichelt; liefert EFA keinen Weg, ist der Fussweg als dünnere, hellere Luftlinie gezeichnet.</div>
+  <div class="sub small" style="margin-top:6px">Je eine Verbindung PROD und INT anklicken, um sie zu vergleichen; erneutes Klicken blendet sie aus. Im Vergleich rötlich: Abschnitt dauert länger oder fährt später ab als in der anderen Verbindung; oranger Rand: gleicher Umstieg mit anderer Fusswegzeit. <span class="stagekey int"></span> PROD (Referenz) gestrichelt, <span class="stagekey"></span> INT durchgezogen. Fahrten folgen dem LegTrack, Fusswege der PathGuidance von EFA (IncludeLegProjection=true); Fusswege grün: INT durchgezogen, PROD gestrichelt.</div>
   <div style="margin-top:6px"><button class="btn" id="bBest">beste PROD + INT</button></div>
   <div class="cols" style="margin-top:8px"><div class="col"><h3><span class="stagekey int"></span>PROD – Verbindungen</h3><div id="tripsI"></div></div><div class="col"><h3><span class="stagekey"></span>INT – Verbindungen</h3><div id="tripsT"></div></div></div>
   <div id="legbox"></div>
@@ -176,7 +178,7 @@ function drawTrip(trip,st,both){const pts=[],isInt=st==='i',pane=isInt?'tripInt'
    [[l.a||g[0],`${l.dep} ${esc(l.from)}${l.fq?' · Gl./Kante '+esc(l.fq):''}`],[l.b||g[g.length-1],`${l.arr} ${esc(l.to)}${l.tq?' · Gl./Kante '+esc(l.tq):''}`]].forEach(([p,t])=>
     L.circleMarker(ll(p),{pane,radius:isInt?5:6,color:c,weight:isInt?2.5:3,dashArray:isInt?'3 2':null,fillColor:'#fff',fillOpacity:1}).bindTooltip(`<b>${STAGE[st].name} ${esc(l.line)}</b> ${t}`,{className:'st'}).addTo(gSel));
    L.marker(mid(g),{pane,icon:L.divIcon({className:'',html:`<span class="ln" style="background:${c};box-shadow:0 0 0 2px #fff;${isInt?'outline:1.5px dashed '+c+';outline-offset:2px':''}">${esc(l.line)}${tag}</span>`,iconSize:null})}).addTo(gSel);
-  }else{const gg=g.length>1?g:[g[0],g[0]],track=l.gk==='track'||l.gk==null,note=track?'':(l.gk==='straight'?' (EFA: nur Start/Ende, Luftlinie)':' (EFA: keine Geometrie, Luftlinie)');
+  }else{const gg=g.length>1?g:[g[0],g[0]],track=l.gk==='track'||l.gk==null,note='';
    L.polyline(gg.map(ll),{pane,color:'#fff',weight:isInt?6:7,opacity:track?.85:.6,dashArray:isInt?dash:null,offset:isInt?OFF:0}).addTo(gSel);
    L.polyline(gg.map(ll),{pane,color:'#16a34a',weight:track?(isInt?3.5:4):2.5,dashArray:isInt?'7 5':null,lineCap:isInt?'butt':'round',opacity:track?1:.6,offset:isInt?OFF:0})
     .bindTooltip(`${tip}Fussweg ${l.min??'?'} min ${esc(l.from)} → ${esc(l.to)}${note}`,{sticky:true}).addTo(gSel);
@@ -184,16 +186,27 @@ function drawTrip(trip,st,both){const pts=[],isInt=st==='i',pane=isInt?'tripInt'
  return pts}
 
 function tripCard(t,st,k){return `<div class="trip${pick[st]===k?' on':''}" data-st="${st}" data-k="${k}"><span class="tm">${t.dep}–${t.arr}</span>${t.best?'<span class="best">★ beste</span>':''}<div class="sub">${t.dur!=null?Math.round(t.dur)+' min':''} · ${t.tr} Umst.</div>${t.lines.map((x,j)=>{const l=t.legs.filter(y=>y.type==='pt')[j];return `<span class="ln" style="background:${legColor(l)}">${esc(x)}</span>`}).join('')}</div>`}
-function legList(t,st){return `<h2><span class="stagekey${st==='i'?' int':''}"></span> ${STAGE[st].name} ${t.dep}–${t.arr}</h2><div class="legs">`+t.legs.map((l,k)=>l.type==='pt'?
- `<div class="lg" data-st="${st}" data-k="${k}"><span class="ln" style="background:${legColor(l)}">${esc(l.line)}</span> <span class="sub">${esc(l.mode||'')}</span><br><span class="t">${l.dep}</span>${esc(l.from)} ${l.fq?'<span class="q">Gl./Kante '+esc(l.fq)+'</span>':''}<br><span class="t">${l.arr}</span>${esc(l.to)} ${l.tq?'<span class="q">Gl./Kante '+esc(l.tq)+'</span>':''}${l.stops&&l.stops.length?`<div class="q">${l.stops.length} Zwischenhalte</div>`:''}</div>`:
- `<div class="lg walk" data-st="${st}" data-k="${k}">🚶 Fussweg <b>${l.min??'?'} min</b>${l.dist?' · '+esc(l.dist)+' m':''}${l.gk&&l.gk!=='track'?'<span class="geo" title="EFA liefert für diesen Fussweg keine Wegführung">Luftlinie</span>':''}<br>${esc(l.from)} → ${esc(l.to)}</div>`).join('')+'</div>'}
+// Vergleich zweier Verbindungen: Fahrten der Reihe nach, Fusswege je Umsteigestelle (zwischen zwei Fahrten) paaren
+const hm=x=>{const m=/^(\d\d):(\d\d)$/.exec(x||'');return m?+m[1]*60+ +m[2]:null};
+function slotKeys(t){let k=0,w={};return t.legs.map(l=>l.type==='pt'?'p'+(k++):'w'+k)}
+function slotMap(t){const ks=slotKeys(t),o={};t.legs.forEach((l,i)=>{const k=ks[i];if(l.type==='pt')o[k]=l;else o[k]=(o[k]||0)+(l.min||0)});return o}
+function legMarks(t,other){if(!other)return t.legs.map(()=>({}));const ks=slotKeys(t),om=slotMap(other),mine=slotMap(t),ow=other.legs.filter(l=>l.type!=='pt');
+ return t.legs.map((l,i)=>{const k=ks[i],m={};
+  if(l.type==='pt'){const o=om[k];if(o){const d=hm(l.dep),od=hm(o.dep),du=hm(l.arr)-d,odu=hm(o.arr)-od;
+    if(d!=null&&od!=null&&d>od)m.worse='fährt '+(d-od)+' min später ab';else if(du>odu)m.worse=(du-odu)+' min länger unterwegs'}}
+  else{if(om[k]!=null&&mine[k]>om[k])m.worse=(mine[k]-om[k])+' min länger';
+    const s=ow.find(o=>o.from===l.from&&o.to===l.to);if(s&&(s.min??null)!==(l.min??null))m.diff=s.min}
+  return m})}
+function legList(t,st,other){const mk=legMarks(t,other),os=st==='i'?'t':'i';return `<h2><span class="stagekey${st==='i'?' int':''}"></span> ${STAGE[st].name} ${t.dep}–${t.arr}</h2><div class="legs">`+t.legs.map((l,k)=>l.type==='pt'?
+ `<div class="lg${mk[k].worse?' worse':''}" data-st="${st}" data-k="${k}"${mk[k].worse?` title="${esc(mk[k].worse)} als ${STAGE[os].name}"`:''}><span class="ln" style="background:${legColor(l)}">${esc(l.line)}</span> <span class="sub">${esc(l.mode||'')}</span><br><span class="t">${l.dep}</span>${esc(l.from)} ${l.fq?'<span class="q">Gl./Kante '+esc(l.fq)+'</span>':''}<br><span class="t">${l.arr}</span>${esc(l.to)} ${l.tq?'<span class="q">Gl./Kante '+esc(l.tq)+'</span>':''}${l.stops&&l.stops.length?`<div class="q">${l.stops.length} Zwischenhalte</div>`:''}</div>`:
+ `<div class="lg walk${mk[k].worse?' worse':''}${mk[k].diff!==undefined?' diffwalk':''}" data-st="${st}" data-k="${k}"${mk[k].worse?` title="${esc(mk[k].worse)} als ${STAGE[os].name}"`:''}>🚶 Fussweg <b>${l.min??'?'} min</b>${l.dist?' · '+esc(l.dist)+' m':''}${mk[k].diff!==undefined?`<span class="dw" title="Gleicher Umstieg, andere Fusswegzeit">${STAGE[os].name}: ${mk[k].diff??'?'} min</span>`:''}<br>${esc(l.from)} → ${esc(l.to)}</div>`).join('')+'</div>'}
 
 function render(fit=true){gSel.clearLayers();const pts=[];const both=pick.i!=null&&pick.t!=null;
  ['t','i'].forEach(st=>{if(pick[st]!=null&&geo[st][pick[st]])pts.push(...drawTrip(geo[st][pick[st]],st,both))});
  const r=D.cases.find(c=>c.id===sel);[r.origin,r.destination].forEach(p=>L.circleMarker(ll(p.p),{pane:'tripInt',radius:8,color:'#1c232c',weight:2,fillColor:'#fde047',fillOpacity:1}).bindTooltip(esc(p.name)).addTo(gSel));
  if(fit&&pts.length)map.fitBounds(L.latLngBounds(pts).pad(.15));
  const lb=document.getElementById('legbox');
- lb.innerHTML=`<div class="cols">${['i','t'].map(st=>`<div>${pick[st]!=null&&geo[st][pick[st]]?legList(geo[st][pick[st]],st):`<h2>${STAGE[st].name}</h2><div class="sub">keine Verbindung gewählt</div>`}</div>`).join('')}</div>`;
+ lb.innerHTML=`<div class="cols">${['i','t'].map(st=>`<div>${pick[st]!=null&&geo[st][pick[st]]?legList(geo[st][pick[st]],st,both?geo[st==='i'?'t':'i'][pick[st==='i'?'t':'i']]:null):`<h2>${STAGE[st].name}</h2><div class="sub">keine Verbindung gewählt</div>`}</div>`).join('')}</div>`;
  lb.querySelectorAll('.lg').forEach(e=>e.onclick=()=>{const l=geo[e.dataset.st][pick[e.dataset.st]].legs[+e.dataset.k];const g=(l.g||[]).map(ll);if(g.length)map.fitBounds(L.latLngBounds(g).pad(g.length>2?.2:2),{maxZoom:18})});
  ['i','t'].forEach(st=>{const el=document.getElementById(st==='i'?'tripsI':'tripsT');
   el.innerHTML=(geo[st]||[]).map((t,k)=>tripCard(t,st,k)).join('')||'<div class="sub">keine Verbindung</div>';
