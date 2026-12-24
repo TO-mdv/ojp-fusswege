@@ -32,8 +32,8 @@ Umstieg an einem modellierten Bahnhof, 800 zufällig zwischen zwei ZVV-Haltestel
 500 Fahrten schweizweit: 50 aus Bern, Basel SBB, Luzern, St. Gallen, Zug, Aarau, Olten, Baden, Chur und
 Schaffhausen zu ZVV-Haltestellen, 450 zufällig zwischen zwei bedienten Haltestellen der Schweiz
 (HRDF 2027, mindestens 5 km). Abfahrt 06:30–19:00, Reisetag 12.01.2027 (Fahrplan, ohne Echtzeit),
-INT gemessen am 24.12.2026 08:58 UTC (Daten vom 23.12.2026), PROD am 18.12.2026 09:22 UTC. INT hat damit
-neuere Fahrplandaten; einzelne Unterschiede, vor allem schweizweit, kommen daher und nicht aus der Modellierung.
+gemessen am 24.12.2026: INT 08:58 UTC (Daten vom 23.12.), PROD 10:03 UTC (Daten vom 18.12.). INT hat damit
+neuere Fahrplandaten; einzelne Unterschiede, vor allem schweizweit, können daher kommen und nicht aus der Modellierung.
 
 - `zvv-v2/index.html`: Übersicht mit Umschalter oben rechts auf die Karte (v1).
 - `zvv/index.html`: Karte und Liste je Fall, Kategorien (gleich, andere Umsteigewege, andere Verbindung,
@@ -43,8 +43,8 @@ neuere Fahrplandaten; einzelne Unterschiede, vor allem schweizweit, kommen daher
 
 Ergebnis ZVV-Gebiet (1000): gleich 592, andere Umsteigewege 163, andere Verbindung 164, INT später 48,
 INT früher 31, beide ohne Ergebnis 2 (mittlere Abweichung der Ankunft +0,05 min).
-Schweizweit (500): gleich 405, andere Umsteigewege 13, andere Verbindung 31, INT später 11, INT früher 6,
-nur INT 1, beide ohne Ergebnis 33 (+0,27 min).
+Schweizweit (500): gleich 413, andere Umsteigewege 12, andere Verbindung 31, INT später 8, INT früher 3,
+beide ohne Ergebnis 33 (+0,06 min).
 Umstiege, deren Zeit aus einer HRDF-Regel stammt (UMSTEIGZ Zugpaar, UMSTEIGL Linie/Kategorie, UMSTEIGV
 Verwaltung) oder als garantierter Anschluss gilt, sind markiert und zählen nicht als Ursache der Modellierung
 (HRDF Fahrplan 2027, Version vom 15.12.2026 20:44).

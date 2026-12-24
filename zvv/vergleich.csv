@@ -1053,7 +1053,7 @@ S001;extern;gleiche Fahrten, andere Umsteigewege;Saas-Fee, Parkhaus;Dietlikon, B
 S002;extern;beide ohne Ergebnis;Bülach, Moritz-Meyer-Weg;La Punt, Alp Alesch;07:00;;;;;;;;;zvv-vgl-p-S002;zvv-vgl-i-S002
 S003;extern;gleich;Porrentruy, JURASSICA Museum;Luzern, Würzenbachmatte;14:55;19:12;19:12;0.0;205.0;205.0;5;5;True;zvv-vgl-p-S003;zvv-vgl-i-S003
 S004;extern;gleich;Hergiswil NW, Obermatt;Hombrechtikon, Wisental;12:40;16:09;16:09;0.0;157.0;157.0;4;4;True;zvv-vgl-p-S004;zvv-vgl-i-S004
-S005;extern;INT früher;Reinach BL, Bodmenstrasse;Monte Carasso, Urènn/Funivia;16:10;21:04;21:03;-1.0;279.0;280.0;2;4;False;zvv-vgl-p-S005;zvv-vgl-i-S005
+S005;extern;gleich;Reinach BL, Bodmenstrasse;Monte Carasso, Urènn/Funivia;16:10;21:03;21:03;0.0;280.0;280.0;4;4;True;zvv-vgl-p-S005;zvv-vgl-i-S005
 S006;extern;gleich;Wigoltingen, Engwangerstrasse;Montreux, Vernex-Dessus;11:50;16:13;16:13;0.0;247.0;247.0;3;3;True;zvv-vgl-p-S006;zvv-vgl-i-S006
 S007;extern;gleich;Stans, Sportanlage Eichli;Studen BE, Sagi;07:20;11:05;11:05;0.0;217.0;217.0;4;4;True;zvv-vgl-p-S007;zvv-vgl-i-S007
 S008;extern;gleich;Champsec;Coppet, Les Rojalets;16:00;19:24;19:24;0.0;173.0;173.0;3;3;True;zvv-vgl-p-S008;zvv-vgl-i-S008
@@ -1083,7 +1083,7 @@ S031;extern;beide ohne Ergebnis;Goumois, Belfond;Laupersdorf, Bremgarten;13:20;;
 S032;extern;gleich;Hub b. Krauchthal,Spritzenhaus;Engi, Dorf;11:55;15:38;15:38;0.0;200.0;200.0;5;5;True;zvv-vgl-p-S032;zvv-vgl-i-S032
 S033;extern;gleich;Vallorbe, La Promenade;Luterbach, Attisholzstrasse;15:35;18:12;18:12;0.0;130.0;130.0;2;2;True;zvv-vgl-p-S033;zvv-vgl-i-S033
 S034;extern;gleich;Grüsch, Danusa;Goldingen, Wolfertingen;07:25;10:31;10:31;0.0;145.0;145.0;4;4;True;zvv-vgl-p-S034;zvv-vgl-i-S034
-S035;extern;INT später;Engelberg, Eien;Lamone-Cadempino, Stazione;18:00;21:46;23:12;86.0;223.0;282.0;3;2;False;zvv-vgl-p-S035;zvv-vgl-i-S035
+S035;extern;gleich;Engelberg, Eien;Lamone-Cadempino, Stazione;18:00;23:12;23:12;0.0;282.0;282.0;2;2;True;zvv-vgl-p-S035;zvv-vgl-i-S035
 S036;extern;gleich;Küblis, Fryegg;Pambio, S. Pietro Chiesa;10:30;14:53;14:53;0.0;250.0;250.0;4;4;True;zvv-vgl-p-S036;zvv-vgl-i-S036
 S037;extern;andere Verbindung, gleiche Ankunft;Schaffhausen, Hornbergstieg;Dietikon, Weidstrasse;17:40;19:39;19:39;0.0;90.0;90.0;3;3;False;zvv-vgl-p-S037;zvv-vgl-i-S037
 S038;extern;gleich;Loderio, Nucleo;La Chaux-de-F, Lycée-Blaise-C;13:30;19:35;19:35;0.0;353.0;353.0;4;4;True;zvv-vgl-p-S038;zvv-vgl-i-S038
@@ -1108,7 +1108,7 @@ S056;extern;gleich;Oberwil b. Zug, Stolzengraben;Egg SZ, Postplatz;06:30;09:02;0
 S057;extern;gleich;La Chaux-de-Fonds, Chasseral;Dietlikon, Mäenriet;09:50;13:08;13:08;0.0;169.0;169.0;4;4;True;zvv-vgl-p-S057;zvv-vgl-i-S057
 S058;extern;gleich;Samstagern, Zopfschmitten;Val-d'Illiez, Ch. de Pommat;11:55;17:39;17:39;0.0;316.0;316.0;5;5;True;zvv-vgl-p-S058;zvv-vgl-i-S058
 S059;extern;gleich;Unteriberg, Nidlau;Hägendorf, Weinhalden;16:55;20:04;20:04;0.0;155.0;155.0;3;3;True;zvv-vgl-p-S059;zvv-vgl-i-S059
-S060;extern;gleiche Fahrten, andere Umsteigewege;Arosa, Seilpark;Genolier, village;18:25;00:48;00:48;0.0;370.0;370.0;6;6;True;zvv-vgl-p-S060;zvv-vgl-i-S060
+S060;extern;gleich;Arosa, Seilpark;Genolier, village;18:25;00:48;00:48;0.0;370.0;370.0;6;6;True;zvv-vgl-p-S060;zvv-vgl-i-S060
 S061;extern;gleich;Rekingen AG, Rainächer;Kirchenthurnen, Dorf;13:35;16:44;16:44;0.0;175.0;175.0;5;5;True;zvv-vgl-p-S061;zvv-vgl-i-S061
 S062;extern;gleich;Fischenthal, Schmittenbach;Porrentruy, Etang Corbat;07:30;11:39;11:39;0.0;245.0;245.0;5;5;True;zvv-vgl-p-S062;zvv-vgl-i-S062
 S063;extern;gleich;Zürich, Saatlenstrasse;Sent, Sala;17:30;21:39;21:39;0.0;207.0;207.0;4;4;True;zvv-vgl-p-S063;zvv-vgl-i-S063
@@ -1168,8 +1168,8 @@ S116;extern;gleich;Kilchberg ZH, Gottlieb-Binder;Lugano FLP;12:35;15:52;15:52;0.
 S117;extern;gleich;Rindal, Unterrindal;Brünigen, Gnoll;18:30;10:25;10:25;0.0;256.0;256.0;3;3;True;zvv-vgl-p-S117;zvv-vgl-i-S117
 S118;extern;gleich;Aeschiried, Ebenen;Thalwil, Aubrigstrasse;09:45;12:40;12:40;0.0;161.0;161.0;2;2;True;zvv-vgl-p-S118;zvv-vgl-i-S118
 S119;extern;gleich;La Chaux-de-Fonds, Morgarten;Buchegg, Blumenhaus;16:10;18:18;18:18;0.0;116.0;116.0;4;4;True;zvv-vgl-p-S119;zvv-vgl-i-S119
-S120;extern;INT später;Kehrsatz;Balerna, Mezzana;17:05;22:09;22:39;30.0;266.0;312.0;6;4;False;zvv-vgl-p-S120;zvv-vgl-i-S120
-S121;extern;nur INT;Stoos (Klingenstockbahn);Einsiedeln,Altersheim Langrüti;09:35;;;;;;;;;zvv-vgl-p-S121;zvv-vgl-i-S121
+S120;extern;gleich;Kehrsatz;Balerna, Mezzana;17:05;22:39;22:39;0.0;312.0;312.0;4;4;True;zvv-vgl-p-S120;zvv-vgl-i-S120
+S121;extern;gleich;Stoos (Klingenstockbahn);Einsiedeln,Altersheim Langrüti;09:35;11:42;11:42;0.0;110.0;110.0;5;5;True;zvv-vgl-p-S121;zvv-vgl-i-S121
 S122;extern;andere Verbindung, gleiche Ankunft;Zürich, Hügelstrasse;Riggisberg, Hasli;09:55;12:30;12:30;0.0;137.0;137.0;5;5;False;zvv-vgl-p-S122;zvv-vgl-i-S122
 S123;extern;andere Verbindung, gleiche Ankunft;Campocologno;Zug, Weinberghöhe;08:15;15:16;15:16;0.0;369.0;369.0;5;5;False;zvv-vgl-p-S123;zvv-vgl-i-S123
 S124;extern;gleich;Châtonnaye, Pré Terrapon;Nenzlingen, Unterdorf;14:05;17:12;17:12;0.0;184.0;184.0;5;5;True;zvv-vgl-p-S124;zvv-vgl-i-S124
@@ -1279,7 +1279,7 @@ S227;extern;gleich;Genève-Champel, gare;Lenk, Boden Zentrum;18:05;22:31;22:31;0
 S228;extern;beide ohne Ergebnis;Laupen BE, Betagtenzentrum;Gigerwald, Restaurant;13:50;;;;;;;;;zvv-vgl-p-S228;zvv-vgl-i-S228
 S229;extern;gleich;Surlej, Islas;Lugano, Moncucco Clinica;16:40;22:49;22:49;0.0;318.0;318.0;4;4;True;zvv-vgl-p-S229;zvv-vgl-i-S229
 S230;extern;gleich;Vuisternens-dt-Romont, foyer;Landquart, Schulhaus Ried;09:00;12:52;12:52;0.0;216.0;216.0;4;4;True;zvv-vgl-p-S230;zvv-vgl-i-S230
-S231;extern;andere Verbindung, gleiche Ankunft;Münsingen, Bärenmatte;Ilanz, Via Santeri;18:25;22:47;22:47;0.0;230.0;230.0;4;4;False;zvv-vgl-p-S231;zvv-vgl-i-S231
+S231;extern;gleich;Münsingen, Bärenmatte;Ilanz, Via Santeri;18:25;22:47;22:47;0.0;230.0;230.0;4;4;True;zvv-vgl-p-S231;zvv-vgl-i-S231
 S232;extern;andere Verbindung, gleiche Ankunft;Oberstocken, Kreuzgasse;Soral, église;07:00;10:58;10:58;0.0;235.0;235.0;4;4;False;zvv-vgl-p-S232;zvv-vgl-i-S232
 S233;extern;gleich;Luzern, Klinik St. Anna;Odogno, Piana;07:55;11:39;11:39;0.0;219.0;219.0;4;4;True;zvv-vgl-p-S233;zvv-vgl-i-S233
 S234;extern;beide ohne Ergebnis;Le Châble VS, Le Tarpin;Melano, Al Ponte;18:55;;;;;;;;;zvv-vgl-p-S234;zvv-vgl-i-S234
@@ -1344,7 +1344,7 @@ S292;extern;gleich;Sugiez, Industrie;Lugaggia, Sureggio;10:10;16:22;16:22;0.0;33
 S293;extern;andere Verbindung, gleiche Ankunft;Wil SG, Waldau;Undervelier, Forges;16:35;10:13;10:13;0.0;201.0;201.0;5;5;False;zvv-vgl-p-S293;zvv-vgl-i-S293
 S294;extern;gleich;Cossonay-Ville, La Condémine;Vordemwald, Chratzernstrasse;14:40;19:18;19:18;0.0;208.0;208.0;4;4;True;zvv-vgl-p-S294;zvv-vgl-i-S294
 S295;extern;gleich;La Tour-de-Peilz, Vassin;Guggisberg, Kirchhalten;12:20;16:00;16:00;0.0;166.0;166.0;4;4;True;zvv-vgl-p-S295;zvv-vgl-i-S295
-S296;extern;gleich;Appenzell, Forren;Les Reussilles, La Chaux;16:40;21:25;21:25;0.0;283.0;284.0;5;5;True;zvv-vgl-p-S296;zvv-vgl-i-S296
+S296;extern;gleich;Appenzell, Forren;Les Reussilles, La Chaux;16:40;21:25;21:25;0.0;284.0;284.0;5;5;True;zvv-vgl-p-S296;zvv-vgl-i-S296
 S297;extern;gleich;Ascona, Palestre;Les Geneveys-sur-Coffrane,gare;07:45;14:16;14:16;0.0;350.0;350.0;4;4;True;zvv-vgl-p-S297;zvv-vgl-i-S297
 S298;extern;gleich;Bellinzona, Espocentro;Molinis, Dorf;14:50;18:51;18:51;0.0;204.0;204.0;2;2;True;zvv-vgl-p-S298;zvv-vgl-i-S298
 S299;extern;gleich;Rohrbach;Palézieux-Village;08:25;11:13;11:13;0.0;144.0;144.0;3;3;True;zvv-vgl-p-S299;zvv-vgl-i-S299
@@ -1354,7 +1354,7 @@ S302;extern;beide ohne Ergebnis;Tortin (Col-des-Gentianes);Zumhof;16:50;;;;;;;;;
 S303;extern;gleich;Kilchberg ZH, Weinbergstrasse;Muhen Nord, Bahnhof;17:05;18:54;18:54;0.0;83.0;83.0;3;3;True;zvv-vgl-p-S303;zvv-vgl-i-S303
 S304;extern;gleich;Naters, Mehlbaum;Oberdorf NW, Schulhaus;15:20;19:33;19:33;0.0;195.0;195.0;4;4;True;zvv-vgl-p-S304;zvv-vgl-i-S304
 S305;extern;gleich;Einsiedeln, Grotzenmühlestr.;Lenzburg, Fünflinden;16:05;18:11;18:11;0.0;116.0;116.0;4;4;True;zvv-vgl-p-S305;zvv-vgl-i-S305
-S306;extern;INT später;Walterswil BE, Kirche;Ottoberg, Feldhof;17:45;09:51;10:05;14.0;199.0;185.0;4;5;False;zvv-vgl-p-S306;zvv-vgl-i-S306
+S306;extern;andere Verbindung, gleiche Ankunft;Walterswil BE, Kirche;Ottoberg, Feldhof;17:45;10:05;10:05;0.0;185.0;185.0;5;5;False;zvv-vgl-p-S306;zvv-vgl-i-S306
 S307;extern;gleich;Stadel b. N., Musterplatz;Brusio, Ginetto Deviazione;07:05;14:08;14:08;0.0;393.0;393.0;6;6;True;zvv-vgl-p-S307;zvv-vgl-i-S307
 S308;extern;gleich;Canobbio, Paese;Bürchen, Schigarten;11:20;16:38;16:38;0.0;292.0;292.0;5;5;True;zvv-vgl-p-S308;zvv-vgl-i-S308
 S309;extern;gleich;Merligen, Ralligen;Zufikon Hammergut;08:00;10:37;10:37;0.0;157.0;157.0;3;3;True;zvv-vgl-p-S309;zvv-vgl-i-S309
@@ -1377,7 +1377,7 @@ S325;extern;gleich;Delémont, La Deute;Brunnen, Seeschlössli;15:40;19:21;19:21;
 S326;extern;gleich;Näfels, Krumm;Affoltern a.A., Weinberg;09:30;11:30;11:30;0.0;115.0;115.0;5;5;True;zvv-vgl-p-S326;zvv-vgl-i-S326
 S327;extern;gleich;Oensingen, Leuenfeld;St-Prex, Epondaz;15:10;18:32;18:32;0.0;146.0;146.0;4;4;True;zvv-vgl-p-S327;zvv-vgl-i-S327
 S328;extern;gleich;Oberwil b. Zug, Murpfli;Frasnacht, Rotbuch;10:35;13:37;13:37;0.0;148.0;148.0;3;3;True;zvv-vgl-p-S328;zvv-vgl-i-S328
-S329;extern;INT früher;Lausanne, Oiseaux;Rhäzüns;09:05;13:58;13:45;-13.0;282.0;269.0;5;5;False;zvv-vgl-p-S329;zvv-vgl-i-S329
+S329;extern;gleich;Lausanne, Oiseaux;Rhäzüns;09:05;13:45;13:45;0.0;269.0;269.0;5;5;True;zvv-vgl-p-S329;zvv-vgl-i-S329
 S330;extern;gleich;Rüdlingen, Sandgruben;La Châtagne, Crêt-la Châtagne;12:50;17:14;17:14;0.0;233.0;233.0;6;6;True;zvv-vgl-p-S330;zvv-vgl-i-S330
 S331;extern;gleich;Düdingen, Zelg;Männedorf, Bahnhof;12:20;15:04;15:04;0.0;133.0;133.0;3;3;True;zvv-vgl-p-S331;zvv-vgl-i-S331
 S332;extern;gleich;Villmergen, Birkenweg;Baltschieder, Erb;12:35;16:15;16:15;0.0;164.0;164.0;4;4;True;zvv-vgl-p-S332;zvv-vgl-i-S332
@@ -1424,7 +1424,7 @@ S372;extern;beide ohne Ergebnis;Sent, Sala;Gümmenen, Mauss;18:00;;;;;;;;;zvv-vg
 S373;extern;gleich;Lenzburg, Autobahn-Viadukt;Ollon VS, bif.;13:20;16:52;16:52;0.0;198.0;198.0;5;5;True;zvv-vgl-p-S373;zvv-vgl-i-S373
 S374;extern;gleich;Ennetbürgen, Flugplatz;Vuisternens-dt-Romont, forge;15:25;19:12;19:12;0.0;173.0;173.0;4;4;True;zvv-vgl-p-S374;zvv-vgl-i-S374
 S375;extern;gleich;Biel/Bienne, Omega;Leutwil, Zopf;09:15;11:41;11:41;0.0;137.0;137.0;3;3;True;zvv-vgl-p-S375;zvv-vgl-i-S375
-S376;extern;INT früher;Schaffhausen, Geisshof;Schwyz, Nietenbachstrasse;17:15;20:02;19:47;-15.0;146.0;131.0;5;4;False;zvv-vgl-p-S376;zvv-vgl-i-S376
+S376;extern;gleich;Schaffhausen, Geisshof;Schwyz, Nietenbachstrasse;17:15;19:47;19:47;0.0;131.0;131.0;4;4;True;zvv-vgl-p-S376;zvv-vgl-i-S376
 S377;extern;gleich;Samnaun-Compatsch,Spissermühle;Brig, untere Bielastrasse;07:50;15:21;15:21;0.0;419.0;419.0;5;5;True;zvv-vgl-p-S377;zvv-vgl-i-S377
 S378;extern;gleich;Ronco sopra Ascona, cimitero;Leysin, Fabiola;08:10;15:38;15:38;0.0;444.0;444.0;7;7;True;zvv-vgl-p-S378;zvv-vgl-i-S378
 S379;extern;gleich;Matzingen, Kirche;Happerswil, Dorf;17:35;19:30;19:30;0.0;67.0;67.0;2;2;True;zvv-vgl-p-S379;zvv-vgl-i-S379
